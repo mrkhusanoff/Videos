@@ -103,3 +103,12 @@ Epizodda `"page": "web/explainer.html"` va `"format": {"width": 1920, "height": 
 - `music: {gain}` — kod bilan sintez qilingan yengil fon musiqasi (diktor gapirganda pasayadi); yangi SFX: `chime`, `hiss`, `bubble`, `pop`, `drip`, `zap`, `coin`, `crack`, `servo`, `buzz`, `engine`, `waves`, `thud`, `crickets`, `squish`, `snore`, `beep`
 
 Build: `node src/build.mjs episodes/qiziqarli-kasblar.json` (tizimdagi Chromium uchun `CHROME_PATH=...`)
+
+## 16:9: «Tabiiy anatomik rekordchilar Top-10» (1920x1080)
+
+Sahifa: `web/records.html` + `web/records.js` (explainer asosida; 10 ta rekord, yuzsiz siluetlar va sxemalar, real shaxs rasmlari yo‘q).
+- `chapters[]`: `{name, short, record, country}` — sarlavha kartasi va yuqoridagi belgi
+- Subtitrda `251{4}` ishlaydi: ekranda «251», ovozda `speech` dagi «ikki yuz ellik bir»
+- Sanab boruvchi o‘lchov hisoblagichlari (`counter`), o‘lchov chiziqlari (`dimLine`)
+
+Build: `node src/build.mjs episodes/anatomik-rekordchilar.json`

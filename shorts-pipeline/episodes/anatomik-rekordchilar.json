@@ -1,0 +1,809 @@
+{
+ "id": "anatomik-rekordchilar",
+ "page": "web/records.html",
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+ },
+ "title": "TABIIY ANATOMIK REKORDCHILAR · TOP-10",
+ "chapters": [
+  {
+   "name": "SULTON KO‘SEN",
+   "record": "ENG BALAND BO‘YLI TIRIK ERKAK",
+   "country": "TURKIYA"
+  },
+  {
+   "name": "RUMEYSA GELGI",
+   "record": "ENG BALAND BO‘YLI TIRIK AYOL",
+   "country": "TURKIYA"
+  },
+  {
+   "name": "SIDNEY DE KARVALYO MESKITA",
+   "short": "SIDNEY MESKITA",
+   "record": "KO‘ZNI ENG UZOQQA CHIQARISH",
+   "country": "BRAZILIYA"
+  },
+  {
+   "name": "GARRI TYORNER",
+   "record": "ENG CHO‘ZILUVCHAN TERI",
+   "country": "BRITANIYA"
+  },
+  {
+   "name": "NIK STOEBERL",
+   "record": "ENG UZUN TIL",
+   "country": "AQSH"
+  },
+  {
+   "name": "MEHMET O‘ZYUREK",
+   "record": "ENG UZUN BURUN",
+   "country": "TURKIYA"
+  },
+  {
+   "name": "SAMANTA RAMSDELL",
+   "record": "ENG KENG OCHILADIGAN OG‘IZ (AYOLLAR)",
+   "country": "AQSH"
+  },
+  {
+   "name": "AFSHIN G‘ODIRZODA",
+   "record": "ENG KICHIK QO‘LLAR",
+   "country": "ERON"
+  },
+  {
+   "name": "KALPANA BALAN",
+   "record": "ENG KO‘P TISH (AYOLLAR)",
+   "country": "HINDISTON"
+  },
+  {
+   "name": "SUPATRA SASUPHAN",
+   "record": "ENG SERJUN QIZ (2010)",
+   "country": "TAILAND"
+  }
+ ],
+ "voice": {
+  "id": "pqHfZKP75CvOlQylNhV4",
+  "name": "Bill (ElevenLabs premade); matn ovozga kirillda yuboriladi",
+  "model": "eleven_v4",
+  "language": "uz",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3
+  },
+  "tempo": 1.18,
+  "script": "cyrillic"
+ },
+ "avatar": {
+  "image": "assets/avatar/toj/toj.png",
+  "name": "mrkhusanoff",
+  "mouth": [
+   0.222,
+   0.79,
+   0.11
+  ]
+ },
+ "gap": 0.45,
+ "tail": 1.8,
+ "sfxGain": 0.6,
+ "music": {
+  "gain": 0.11
+ },
+ "sources": {
+  "Sulton Ko‘sen": "https://www.guinnessworldrecords.com/news/2021/10/worlds-tallest-woman-rumeysa-gelgi-confirmed-675787",
+  "Rumeysa Gelgi": "https://www.guinnessworldrecords.com/news/2021/10/worlds-tallest-woman-rumeysa-gelgi-confirmed-675787",
+  "Sidney de Carvalho Mesquita": "https://www.guinnessworldrecords.com/world-records/677640-farthest-eyeball-pop-male",
+  "Garry Turner": "https://www.guinnessworldrecords.com/world-records/72387-stretchiest-skin",
+  "Nick Stoeberl": "https://guinnessworldrecords.com/world-records/longest-tongue",
+  "Mehmet Özyürek": "https://www.guinnessworldrecords.com/news/2023/5/man-blessed-with-worlds-longest-nose-dies-suddenly-at-age-75-750302",
+  "Samantha Ramsdell": "https://www.upi.com/Odd_News/2021/07/29/Guinness-World-Records-Samantha-Ramsdell-largest-mouth-gape/9961627574353/",
+  "Afshin Ghaderzadeh": "https://www.guinnessworldrecords.com/world-records/94589-smallest-hands",
+  "Kalpana Balan": "https://www.guinnessworldrecords.com/world-records/746890-most-teeth-in-a-persons-mouth-female",
+  "Supatra Sasuphan": "https://www.livescience.com/13091-thai-girl-sets-world-hairiest-child-record.html"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "chapter": -1,
+   "avatar": "laughing",
+   "art": "intro",
+   "text": "Kanalga xush kelibsiz! Bugun Ginnesning rekordlar kitobiga kirgan o‘nta tabiiy anatomik rekordchi bilan tanishamiz.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "gain": 0.45,
+     "word": 0
+    },
+    {
+     "type": "chime",
+     "gain": 0.4,
+     "word": 8
+    }
+   ],
+   "visual": "Konfetti va nurlar fonida «KANALGA XUSH KELIBSIZ!»; so‘ng «TABIIY ANATOMIK REKORDCHILAR TOP-10» lentasi va 10 ta ikonka (o‘lchov tayoqchasi, ko‘z, teri, til, burun, og‘iz, qo‘l, tish, tuk) bittadan chiqadi."
+  },
+  {
+   "id": "natural",
+   "chapter": -1,
+   "avatar": "talking",
+   "art": "natural",
+   "text": "Bu yerda sun’iy o‘zgartirishlar yo‘q. Faqat tabiat in’om etgan, tug‘ma va genetik xususiyatlar. Har bir inson o‘zgacha, bu rekordlar esa buni yana bir bor isbotlaydi.",
+   "speech": "Bu yerda sun‘iy o‘zgartirishlar yo‘q. Faqat tabiat in‘om etgan, tug‘ma va genetik xususiyatlar. Har bir inson o‘zgacha, bu rekordlar esa buni yana bir bor isbotlaydi.",
+   "pops": [
+    {
+     "text": "100% TABIIY",
+     "color": "#5be37d",
+     "size": 90,
+     "word": 4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 4
+    },
+    {
+     "type": "chime",
+     "gain": 0.35,
+     "word": 24
+    }
+   ],
+   "visual": "Aylanib turgan DNK spirali; «SUN’IY» so‘zi qizil chiziq bilan o‘chiriladi, «TABIIY» yashil belgi bilan yonadi; oxirida turli bo‘y va rangdagi multfilm odamchalar qatori qo‘l silkitadi."
+  },
+  {
+   "id": "kosen1",
+   "chapter": 0,
+   "avatar": "surprised",
+   "art": "height_man",
+   "text": "Sulton Ko‘sen. Dunyodagi eng baland bo‘yli tirik erkak. Turkiyalik Sultonning bo‘yi 251 santimetr.",
+   "subtitle": "Sulton Ko‘sen. Dunyodagi eng baland bo‘yli tirik erkak. Turkiyalik Sultonning bo‘yi 251{4} santimetr.",
+   "speech": "Sulton Ko‘sen. Dunyodagi eng baland bo‘yli tirik erkak. Turkiyalik Sultonning bo‘yi ikki yuz ellik bir santimetr.",
+   "title": 2,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "tick",
+     "gain": 0.3,
+     "dur": 1.6,
+     "word": 10
+    },
+    {
+     "type": "chime",
+     "gain": 0.4,
+     "word": 12
+    }
+   ],
+   "visual": "1-rekord sarlavhasi. Bo‘y o‘lchagich devor: umumlashtirilgan (yuzsiz) baland siluet yonida o‘rtacha bo‘yli odamcha va eshik; o‘lchov chizig‘i yuqoriga ko‘tariladi, hisoblagich 0 dan 251 sm gacha sanaydi."
+  },
+  {
+   "id": "kosen2",
+   "chapter": 0,
+   "avatar": "talking",
+   "art": "pituitary",
+   "text": "Bunga gipofiz bezidagi o‘sma sabab bo‘lgan: u o‘sish gormonini haddan tashqari ko‘p ishlab chiqargan. Shifokorlar bu holatni gigantizm deb atashadi. 2010-yilda davolangach, uning o‘sishi to‘xtagan.",
+   "subtitle": "Bunga gipofiz bezidagi o‘sma sabab bo‘lgan: u o‘sish gormonini haddan tashqari ko‘p ishlab chiqargan. Shifokorlar bu holatni gigantizm deb atashadi. 2010-yilda{4} davolangach, uning o‘sishi to‘xtagan.",
+   "speech": "Bunga gipofiz bezidagi o‘sma sabab bo‘lgan: u o‘sish gormonini haddan tashqari ko‘p ishlab chiqargan. Shifokorlar bu holatni gigantizm deb atashadi. ikki ming o‘ninchi yilda davolangach, uning o‘sishi to‘xtagan.",
+   "pops": [
+    {
+     "text": "GIGANTIZM",
+     "color": "#7fd8ff",
+     "size": 90,
+     "word": 17
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bubble",
+     "gain": 0.3,
+     "dur": 3,
+     "word": 1
+    },
+    {
+     "type": "chime",
+     "gain": 0.35,
+     "word": 21
+    }
+   ],
+   "visual": "Bosh silueti ichida miya va kichik gipofiz bezi yonadi; undan «GH» (o‘sish gormoni) zarrachalari oqib, suyak/o‘sish strelkalari ko‘tariladi. «2010» da tibbiy xoch belgisi va «O‘SISH TO‘XTADI» yashil belgisi."
+  },
+  {
+   "id": "gelgi1",
+   "chapter": 1,
+   "avatar": "surprised",
+   "art": "height_woman",
+   "text": "Rumeysa Gelgi. Dunyodagi eng baland bo‘yli tirik ayol. Turkiyalik Rumeysaning bo‘yi 215,16 santimetr.",
+   "subtitle": "Rumeysa Gelgi. Dunyodagi eng baland bo‘yli tirik ayol. Turkiyalik Rumeysaning bo‘yi 215,16{8} santimetr.",
+   "speech": "Rumeysa Gelgi. Dunyodagi eng baland bo‘yli tirik ayol. Turkiyalik Rumeysaning bo‘yi ikki yuz o‘n besh butun yuzdan o‘n olti santimetr.",
+   "title": 2,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "tick",
+     "gain": 0.3,
+     "dur": 2.2,
+     "word": 10
+    },
+    {
+     "type": "chime",
+     "gain": 0.4,
+     "word": 12
+    }
+   ],
+   "visual": "2-rekord sarlavhasi. Bo‘y o‘lchagich: baland ayol siluet (sochlari bilan, yuzsiz) va o‘rtacha bo‘yli odamcha; hisoblagich 215,16 sm gacha sanaydi."
+  },
+  {
+   "id": "gelgi2",
+   "chapter": 1,
+   "avatar": "talking",
+   "art": "weaver_dna",
+   "text": "Bunga kam uchraydigan genetik holat, Uiver sindromi sabab bo‘lgan. Bu sindrom bolalikdan tezlashgan o‘sishga olib keladi. Qizig‘i, dunyodagi eng baland bo‘yli tirik erkak ham, ayol ham Turkiyadan.",
+   "pops": [
+    {
+     "text": "IKKALASI HAM TURKIYADAN!",
+     "color": "#ff8fc7",
+     "size": 70,
+     "word": 16
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.4,
+     "word": 5
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 16
+    },
+    {
+     "type": "chime",
+     "gain": 0.35,
+     "word": 26
+    }
+   ],
+   "visual": "DNK spirali, bitta bo‘lagi yonib «UIVER SINDROMI» yozuvi; tezlashgan o‘sish grafigi. So‘ng ikki siluet (erkak va ayol) bitta Turkiya xaritasi konturi ustida yonma-yon turadi."
+  },
+  {
+   "id": "eye1",
+   "chapter": 2,
+   "avatar": "surprised",
+   "art": "eye_pop",
+   "text": "Sidney de Karvalyo Meskita. Ko‘zini eng uzoqqa chiqara oladigan erkak. Braziliyalik Sidney ko‘z soqqasini kosasidan 18,2 millimetr tashqariga chiqara oladi.",
+   "subtitle": "Sidney de Karvalyo Meskita. Ko‘zini eng uzoqqa chiqara oladigan erkak. Braziliyalik Sidney ko‘z soqqasini kosasidan 18,2{5} millimetr tashqariga chiqara oladi.",
+   "speech": "Sidney de Karvalyo Meskita. Ko‘zini eng uzoqqa chiqara oladigan erkak. Braziliyalik Sidney ko‘z soqqasini kosasidan o‘n sakkiz butun o‘ndan ikki millimetr tashqariga chiqara oladi.",
+   "title": 4,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "pop",
+     "gain": 0.45,
+     "word": 17
+    }
+   ],
+   "visual": "3-rekord sarlavhasi. Katta multfilm ko‘z (yon kesimda): ko‘z kosasi va soqqa; soqqa oldinga siljiydi, o‘lchov chizig‘i va «18,2 MM» hisoblagichi."
+  },
+  {
+   "id": "eye2",
+   "chapter": 2,
+   "avatar": "pointing",
+   "art": "eye_safe",
+   "text": "U bu qobiliyatini to‘qqiz yoshida, ko‘zguga qarab tasodifan kashf etgan. Shifokorlar buni noyob, ammo zararsiz xususiyat deyishgan. Lekin iltimos, buni uyda takrorlashga urinmang!",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "chime",
+     "gain": 0.4,
+     "word": 8
+    },
+    {
+     "type": "buzz",
+     "gain": 0.3,
+     "word": 17
+    }
+   ],
+   "visual": "Ko‘zgu ichida bola siluetidagi multfilm ko‘zlar; so‘ng shifokor stetoskop bilan yashil ✓; oxirida katta «TAKRORLAMANG!» ogohlantirish belgisi."
+  },
+  {
+   "id": "skin1",
+   "chapter": 3,
+   "avatar": "surprised",
+   "art": "skin_stretch",
+   "text": "Garri Tyorner. Dunyodagi eng cho‘ziluvchan teri egasi. Britaniyalik Garri qorin terisini 15,8 santimetrgacha cho‘za oladi.",
+   "subtitle": "Garri Tyorner. Dunyodagi eng cho‘ziluvchan teri egasi. Britaniyalik Garri qorin terisini 15,8{5} santimetrgacha cho‘za oladi.",
+   "speech": "Garri Tyorner. Dunyodagi eng cho‘ziluvchan teri egasi. Britaniyalik Garri qorin terisini o‘n besh butun o‘ndan sakkiz santimetrgacha cho‘za oladi.",
+   "title": 2,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "squish",
+     "gain": 0.4,
+     "dur": 1.5,
+     "word": 13
+    }
+   ],
+   "visual": "4-rekord sarlavhasi. Qorin terisi (sxematik qatlam) qisqichsiz, qo‘l bilan rezinadek cho‘ziladi; yonida chizg‘ich, hisoblagich 15,8 sm."
+  },
+  {
+   "id": "skin2",
+   "chapter": 3,
+   "avatar": "talking",
+   "art": "collagen",
+   "text": "Sababi Ehlers-Danlos sindromi, ya’ni biriktiruvchi to‘qimalarning tug‘ma zaifligi. Bu holatda teriga mustahkamlik beruvchi kollagen tolalari odatdagidek ishlamaydi, shuning uchun teri va bo‘g‘imlar juda egiluvchan bo‘ladi.",
+   "speech": "Sababi Ehlers-Danlos sindromi, ya‘ni biriktiruvchi to‘qimalarning tug‘ma zaifligi. Bu holatda teriga mustahkamlik beruvchi kollagen tolalari odatdagidek ishlamaydi, shuning uchun teri va bo‘g‘imlar juda egiluvchan bo‘ladi.",
+   "pops": [
+    {
+     "text": "KOLLAGEN",
+     "color": "#7fd8ff",
+     "word": 13
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.4,
+     "word": 0
+    }
+   ],
+   "visual": "Mikroskop doirasi: chapda zich, tartibli kollagen tolalari («ODATDA»), o‘ngda bo‘sh, to‘lqinsimon tolalar («EHLERS-DANLOS»); oxirida egiluvchan bo‘g‘im sxemasi."
+  },
+  {
+   "id": "tongue1",
+   "chapter": 4,
+   "avatar": "laughing",
+   "art": "tongue",
+   "text": "Nik Stoeberl. Dunyodagi eng uzun til egasi. Kaliforniyalik Nikning tili uchidan yopiq yuqori labining o‘rtasigacha 10,1 santimetr.",
+   "subtitle": "Nik Stoeberl. Dunyodagi eng uzun til egasi. Kaliforniyalik Nikning tili uchidan yopiq yuqori labining o‘rtasigacha 10,1{4} santimetr.",
+   "speech": "Nik Stoeberl. Dunyodagi eng uzun til egasi. Kaliforniyalik Nikning tili uchidan yopiq yuqori labining o‘rtasigacha o‘n butun o‘ndan bir santimetr.",
+   "title": 2,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 16
+    }
+   ],
+   "visual": "5-rekord sarlavhasi. Multfilm yuz (umumlashtirilgan), til chiqadi; o‘lchov chizig‘i til uchidan yuqori lab o‘rtasigacha, hisoblagich 10,1 sm."
+  },
+  {
+   "id": "tongue2",
+   "chapter": 4,
+   "avatar": "pointing",
+   "art": "tongue_compare",
+   "text": "Taqqoslash uchun, erkaklarda tilning o‘rtacha uzunligi 8,5 santimetr atrofida. Nik esa tilini mo‘yqalam o‘rnida ishlatib, rasm ham chiza oladi.",
+   "subtitle": "Taqqoslash uchun, erkaklarda tilning o‘rtacha uzunligi 8,5{2} santimetr atrofida. Nik esa tilini mo‘yqalam o‘rnida ishlatib, rasm ham chiza oladi.",
+   "speech": "Taqqoslash uchun, erkaklarda tilning o‘rtacha uzunligi sakkiz yarim santimetr atrofida. Nik esa tilini mo‘yqalam o‘rnida ishlatib, rasm ham chiza oladi.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 9
+    },
+    {
+     "type": "drip",
+     "gain": 0.3,
+     "dur": 1.5,
+     "word": 15
+    }
+   ],
+   "visual": "Ikki ustunli diagramma: «O‘RTACHA ERKAK 8,5 SM» va «NIK 10,1 SM». So‘ng molbert, til-mo‘yqalam izidan rangli chiziqlar chiziladi."
+  },
+  {
+   "id": "nose1",
+   "chapter": 5,
+   "avatar": "talking",
+   "art": "nose",
+   "text": "Mehmet O‘zyurek. Tirik inson orasidagi eng uzun burun egasi. Turkiyalik Mehmetning burni qanshardan uchigacha 8,8 santimetr bo‘lgan.",
+   "subtitle": "Mehmet O‘zyurek. Tirik inson orasidagi eng uzun burun egasi. Turkiyalik Mehmetning burni qanshardan uchigacha 8,8{4} santimetr bo‘lgan.",
+   "speech": "Mehmet O‘zyurek. Tirik inson orasidagi eng uzun burun egasi. Turkiyalik Mehmetning burni qanshardan uchigacha sakkiz butun o‘ndan sakkiz santimetr bo‘lgan.",
+   "title": 2,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "chime",
+     "gain": 0.4,
+     "word": 15
+    }
+   ],
+   "visual": "6-rekord sarlavhasi. Yon tomondan sxematik profil (umumlashtirilgan, karikaturasiz); qanshardan burun uchigacha o‘lchov chizig‘i, hisoblagich 8,8 sm."
+  },
+  {
+   "id": "nose2",
+   "chapter": 5,
+   "avatar": "talking",
+   "art": "memorial",
+   "text": "U bu unvonni uch marta tasdiqlagan: 2001, 2010 va 2021-yillarda. Mehmet 2023-yilda 75 yoshida vafot etgan, ammo uning nomi rekordlar tarixida qoldi.",
+   "subtitle": "U bu unvonni uch marta tasdiqlagan: 2001,{3} 2010{3} va 2021-yillarda.{5} Mehmet 2023-yilda{5} 75{2} yoshida vafot etgan, ammo uning nomi rekordlar tarixida qoldi.",
+   "speech": "U bu unvonni uch marta tasdiqlagan: ikki ming birinchi, ikki ming o‘ninchi va ikki ming yigirma birinchi yillarda. Mehmet ikki ming yigirma uchinchi yilda yetmish besh yoshida vafot etgan, ammo uning nomi rekordlar tarixida qoldi.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "thud",
+     "gain": 0.35,
+     "word": 6
+    },
+    {
+     "type": "thud",
+     "gain": 0.35,
+     "word": 7
+    },
+    {
+     "type": "thud",
+     "gain": 0.35,
+     "word": 9
+    }
+   ],
+   "visual": "Ochiq rekordlar kitobi (umumiy, logotipsiz), sahifalarda 2001 · 2010 · 2021 muhrlari birin-ketin bosiladi; so‘ng yumshoq yorug‘likda sham va «XOTIRASIGA» yozuvi."
+  },
+  {
+   "id": "mouth1",
+   "chapter": 6,
+   "avatar": "laughing",
+   "art": "mouth_gape",
+   "text": "Samanta Ramsdell. Ayollar orasida eng keng ochiladigan og‘iz egasi. Amerikalik Samanta og‘zini vertikal holatda 6,52 santimetrgacha ocha oladi.",
+   "subtitle": "Samanta Ramsdell. Ayollar orasida eng keng ochiladigan og‘iz egasi. Amerikalik Samanta og‘zini vertikal holatda 6,52{5} santimetrgacha ocha oladi.",
+   "speech": "Samanta Ramsdell. Ayollar orasida eng keng ochiladigan og‘iz egasi. Amerikalik Samanta og‘zini vertikal holatda olti butun yuzdan ellik ikki santimetrgacha ocha oladi.",
+   "title": 2,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 16
+    }
+   ],
+   "visual": "7-rekord sarlavhasi. Multfilm og‘iz katta ochiladi; vertikal o‘lchov chizig‘i, hisoblagich 6,52 sm."
+  },
+  {
+   "id": "mouth2",
+   "chapter": 6,
+   "avatar": "pointing",
+   "art": "caliper",
+   "text": "O‘lchovni tish shifokori maxsus shtangensirkul bilan, Ginnes hakami ishtirokida o‘tkazgan. Samanta bu xususiyatiga hazil bilan qaraydi, u komediya sohasida ishlaydi.",
+   "pops": [
+    {
+     "text": "TASDIQLANDI",
+     "color": "#5be37d",
+     "size": 90,
+     "word": 7
+    }
+   ],
+   "sfx": [
+    {
+     "type": "servo",
+     "gain": 0.3,
+     "word": 4
+    },
+    {
+     "type": "thud",
+     "gain": 0.4,
+     "word": 7
+    }
+   ],
+   "visual": "Tish shifokori kabineti: shtangensirkul og‘iz balandligini o‘lchaydi; yonida hakam qog‘ozga belgi qo‘yadi, «TASDIQLANDI» muhri. Oxirida mikrofon va sahna chirog‘i."
+  },
+  {
+   "id": "hand1",
+   "chapter": 7,
+   "avatar": "surprised",
+   "art": "small_hands",
+   "text": "Afshin G‘odirzoda. Dunyodagi eng kichik qo‘llar egasi. Eronlik Afshinning chap qo‘li 6,7, o‘ng qo‘li esa 6,4 santimetr.",
+   "subtitle": "Afshin G‘odirzoda. Dunyodagi eng kichik qo‘llar egasi. Eronlik Afshinning chap qo‘li 6,7,{4} o‘ng qo‘li esa 6,4{4} santimetr.",
+   "speech": "Afshin G‘odirzoda. Dunyodagi eng kichik qo‘llar egasi. Eronlik Afshinning chap qo‘li olti butun o‘ndan yetti, o‘ng qo‘li esa olti butun o‘ndan to‘rt santimetr.",
+   "title": 2,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 9
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 12
+    }
+   ],
+   "visual": "8-rekord sarlavhasi. Ikki kichik multfilm kaft chiqadi, har biri ostida chizg‘ich: «CHAP 6,7 SM», «O‘NG 6,4 SM»."
+  },
+  {
+   "id": "hand2",
+   "chapter": 7,
+   "avatar": "pointing",
+   "art": "hands_compare",
+   "text": "Qo‘llar o‘rta barmoq uchidan bilak burmasigacha o‘lchanadi. Uning qo‘llari o‘rtacha kattalarnikidan qariyb uch baravar qisqa. Qizig‘i, eng katta qo‘llar rekordi esa birinchi qahramonimiz Sulton Ko‘senga tegishli.",
+   "pops": [
+    {
+     "text": "×3",
+     "color": "#ffd23f",
+     "size": 130,
+     "word": 12
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 12
+    },
+    {
+     "type": "chime",
+     "gain": 0.35,
+     "word": 24
+    }
+   ],
+   "visual": "Qo‘l sxemasi: o‘rta barmoq uchidan bilak burmasigacha o‘lchov chizig‘i. So‘ng uchta kichik kaft bitta o‘rtacha kattalar kaftiga teng ekani ko‘rsatiladi. Oxirida juda katta va juda kichik kaft yonma-yon: «ENG KATTA» va «ENG KICHIK»."
+  },
+  {
+   "id": "teeth1",
+   "chapter": 8,
+   "avatar": "surprised",
+   "art": "teeth",
+   "text": "Kalpana Balan. Eng ko‘p tishga ega ayol. Hindistonlik Kalpananing og‘zida odatdagi 32 ta o‘rniga 38 ta tabiiy tish bor.",
+   "subtitle": "Kalpana Balan. Eng ko‘p tishga ega ayol. Hindistonlik Kalpananing og‘zida odatdagi 32{2} ta o‘rniga 38{2} ta tabiiy tish bor.",
+   "speech": "Kalpana Balan. Eng ko‘p tishga ega ayol. Hindistonlik Kalpananing og‘zida odatdagi o‘ttiz ikki ta o‘rniga o‘ttiz sakkiz ta tabiiy tish bor.",
+   "title": 2,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 16
+    }
+   ],
+   "visual": "9-rekord sarlavhasi. Tish qatori sxemasi: 32 ta tish, «38» aytilganda 6 ta qo‘shimcha tish (4 pastki, 2 yuqori) yarqirab chiqadi; hisoblagich 32 → 38."
+  },
+  {
+   "id": "teeth2",
+   "chapter": 8,
+   "avatar": "talking",
+   "art": "hyperdontia",
+   "text": "Bu holat giperdontiya deb ataladi. Qo‘shimcha tishlar o‘smirlik yillarida chiqa boshlagan: to‘rttasi pastki jag‘da, ikkitasi yuqori jag‘da. Kalpana ular tufayli og‘riq sezmaydi.",
+   "pops": [
+    {
+     "text": "GIPERDONTIYA",
+     "color": "#7fd8ff",
+     "size": 90,
+     "word": 2
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 11
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 14
+    },
+    {
+     "type": "chime",
+     "gain": 0.35,
+     "word": 21
+    }
+   ],
+   "visual": "«GIPERDONTIYA» sarlavhasi; jag‘ sxemasida pastki jag‘da 4 ta, yuqori jag‘da 2 ta qo‘shimcha tish ajratib ko‘rsatiladi; oxirida yashil ✓ «OG‘RIQSIZ»."
+  },
+  {
+   "id": "hair1",
+   "chapter": 9,
+   "avatar": "talking",
+   "art": "hair_follicle",
+   "text": "Supatra Sasuphan. Ginnes uni 2010-yilda dunyodagi eng serjun qiz deb tan olgan. Tailandlik Supatra tug‘ma gipertrixoz, ya’ni Ambras sindromi bilan tug‘ilgan: yuzi va tanasini qalin tuklar qoplagan.",
+   "subtitle": "Supatra Sasuphan. Ginnes uni 2010-yilda{4} dunyodagi eng serjun qiz deb tan olgan. Tailandlik Supatra tug‘ma gipertrixoz, ya’ni Ambras sindromi bilan tug‘ilgan: yuzi va tanasini qalin tuklar qoplagan.",
+   "speech": "Supatra Sasupan. Ginnes uni ikki ming o‘ninchi yilda dunyodagi eng serjun qiz deb tan olgan. Tailandlik Supatra tug‘ma gipertrixoz, ya‘ni Ambras sindromi bilan tug‘ilgan: yuzi va tanasini qalin tuklar qoplagan.",
+   "title": 2,
+   "pops": [
+    {
+     "text": "AMBRAS SINDROMI",
+     "color": "#ff8fc7",
+     "size": 80,
+     "word": 17
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "chime",
+     "gain": 0.35,
+     "word": 10
+    }
+   ],
+   "visual": "10-rekord sarlavhasi. Teri kesimi sxemasi: tuk follikulalari, tuklar sekin o‘sib chiqadi; «GIPERTRIXOZ» yorlig‘i. Odam yuzi chizilmaydi."
+  },
+  {
+   "id": "hair2",
+   "chapter": 9,
+   "avatar": "talking",
+   "art": "chromosome",
+   "text": "Ilgari bunday holatni noto‘g‘ri ravishda «bo‘ri odam sindromi» deb atashgan. Aslida bu xromosoma bilan bog‘liq, juda kam uchraydigan genetik holat: O‘rta asrlardan beri bor-yo‘g‘i ellikka yaqin holat qayd etilgan.",
+   "pops": [
+    {
+     "text": "~50 HOLAT",
+     "color": "#ffd23f",
+     "word": 24
+    }
+   ],
+   "sfx": [
+    {
+     "type": "buzz",
+     "gain": 0.25,
+     "word": 3
+    },
+    {
+     "type": "chime",
+     "gain": 0.35,
+     "word": 10
+    },
+    {
+     "type": "tick",
+     "gain": 0.3,
+     "dur": 1.5,
+     "word": 24
+    }
+   ],
+   "visual": "«BO‘RI ODAM» yozuvi qizil chiziq bilan o‘chiriladi; o‘rniga xromosoma juftligi va «GENETIK HOLAT» belgisi; vaqt chizig‘i (O‘rta asrlar → bugun) bo‘ylab ~50 nuqta yonadi."
+  },
+  {
+   "id": "outro",
+   "chapter": -1,
+   "avatar": "pointing",
+   "art": "subscribe",
+   "text": "Har bir inson tanasi o‘zgacha va betakror. Kanalni yo‘qotib qo‘ymaslik uchun kanalga obuna bo‘lishni unutmang!",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.4,
+     "word": 0
+    },
+    {
+     "type": "chime",
+     "gain": 0.45,
+     "word": 12
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 14
+    }
+   ],
+   "badge": {
+    "text": "OBUNA BO‘LING!",
+    "icon": "bell",
+    "tap": true,
+    "word": 12
+   },
+   "visual": "10 ta rekord ikonkasi tepada qator bo‘lib chiqadi; o‘rtada «KANALNI YO‘QOTIB QO‘YMANG!», pastda qo‘ng‘iroqchali qizil «OBUNA BO‘LING!» tugmasi va bosish animatsiyasi."
+  }
+ ]
+}

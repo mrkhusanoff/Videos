@@ -17,4 +17,4 @@ const rows = ep.scenes.map((s, n) => {
   const esc = x => String(x).replace(/\|/g, '\\|');
   return `| ${n + 1} | ${a.toFixed(1)}–${b.toFixed(1)} s | ${MOOD[s.avatar] || s.avatar} | ${esc(s.text)} | ${esc(s.visual || '')} | ${esc((s.subtitle || s.text).replace(/\{\d+\}/g, ''))} |`;
 });
-console.log(`| # | Vaqt | Qorbobo holati | ElevenLabs ovoz matni | Ekrandagi vizual | Subtitr |\n|---|---|---|---|---|---|\n${rows.join('\n')}`);
+console.log(`| # | Vaqt | Personaj holati | ElevenLabs ovoz matni | Ekrandagi vizual | Subtitr |\n|---|---|---|---|---|---|\n${rows.join('\n')}`);
