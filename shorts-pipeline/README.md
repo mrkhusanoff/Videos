@@ -112,3 +112,20 @@ Sahifa: `web/records.html` + `web/records.js` (explainer asosida; 10 ta rekord, 
 - Sanab boruvchi o‘lchov hisoblagichlari (`counter`), o‘lchov chiziqlari (`dimLine`)
 
 Build: `node src/build.mjs episodes/anatomik-rekordchilar.json`
+
+## 16:9 English: «10 record-breaking cities» (1920x1080)
+
+Sahifa: `web/cities.html` + `web/cities.js` (records.js asosida; shahar illyustratsiyalari kod bilan chizilgan: umumiy siluetlar, xarita sxemalari, hisoblagichlar; real foto va logotip yo‘q).
+Epizod: `episodes/record-cities-en.json` (inglizcha ovoz, subtitr va ekran yozuvlari).
+
+Ovoz uchun yangi `voice.provider: "kokoro"` — lokal Kokoro-82M (Apache-2.0) modeli, API krediti sarflanmaydi
+(ElevenLabs bepul limiti tugaganda). So‘z vaqtlari `faster-whisper` bilan olinib, `speech` matni so‘zlariga moslanadi (`src/kokoro_tts.py`).
+
+```bash
+python3 -m venv ~/tts/venv && ~/tts/venv/bin/pip install kokoro-onnx soundfile faster-whisper
+curl -L -o ~/tts/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+curl -L -o ~/tts/voices-v1.0.bin  https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+KOKORO_PYTHON=~/tts/venv/bin/python KOKORO_DIR=~/tts node src/build.mjs episodes/record-cities-en.json
+```
+
+ElevenLabs bilan qayta ovozlash: epizoddagi `voice` ni `{"id": "<voice_id>", "model": "eleven_multilingual_v2", "language": "en"}` ga almashtiring (`provider` ni olib tashlang); qolgan hammasi o‘zgarmaydi.

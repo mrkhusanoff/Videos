@@ -18,8 +18,11 @@ export async function synthesizeScenes(episode, outDir) {
   const lead = 0.04, trail = 0.12;                                              // so'zlardan oldin/keyin qoldiriladigan sukunat
   await fs.mkdir(outDir, { recursive: true });
 
-  const mode = key ? 'elevenlabs' : 'placeholder';
-  console.log(key
+  // voice.provider: "kokoro" -> local Kokoro-82M (no API credits; see src/kokoro_tts.py and README)
+  const kokoro = episode.voice?.provider === 'kokoro';
+  const mode = kokoro ? 'kokoro' : key ? 'elevenlabs' : 'placeholder';
+  if (kokoro) console.log(`TTS: Kokoro (voice=${episode.voice.id}, speed=${episode.voice.speed ?? 1}, tempo=${tempo})`);
+  else console.log(key
     ? `TTS: ElevenLabs (model=${model}, voice=${voice}, til=${language}, tempo=${tempo})`
     : 'TTS: ELEVENLABS_API_KEY topilmadi -> sintetik placeholder ovoz ishlatiladi');
 
@@ -27,7 +30,17 @@ export async function synthesizeScenes(episode, outDir) {
   for (const [n, scene] of episode.scenes.entries()) {
     const base = path.join(outDir, `scene_${String(n).padStart(2, '0')}`);
     const wav = `${base}.wav`;
-    if (key) {
+    // Boshidagi/oxiridagi sukunatni kesish + tempo; so'z vaqtlarini moslash
+    const trimInto = async (src, ws) => {
+      // Boshidagi va oxiridagi ortiqcha sukunatni kesamiz, so'z vaqtlarini shunga siljitamiz
+      const from = Math.max(0, ws[0].start - lead), to = ws[ws.length - 1].end + trail;
+      const af = [`atrim=start=${from.toFixed(3)}:end=${to.toFixed(3)}`, 'asetpts=PTS-STARTPTS'];
+      if (tempo !== 1) af.push(`atempo=${tempo}`);
+      af.push('afade=t=in:d=0.02', `afade=t=out:st=${Math.max(0, (to - from) / tempo - 0.06).toFixed(3)}:d=0.06`);
+      await run('ffmpeg', ['-y', '-i', src, '-af', af.join(','), '-ac', '1', '-ar', '44100', wav]);
+      words.push(ws.map(w => ({ ...w, start: +((w.start - from) / tempo).toFixed(3), end: +((w.end - from) / tempo).toFixed(3) })));
+    };
+    if (kokoro || key) {
       // script: "cyrillic" -> matn ovozga o'zbek kirill yozuvida yuboriladi: ingliz tilli ovozlar x/h/q/r ni
       // lotin yozuvida ko'pincha yutib yuboradi, kirillda (х, ҳ, қ, р) ancha aniq aytadi. Subtitr lotinda qoladi.
       // speech: ovoz uchun alohida matn (masalan ba'zi -> ba‘zi, raqamlar so'z bilan); subtitr text/subtitle'dan olinadi
@@ -35,6 +48,19 @@ export async function synthesizeScenes(episode, outDir) {
       const spoken = episode.voice?.script === 'cyrillic' ? toCyrillic(say) : say;
       const hash = crypto.createHash('sha1').update(JSON.stringify([spoken, voice, model, language, settings])).digest('hex').slice(0, 12);
       const mp3 = `${base}_${hash}.mp3`, align = `${base}_${hash}.json`;   // kesh: matn o'zgarmasa qayta pul to'lanmaydi
+      if (kokoro) {
+        const k = episode.voice, kh = crypto.createHash('sha1').update(JSON.stringify([spoken, k.id, k.speed, k.lang])).digest('hex').slice(0, 12);
+        const kwav = `${base}_${kh}_kokoro.wav`, kjson = `${base}_${kh}_kokoro.json`;
+        if (!(await exists(kwav)) || !(await exists(kjson))) {
+          const txt = `${base}_${kh}.txt`; await fs.writeFile(txt, spoken);
+          const py = process.env.KOKORO_PYTHON || 'python3', dir = process.env.KOKORO_DIR || '.';
+          const log = await run(py, [path.join(path.dirname(new URL(import.meta.url).pathname), 'kokoro_tts.py'),
+            path.join(dir, 'kokoro-v1.0.onnx'), path.join(dir, 'voices-v1.0.bin'), k.id, String(k.speed ?? 1), k.lang || 'en-us', txt, kwav, kjson]);
+          console.log(`  ✓ ${scene.id}: ${String(log).trim().split('\n').pop()}`);
+        }
+        await trimInto(kwav, JSON.parse(await fs.readFile(kjson, 'utf8')).words);
+        files.push(wav); continue;
+      }
       if (!(await exists(mp3)) || !(await exists(align))) {
         const res = await fetch(`${API}/${voice}/with-timestamps?output_format=mp3_44100_128`, {
           method: 'POST',
@@ -47,14 +73,7 @@ export async function synthesizeScenes(episode, outDir) {
         await fs.writeFile(align, JSON.stringify(j.alignment));
         console.log(`  ✓ ${scene.id}`);
       }
-      const ws = wordsFromAlignment(JSON.parse(await fs.readFile(align, 'utf8')));
-      // Boshidagi va oxiridagi ortiqcha sukunatni kesamiz, so'z vaqtlarini shunga siljitamiz
-      const from = Math.max(0, ws[0].start - lead), to = ws[ws.length - 1].end + trail;
-      const af = [`atrim=start=${from.toFixed(3)}:end=${to.toFixed(3)}`, 'asetpts=PTS-STARTPTS'];
-      if (tempo !== 1) af.push(`atempo=${tempo}`);
-      af.push('afade=t=in:d=0.02', `afade=t=out:st=${Math.max(0, (to - from) / tempo - 0.06).toFixed(3)}:d=0.06`);
-      await run('ffmpeg', ['-y', '-i', mp3, '-af', af.join(','), '-ac', '1', '-ar', '44100', wav]);
-      words.push(ws.map(w => ({ ...w, start: +((w.start - from) / tempo).toFixed(3), end: +((w.end - from) / tempo).toFixed(3) })));
+      await trimInto(mp3, wordsFromAlignment(JSON.parse(await fs.readFile(align, 'utf8'))));
     } else {
       const wc = scene.text.split(/\s+/).length;
       const dur = (wc * 0.40 + 0.5).toFixed(2);

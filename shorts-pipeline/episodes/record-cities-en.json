@@ -1,0 +1,675 @@
+{
+ "id": "record-cities-en",
+ "page": "web/cities.html",
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+ },
+ "title": "10 RECORD-BREAKING CITIES",
+ "chapters": [
+  {
+   "name": "DUBAI",
+   "record": "TALLEST BUILDING ON EARTH",
+   "country": "UNITED ARAB EMIRATES"
+  },
+  {
+   "name": "ASHGABAT",
+   "record": "MOST WHITE MARBLE BUILDINGS",
+   "country": "TURKMENISTAN"
+  },
+  {
+   "name": "NEW YORK",
+   "record": "LARGEST CITY BY AREA",
+   "country": "USA"
+  },
+  {
+   "name": "TOKYO",
+   "record": "BUSIEST RAILWAY STATION",
+   "country": "JAPAN"
+  },
+  {
+   "name": "JAKARTA",
+   "record": "MOST POPULOUS CITY (UN 2025)",
+   "country": "INDONESIA"
+  },
+  {
+   "name": "VIENNA",
+   "record": "MOST LIVEABLE CITY (EIU)",
+   "country": "AUSTRIA"
+  },
+  {
+   "name": "PARIS",
+   "record": "MOST ELEGANT CITY",
+   "country": "FRANCE"
+  },
+  {
+   "name": "OYMYAKON",
+   "record": "COLDEST INHABITED PLACE",
+   "country": "RUSSIA"
+  },
+  {
+   "name": "VATICAN CITY",
+   "short": "VATICAN",
+   "record": "SMALLEST COUNTRY",
+   "country": "HOLY SEE"
+  },
+  {
+   "name": "MANILA",
+   "record": "DENSEST CITY PROPER",
+   "country": "PHILIPPINES"
+  }
+ ],
+ "voice": {
+  "provider": "kokoro",
+  "id": "am_michael",
+  "name": "Kokoro-82M am_michael (local, Apache-2.0); ElevenLabs free quota was nearly used up",
+  "lang": "en-us",
+  "speed": 1.0,
+  "tempo": 1.08
+ },
+ "avatar": {
+  "image": "assets/avatar/toj/toj.png",
+  "name": "mrkhusanoff",
+  "mouth": [
+   0.222,
+   0.79,
+   0.11
+  ]
+ },
+ "gap": 0.45,
+ "tail": 1.8,
+ "sfxGain": 0.6,
+ "music": {
+  "gain": 0.11
+ },
+ "sources": {
+  "Burj Khalifa 828 m": "https://www.guinnessworldrecords.com/world-records/tallest-building-in-the-world",
+  "Ciel Dubai Marina, tallest hotel": "https://www.zawya.com/en/press-release/companies-news/ciel-dubai-marina-vignette-collection-by-ihg-crowned-as-the-worlds-tallest-hotel-by-guinness-world-records-m6hwr1qm",
+  "Deep Dive Dubai 60.02 m": "https://www.euronews.com/2021/07/14/dubai-breaks-world-record-for-deepest-pool",
+  "Ashgabat white marble": "https://www.guinnessworldrecords.com/world-records/highest-density-of-white-marble-clad-buildings",
+  "Ashgabat architectural star": "https://www.guinnessworldrecords.com/world-records/99661-largest-architectural-star",
+  "Alem Ferris wheel": "https://www.guinnessworldrecords.com/news/2012/5/turkmenistan-builds-largest-indoor-ferris-wheel-42157",
+  "New York largest city (area)": "https://www.guinnessworldrecords.com/world-records/65055-largest-city-area",
+  "Grand Central platforms": "https://www.guinnessworldrecords.com/world-records/largest-railway-station-no-of-platforms",
+  "Shinjuku busiest station": "https://en.wikipedia.org/wiki/Shinjuku_Station",
+  "Jakarta UN WUP 2025": "https://www.un.org/en/node/236908",
+  "Vienna EIU 99.1": "https://www.ansa.it/nuova_europa/en/news/sections/news/2019/09/04/eiu-report-vienna-most-liveable-city-in-the-world_e9701865-10b3-4b67-b386-9cc2927aebd8.html",
+  "EIU 2026 (Copenhagen 1st)": "https://www.forbes.com/sites/laurabegleybloom/2026/07/07/the-10-best-cities-to-live-in-the-world-in-2026-according-to-the-global-liveability-index/",
+  "Paris most elegant city": "https://www.guinnessworldrecords.com/world-records/505033-most-elegant-city",
+  "Oymyakon": "https://www.guinnessworldrecords.com/world-records/lowest-temperature-inhabited",
+  "Vatican lowest population": "https://www.guinnessworldrecords.com/world-records/lowest-population-country",
+  "Manila 2020 census": "https://rssoncr.psa.gov.ph/content/2020-census-population-and-housing-results-city-manila",
+  "Guinness densest city (Dhaka)": "https://www.guinnessworldrecords.com/world-records/108626-most-densely-populated-city"
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "chapter": -1,
+   "avatar": "laughing",
+   "art": "intro",
+   "text": "Welcome to the channel! Today we're counting down 10 cities that made it into the record books, from the tallest building on Earth to the coldest village where people live.",
+   "subtitle": "Welcome to the channel! Today we're counting down 10{1} cities that made it into the record books, from the tallest building on Earth to the coldest village where people live.",
+   "speech": "Welcome to the channel! Today we're counting down ten cities that made it into the record books, from the tallest building on Earth to the coldest village where people live.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "word": 0,
+     "gain": 0.45
+    },
+    {
+     "type": "chime",
+     "word": 6,
+     "gain": 0.4
+    }
+   ],
+   "visual": "Light rays and confetti behind “WELCOME TO THE CHANNEL!”; a red ribbon “10 RECORD-BREAKING CITIES”; ten round city icons pop in one by one (tower, marble dome, skyline, train, crowd, ferris wheel, Eiffel-style tower, snowflake, dome, dense blocks)."
+  },
+  {
+   "id": "dubai1",
+   "chapter": 0,
+   "avatar": "surprised",
+   "art": "dubai_tower",
+   "text": "Number 1: Dubai, United Arab Emirates. A city that collects world records on purpose. Its Burj Khalifa is the tallest building on Earth: 828 metres.",
+   "subtitle": "Number 1: Dubai, United Arab Emirates. A city that collects world records on purpose. Its Burj Khalifa is the tallest building on Earth: 828{4} metres.",
+   "speech": "Number one: Dubai, United Arab Emirates. A city that collects world records on purpose. Its Burj Khalifa is the tallest building on Earth: eight hundred and twenty-eight metres.",
+   "title": 6,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "servo",
+     "word": 15,
+     "gain": 0.35
+    },
+    {
+     "type": "boom",
+     "word": 23,
+     "gain": 0.45
+    }
+   ],
+   "visual": "Desert dusk skyline; a stylised needle tower rises floor by floor next to height markers, a 0–828 m counter climbs with it; tiny Eiffel-style (330 m) silhouette shown for scale."
+  },
+  {
+   "id": "dubai2",
+   "chapter": 0,
+   "avatar": "pointing",
+   "art": "dubai_hotel_pool",
+   "text": "Dubai also has the tallest hotel, Ciel Dubai Marina, at 377 metres. And Deep Dive Dubai is the deepest pool for diving: 60.02 metres deep.",
+   "subtitle": "Dubai also has the tallest hotel, Ciel Dubai Marina, at 377{4} metres. And Deep Dive Dubai is the deepest pool for diving: 60.02{4} metres deep.",
+   "speech": "Dubai also has the tallest hotel, See-ell Dubai Marina, at three hundred and seventy-seven metres. And Deep Dive Dubai is the deepest pool for diving: sixty point zero two metres deep.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "chime",
+     "word": 10,
+     "gain": 0.35
+    },
+    {
+     "type": "bubble",
+     "word": 13,
+     "gain": 0.45
+    },
+    {
+     "type": "drip",
+     "word": 22,
+     "gain": 0.4
+    }
+   ],
+   "visual": "Left: slim hotel tower with a 377 m bracket. Right: cross-section of a deep pool, a diver sinks past depth marks to 60.02 m while bubbles rise."
+  },
+  {
+   "id": "ashgabat1",
+   "chapter": 1,
+   "avatar": "surprised",
+   "art": "marble_city",
+   "text": "Number 2: Ashgabat, Turkmenistan. The white marble city. Guinness counted 543 buildings clad in 4.5 million square metres of white marble, packed into just 22 square kilometres.",
+   "subtitle": "Number 2: Ashgabat, Turkmenistan. The white marble city. Guinness counted 543{4} buildings clad in 4.5{3} million square metres of white marble, packed into just 22{1} square kilometres.",
+   "speech": "Number two: Ashgabat, Turkmenistan. The white marble city. Guinness counted five hundred and forty-three buildings clad in four point five million square metres of white marble, packed into just twenty-two square kilometres.",
+   "title": 4,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "tick",
+     "word": 10,
+     "gain": 0.35
+    },
+    {
+     "type": "chime",
+     "word": 12,
+     "gain": 0.35
+    }
+   ],
+   "visual": "A 22 km² square on a map fills with white marble blocks; counter to 543 buildings; marble tile area counter to 4.5 million m²."
+  },
+  {
+   "id": "ashgabat2",
+   "chapter": 1,
+   "avatar": "pointing",
+   "art": "star_wheel",
+   "text": "Its TV tower carries the largest architectural star on Earth: 3,240 square metres. And the Alem centre holds the largest Ferris wheel in an enclosed building.",
+   "subtitle": "Its TV tower carries the largest architectural star on Earth: 3,240{6} square metres. And the Alem centre holds the largest Ferris wheel in an enclosed building.",
+   "speech": "Its TV tower carries the largest architectural star on Earth: three thousand two hundred and forty square metres. And the Alem centre holds the largest Ferris wheel in an enclosed building.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "chime",
+     "word": 7,
+     "gain": 0.4
+    },
+    {
+     "type": "servo",
+     "word": 20,
+     "gain": 0.35
+    }
+   ],
+   "visual": "Left: tall tower with a glowing eight-pointed star; area counter 3,240 m². Right: a ferris wheel turning inside a glass dome."
+  },
+  {
+   "id": "ny1",
+   "chapter": 2,
+   "avatar": "surprised",
+   "art": "ny_area",
+   "text": "Number 3: New York, USA. Guinness lists Greater New York as the largest city by area: 11,344 square kilometres, home to about 21 million people.",
+   "subtitle": "Number 3: New York, USA. Guinness lists Greater New York as the largest city by area: 11,344{6} square kilometres, home to about 21{1} million people.",
+   "speech": "Number three: New York, U.S.A. Guinness lists Greater New York as the largest city by area: eleven thousand three hundred and forty-four square kilometres, home to about twenty-one million people.",
+   "title": 5,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "boom",
+     "word": 16,
+     "gain": 0.4
+    }
+   ],
+   "visual": "Night skyline; a schematic metro-area blob spreads outward from the skyline across a grid map, area counter climbs to 11,344 km²; population tag 21 million."
+  },
+  {
+   "id": "ny2",
+   "chapter": 2,
+   "avatar": "pointing",
+   "art": "grand_central",
+   "text": "Grand Central Terminal is the largest railway station by number of platforms: 44 platforms and 67 tracks, on two underground levels.",
+   "subtitle": "Grand Central Terminal is the largest railway station by number of platforms: 44{1} platforms and 67{1} tracks, on two underground levels.",
+   "speech": "Grand Central Terminal is the largest railway station by number of platforms: forty-four platforms and sixty-seven tracks, on two underground levels.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "engine",
+     "word": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "tick",
+     "word": 12,
+     "gain": 0.35
+    },
+    {
+     "type": "tick",
+     "word": 15,
+     "gain": 0.35
+    }
+   ],
+   "visual": "Station arch facade on top; below, two underground levels where track lines fill in one after another; counters 44 platforms and 67 tracks."
+  },
+  {
+   "id": "tokyo1",
+   "chapter": 3,
+   "avatar": "surprised",
+   "art": "tokyo_crowd",
+   "text": "Number 4: Tokyo, Japan. For decades, Greater Tokyo was the most populous city on the planet, with around 37 million people.",
+   "subtitle": "Number 4: Tokyo, Japan. For decades, Greater Tokyo was the most populous city on the planet, with around 37{1} million people.",
+   "speech": "Number four: Tokyo, Japan. For decades, Greater Tokyo was the most populous city on the planet, with around thirty-seven million people.",
+   "title": 4,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "steps",
+     "word": 11,
+     "gain": 0.3
+    }
+   ],
+   "visual": "Neon city blocks; a grid of tiny people icons fills up while a counter reaches 37 million; “No.1 for decades” ribbon."
+  },
+  {
+   "id": "tokyo2",
+   "chapter": 3,
+   "avatar": "pointing",
+   "art": "shinjuku",
+   "text": "And Shinjuku Station is the world's busiest railway station, according to Guinness. In 2018 it handled about 3.6 million passengers every single day.",
+   "subtitle": "And Shinjuku Station is the world's busiest railway station, according to Guinness. In 2018{2} it handled about 3.6{3} million passengers every single day.",
+   "speech": "And Shinjuku Station is the world's busiest railway station, according to Guinness. In twenty eighteen it handled about three point six million passengers every single day.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "engine",
+     "word": 1,
+     "gain": 0.35
+    },
+    {
+     "type": "beep",
+     "word": 17,
+     "gain": 0.35
+    }
+   ],
+   "visual": "Commuter trains glide in and out of a multi-line station; streams of passenger dots pour through the gates; a turnstile counter shows 3.6 million per day."
+  },
+  {
+   "id": "jakarta1",
+   "chapter": 4,
+   "avatar": "surprised",
+   "art": "jakarta_growth",
+   "text": "Number 5: Jakarta, Indonesia. In late 2025, a United Nations report named Greater Jakarta the most populous city on Earth, with almost 42 million people.",
+   "subtitle": "Number 5: Jakarta, Indonesia. In late 2025,{2} a United Nations report named Greater Jakarta the most populous city on Earth, with almost 42{1} million people.",
+   "speech": "Number five: Jakarta, Indonesia. In late twenty twenty-five, a United Nations report named Greater Jakarta the most populous city on Earth, with almost forty-two million people.",
+   "title": 4,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "crack",
+     "word": 11,
+     "gain": 0.3
+    },
+    {
+     "type": "boom",
+     "word": 22,
+     "gain": 0.4
+    }
+   ],
+   "visual": "Map-style view: a core city glows and surrounding towns grow and merge into one urban blob; a population counter reaches about 42 million; a “UN REPORT 2025” document stamp."
+  },
+  {
+   "id": "jakarta2",
+   "chapter": 4,
+   "avatar": "talking",
+   "art": "jakarta_ranking",
+   "text": "It overtook Tokyo, now down to about 33 million, as towns around the capital grew into one giant urban area. Note: this ranking comes from the UN, not Guinness.",
+   "subtitle": "It overtook Tokyo, now down to about 33{1} million, as towns around the capital grew into one giant urban area. Note: this ranking comes from the UN,{2} not Guinness.",
+   "speech": "It overtook Tokyo, now down to about thirty-three million, as towns around the capital grew into one giant urban area. Note: this ranking comes from the United Nations, not Guinness.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 1,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "word": 20,
+     "gain": 0.35
+    }
+   ],
+   "visual": "Animated bar race: Jakarta bar overtakes Tokyo (33 million); a note card “Source: UN World Urbanization Prospects 2025 — not a Guinness title”."
+  },
+  {
+   "id": "vienna1",
+   "chapter": 5,
+   "avatar": "laughing",
+   "art": "vienna_score",
+   "text": "Number 6: Vienna, Austria. In the Economist Intelligence Unit's liveability ranking, Vienna scored an almost perfect 99.1 out of 100 in 2018 and 2019.",
+   "subtitle": "Number 6: Vienna, Austria. In the Economist Intelligence Unit's liveability ranking, Vienna scored an almost perfect 99.1{3} out of 100{2} in 2018{2} and 2019.{2}",
+   "speech": "Number six: Vienna, Austria. In the Economist Intelligence Unit's liveability ranking, Vienna scored an almost perfect ninety-nine point one out of one hundred in twenty eighteen and twenty nineteen.",
+   "title": 4,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "chime",
+     "word": 16,
+     "gain": 0.45
+    }
+   ],
+   "visual": "Concert-hall style facade with a big score gauge filling to 99.1/100; year tags 2018 and 2019."
+  },
+  {
+   "id": "vienna2",
+   "chapter": 5,
+   "avatar": "talking",
+   "art": "vienna_categories",
+   "text": "Stability, healthcare, culture, environment, education and infrastructure all count. Vienna has topped the list again and again, though Copenhagen edged ahead in 2025 and 2026.",
+   "subtitle": "Stability, healthcare, culture, environment, education and infrastructure all count. Vienna has topped the list again and again, though Copenhagen edged ahead in 2025{2} and 2026.{2}",
+   "speech": "Stability, healthcare, culture, environment, education and infrastructure all count. Vienna has topped the list again and again, though Copenhagen edged ahead in twenty twenty-five and twenty twenty-six.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "pop",
+     "word": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "word": 2,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "word": 4,
+     "gain": 0.3
+    },
+    {
+     "type": "whoosh",
+     "word": 18,
+     "gain": 0.35
+    }
+   ],
+   "visual": "Five category icons (shield, cross, music note, tree, book and bridge) tick on one by one; then a podium: Copenhagen first in 2025–26, Vienna right behind."
+  },
+  {
+   "id": "paris1",
+   "chapter": 6,
+   "avatar": "laughing",
+   "art": "paris_elegant",
+   "text": "Number 7: Paris, France. Yes, this is a real Guinness title: the most elegant city in the world.",
+   "subtitle": "Number 7: Paris, France. Yes, this is a real Guinness title: the most elegant city in the world.",
+   "speech": "Number seven: Paris, France. Yes, this is a real Guinness title: the most elegant city in the world.",
+   "title": 4,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "chime",
+     "word": 13,
+     "gain": 0.45
+    }
+   ],
+   "visual": "Night scene with a lattice tower outline, sparkles and a bow-tie/top-hat flourish; banner “MOST ELEGANT CITY”."
+  },
+  {
+   "id": "paris2",
+   "chapter": 6,
+   "avatar": "pointing",
+   "art": "paris_ranking",
+   "text": "It comes from a 2017 ranking of 400 cities, judged on fashion, urban style and accessibility. Paris scored 4.37 out of 5, ahead of London and Vienna.",
+   "subtitle": "It comes from a 2017{2} ranking of 400{2} cities, judged on fashion, urban style and accessibility. Paris scored 4.37{4} out of 5,{1} ahead of London and Vienna.",
+   "speech": "It comes from a twenty seventeen ranking of four hundred cities, judged on fashion, urban style and accessibility. Paris scored four point three seven out of five, ahead of London and Vienna.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "pop",
+     "word": 11,
+     "gain": 0.3
+    },
+    {
+     "type": "coin",
+     "word": 18,
+     "gain": 0.4
+    }
+   ],
+   "visual": "400 dots shrink to a top-3 podium: Paris 4.37, London 4.16, Vienna 4.13; three category chips (fashion, urban, accessibility)."
+  },
+  {
+   "id": "oymyakon1",
+   "chapter": 7,
+   "avatar": "surprised",
+   "art": "oymyakon_village",
+   "text": "Number 8: Oymyakon, Russia. A village in Siberia, and the coldest permanently inhabited place on Earth.",
+   "subtitle": "Number 8: Oymyakon, Russia. A village in Siberia, and the coldest permanently inhabited place on Earth.",
+   "speech": "Number eight: Oymyakon, Russia. A village in Siberia, and the coldest permanently inhabited place on Earth.",
+   "title": 4,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "hiss",
+     "word": 4,
+     "dur": 3,
+     "gain": 0.25
+    }
+   ],
+   "visual": "Snowy village houses with chimney smoke, falling snow and frost creeping over the frame."
+  },
+  {
+   "id": "oymyakon2",
+   "chapter": 7,
+   "avatar": "surprised",
+   "art": "thermometer",
+   "text": "On 6 February 1933, its weather station recorded minus 67.7 degrees Celsius. About 500 people live here all year round.",
+   "subtitle": "On 6{3} February 1933,{2} its weather station recorded minus 67.7{3} degrees Celsius. About 500{2} people live here all year round.",
+   "speech": "On the sixth of February nineteen thirty-three, its weather station recorded minus sixty-seven point seven degrees Celsius. About five hundred people live here all year round.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "crack",
+     "word": 8,
+     "gain": 0.4
+    },
+    {
+     "type": "chime",
+     "word": 13,
+     "gain": 0.3
+    }
+   ],
+   "visual": "A giant thermometer plunges to −67.7 °C with a date tag “6 Feb 1933”; then 500 small people icons in warm coats."
+  },
+  {
+   "id": "vatican1",
+   "chapter": 8,
+   "avatar": "surprised",
+   "art": "vatican_map",
+   "text": "Number 9: Vatican City, the smallest country in the world. It covers just 0.44 square kilometres, inside the city of Rome.",
+   "subtitle": "Number 9: Vatican City, the smallest country in the world. It covers just 0.44{4} square kilometres, inside the city of Rome.",
+   "speech": "Number nine: Vatican City, the smallest country in the world. It covers just zero point four four square kilometres, inside the city of Rome.",
+   "title": 4,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "word": 13,
+     "gain": 0.4
+    }
+   ],
+   "visual": "Schematic map of a big city; zoom into a tiny walled area with a dome; area counter 0.44 km²; comparison: fits inside a large park many times over."
+  },
+  {
+   "id": "vatican2",
+   "chapter": 8,
+   "avatar": "talking",
+   "art": "vatican_people",
+   "text": "It became an independent state under the Lateran Treaty of 1929. With fewer than 1,000 residents, it is also the country with the lowest population.",
+   "subtitle": "It became an independent state under the Lateran Treaty of 1929.{2} With fewer than 1,000{2} residents, it is also the country with the lowest population.",
+   "speech": "It became an independent state under the Lateran Treaty of nineteen twenty-nine. With fewer than one thousand residents, it is also the country with the lowest population.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "thud",
+     "word": 8,
+     "gain": 0.35
+    },
+    {
+     "type": "tick",
+     "word": 14,
+     "gain": 0.3
+    }
+   ],
+   "visual": "A treaty scroll with a seal stamp “1929”; then a small group of people icons that stays under a 1,000 marker."
+  },
+  {
+   "id": "manila1",
+   "chapter": 9,
+   "avatar": "surprised",
+   "art": "manila_dense",
+   "text": "Number 10: Manila, Philippines. Inside its official city limits, Manila is the most densely populated city on Earth.",
+   "subtitle": "Number 10: Manila, Philippines. Inside its official city limits, Manila is the most densely populated city on Earth.",
+   "speech": "Number ten: Manila, Philippines. Inside its official city limits, Manila is the most densely populated city on Earth.",
+   "title": 4,
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "steps",
+     "word": 13,
+     "gain": 0.3
+    }
+   ],
+   "visual": "Bay-side city outline; a city boundary is drawn, then houses and people pack tighter and tighter inside it."
+  },
+  {
+   "id": "manila2",
+   "chapter": 9,
+   "avatar": "pointing",
+   "art": "manila_density",
+   "text": "The 2020 census counted 1.85 million people on less than 25 square kilometres of land. That's about 74,000 people per square kilometre. Measured as a whole metro area, Guinness gives that title to Dhaka.",
+   "subtitle": "The 2020{2} census counted 1.85{4} million people on less than 25{1} square kilometres of land. That's about 74,000{2} people per square kilometre. Measured as a whole metro area, Guinness gives that title to Dhaka.",
+   "speech": "The twenty twenty census counted one point eight five million people on less than twenty-five square kilometres of land. That's about seventy-four thousand people per square kilometre. Measured as a whole metro area, Guinness gives that title to Dhaka.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "tick",
+     "word": 4,
+     "gain": 0.3
+    },
+    {
+     "type": "boom",
+     "word": 17,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "word": 33,
+     "gain": 0.3
+    }
+   ],
+   "visual": "One square kilometre tile fills with dots to 74,000; side note card: “Whole metro area: Guinness lists Dhaka”."
+  },
+  {
+   "id": "outro",
+   "chapter": -1,
+   "avatar": "laughing",
+   "art": "subscribe",
+   "text": "Which of these cities would you visit first? Tell us in the comments, and subscribe to the channel so you don't miss the next top 10!",
+   "subtitle": "Which of these cities would you visit first? Tell us in the comments, and subscribe to the channel so you don't miss the next top 10!{1}",
+   "speech": "Which of these cities would you visit first? Tell us in the comments, and subscribe to the channel so you don't miss the next top ten!",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "chime",
+     "word": 14,
+     "gain": 0.4
+    }
+   ],
+   "badge": {
+    "text": "SUBSCRIBE",
+    "icon": "bell",
+    "tap": true,
+    "word": 12
+   },
+   "visual": "Ten city icons in a row; “WHICH ONE WOULD YOU VISIT?”; then a red SUBSCRIBE button with a bell and a tapping hand."
+  }
+ ]
+}

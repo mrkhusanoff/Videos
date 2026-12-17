@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>10 record-breaking cities</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  body.preview { display: grid; place-items: center; height: 100vh; }
+  body.preview canvas { width: 96vw; height: auto; }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1920" height="1080"></canvas>
+<script src="cities.js"></script>
+<script>
+  // Preview: npx serve .  ->  http://localhost:3000/web/cities.html?ep=record-cities-en
+  const q = new URLSearchParams(location.search);
+  if (q.get('ep')) (async () => {
+    document.body.classList.add('preview');
+    const id = q.get('ep');
+    const episode = await (await fetch(`../episodes/${id}.json`)).json();
+    const timeline = await (await fetch(`../out/${id}/timeline.json`)).json();
+    await SHORTS.init({ episode, timeline });
+    const audio = new Audio(`../out/${id}/mix.wav`);
+    document.body.onclick = () => { audio.paused ? audio.play() : audio.pause(); };
+    (function loop() { SHORTS.renderAt(audio.currentTime); requestAnimationFrame(loop); })();
+  })();
+</script>
+</body>
+</html>
