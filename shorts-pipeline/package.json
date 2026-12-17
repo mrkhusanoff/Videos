@@ -1,0 +1,14 @@
+{
+  "name": "football-shorts-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Ssenariy -> ElevenLabs ovoz -> Canvas taktik animatsiya + avatar -> FFmpeg (1080x1920 Shorts)",
+  "scripts": {
+    "build": "node src/build.mjs episodes/wc2022-final-dimaria.json",
+    "preview": "npx serve ."
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}

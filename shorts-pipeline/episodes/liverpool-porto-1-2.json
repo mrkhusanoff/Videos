@@ -1,0 +1,1623 @@
+{
+ "id": "liverpool-porto-1-2",
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "header": {
+  "tag": "TAKTIK TAHLIL",
+  "title": "LIVERPUL – PORTU",
+  "subtitle": "Enfild • 9-dekabr 2026 • ChL, 6-tur",
+  "home": {
+   "code": "LIV",
+   "score": 0
+  },
+  "away": {
+   "code": "POR",
+   "score": 0
+  }
+ },
+ "note": "Gollar, daqiqalar va golchilar haqiqiy; o‘yinchilar joylashuvi sxematik.",
+ "sources": [
+  "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
+  "https://www.101greatgoals.com/match-reports/liverpool-1-2-fc-porto-report-result-goals/",
+  "https://portugoal.net/club-news/6360-liverpool-1-2-porto-dragons-make-history-at-anfield"
+ ],
+ "voice": {
+  "id": "pqHfZKP75CvOlQylNhV4",
+  "name": "Bill (ElevenLabs premade); matn ovozga kirillda yuboriladi",
+  "model": "eleven_v4",
+  "language": "uz",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3
+  },
+  "tempo": 1.22,
+  "script": "cyrillic"
+ },
+ "avatar": {
+  "dir": "assets/avatar/qorbobo",
+  "frame": "card",
+  "name": "mrkhusanoff",
+  "mouth": {
+   "talking": [
+    0.498,
+    0.505,
+    0.125
+   ],
+   "pointing": [
+    0.494,
+    0.502,
+    0.125
+   ]
+  }
+ },
+ "teams": {
+  "LIV": {
+   "fill": "#c8102e",
+   "ring": "#ffffff",
+   "text": "#ffffff"
+  },
+  "POR": {
+   "fill": "#ffffff",
+   "stripe": "#1d4fb8",
+   "pattern": "stripes",
+   "ring": "#0b2f7a",
+   "text": "#0b2f7a"
+  }
+ },
+ "players": {
+  "l1": {
+   "team": "LIV",
+   "num": null
+  },
+  "l2": {
+   "team": "LIV",
+   "num": null
+  },
+  "l3": {
+   "team": "LIV",
+   "num": null
+  },
+  "l4": {
+   "team": "LIV",
+   "num": null
+  },
+  "l5": {
+   "team": "LIV",
+   "num": null
+  },
+  "l6": {
+   "team": "LIV",
+   "num": null
+  },
+  "n1": {
+   "team": "LIV",
+   "num": null
+  },
+  "n2": {
+   "team": "LIV",
+   "num": null
+  },
+  "n3": {
+   "team": "LIV",
+   "num": null
+  },
+  "n4": {
+   "team": "LIV",
+   "num": null
+  },
+  "n5": {
+   "team": "LIV",
+   "num": null
+  },
+  "n6": {
+   "team": "LIV",
+   "num": null
+  },
+  "lmac": {
+   "team": "LIV",
+   "num": null,
+   "name": "Mak Allister"
+  },
+  "lbar": {
+   "team": "LIV",
+   "num": null,
+   "name": "Barkola"
+  },
+  "lwir": {
+   "team": "LIV",
+   "num": null,
+   "name": "Virts"
+  },
+  "lkou": {
+   "team": "LIV",
+   "num": null,
+   "name": "Kumas"
+  },
+  "lnyo": {
+   "team": "LIV",
+   "num": null,
+   "name": "Nyoni"
+  },
+  "lali": {
+   "team": "LIV",
+   "num": null,
+   "name": "Alisson"
+  },
+  "q1": {
+   "team": "POR",
+   "num": null
+  },
+  "q2": {
+   "team": "POR",
+   "num": null
+  },
+  "q3": {
+   "team": "POR",
+   "num": null
+  },
+  "q4": {
+   "team": "POR",
+   "num": null
+  },
+  "q5": {
+   "team": "POR",
+   "num": null
+  },
+  "q6": {
+   "team": "POR",
+   "num": null
+  },
+  "q7": {
+   "team": "POR",
+   "num": null
+  },
+  "pg": {
+   "team": "POR",
+   "num": null
+  },
+  "psam": {
+   "team": "POR",
+   "num": null,
+   "name": "Samu"
+  },
+  "pvei": {
+   "team": "POR",
+   "num": null,
+   "name": "Veyga"
+  },
+  "pfof": {
+   "team": "POR",
+   "num": null,
+   "name": "Fofana"
+  },
+  "ppep": {
+   "team": "POR",
+   "num": null,
+   "name": "Pepe"
+  },
+  "psai": {
+   "team": "POR",
+   "num": null,
+   "name": "Saynz"
+  },
+  "pcos": {
+   "team": "POR",
+   "num": null,
+   "name": "Kosta"
+  },
+  "pfro": {
+   "team": "POR",
+   "num": null,
+   "name": "Frohold"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "avatar": "surprised",
+   "text": "Enfild jim qoldi. Portu Portugaliyadan kelib, Liverpulni o‘z uyida bir-ikki hisobida taslim etdi!",
+   "subtitle": "Enfild jim qoldi. Portu Portugaliyadan kelib, Liverpulni o‘z uyida 1:2 hisobida taslim etdi!",
+   "setup": {},
+   "card": {
+    "kicker": "CHEMPIONLAR LIGASI • 6-TUR",
+    "top": 40,
+    "title": "ENFILD JIM QOLDI",
+    "titleSize": 74,
+    "board": {
+     "home": "LIV",
+     "away": "POR",
+     "score": "1:2",
+     "sub": "9-dekabr 2026 • Enfild"
+    },
+    "shirts": [
+     {
+      "fill": "#c8102e",
+      "glow": "#ff2d3d"
+     },
+     {
+      "fill": "#ffffff",
+      "stripe": "#1d4fb8",
+      "pattern": "stripes",
+      "glow": "#3d8bff"
+     }
+    ],
+    "vs": "VS"
+   },
+   "lightning": [
+    0.015,
+    0.075,
+    0.5
+   ],
+   "sfx": [
+    {
+     "type": "crowd",
+     "p": 0,
+     "offset": -0.3,
+     "untilWord": 1,
+     "gain": 0.75
+    },
+    {
+     "type": "thunder",
+     "p": 0.015,
+     "gain": 0.6
+    },
+    {
+     "type": "whoosh",
+     "p": 0.07,
+     "gain": 0.5
+    },
+    {
+     "type": "heartbeat",
+     "word": 1,
+     "until": 1.0,
+     "gain": 0.9
+    },
+    {
+     "type": "thunder",
+     "p": 0.5,
+     "gain": 0.35
+    },
+    {
+     "type": "boom",
+     "word": 9,
+     "gain": 0.45
+    }
+   ],
+   "visual": "Qorong‘i ekranda chaqmoq chaqnaydi, kamera LED-tabloga keskin yaqinlashadi: «LIV 1:2 POR». Qizil va ko‘k-oq neon futbolkalar «VS» bilan yonadi. SFX: stadion shovqini «jim» so‘zida kesiladi, yurak urishi boshlanadi."
+  },
+  {
+   "id": "press",
+   "avatar": "talking",
+   "minute": "1-TAYM",
+   "text": "Liverpul o‘yin boshidan to‘pni nazorat qildi, lekin Kumas bo‘sh darvozaga ham ura olmadi.",
+   "setup": {
+    "pg": [
+     34,
+     2
+    ],
+    "q1": [
+     24,
+     10
+    ],
+    "q2": [
+     31,
+     9
+    ],
+    "q3": [
+     38,
+     9
+    ],
+    "q4": [
+     45,
+     11
+    ],
+    "q5": [
+     28,
+     18
+    ],
+    "q6": [
+     40,
+     18
+    ],
+    "lbar": [
+     9,
+     14
+    ],
+    "lkou": [
+     44,
+     12
+    ],
+    "lwir": [
+     34,
+     26
+    ],
+    "lmac": [
+     30,
+     38
+    ],
+    "l1": [
+     52,
+     26
+    ],
+    "l2": [
+     60,
+     16
+    ],
+    "l3": [
+     20,
+     28
+    ],
+    "l4": [
+     42,
+     36
+    ],
+    "l5": [
+     24,
+     42
+    ],
+    "l6": [
+     46,
+     44
+    ]
+   },
+   "ballStart": "lmac",
+   "moveWindow": [
+    0,
+    0.55
+   ],
+   "moves": {
+    "l1": [
+     50,
+     20
+    ],
+    "l2": [
+     57,
+     12
+    ],
+    "l3": [
+     20,
+     21
+    ],
+    "l4": [
+     40,
+     27
+    ],
+    "l5": [
+     27,
+     32
+    ],
+    "l6": [
+     44,
+     34
+    ],
+    "lkou": [
+     42,
+     6
+    ],
+    "lwir": [
+     34,
+     21
+    ],
+    "q5": [
+     30,
+     14
+    ],
+    "q6": [
+     39,
+     14
+    ]
+   },
+   "ball": [
+    {
+     "type": "pass",
+     "from": "lmac",
+     "to": "lwir",
+     "p": [
+      0.08,
+      0.22
+     ]
+    },
+    {
+     "type": "pass",
+     "from": "lwir",
+     "to": "lbar",
+     "p": [
+      0.26,
+      0.44
+     ]
+    },
+    {
+     "type": "cross",
+     "from": "lbar",
+     "to": [
+      42,
+      6
+     ],
+     "p": [
+      0.55,
+      0.72
+     ],
+     "curve": -3
+    },
+    {
+     "type": "shot",
+     "from": [
+      42,
+      6
+     ],
+     "to": [
+      45,
+      -1.5
+     ],
+     "p": [
+      0.74,
+      0.82
+     ]
+    }
+   ],
+   "labels": [
+    "lbar",
+    "lkou"
+   ],
+   "cam": [
+    [
+     0,
+     34,
+     40,
+     1.0
+    ],
+    [
+     0.35,
+     34,
+     28,
+     1.35
+    ],
+    [
+     0.62,
+     38,
+     14,
+     1.8
+    ],
+    [
+     1,
+     38,
+     12,
+     1.8
+    ]
+   ],
+   "pops": [
+    {
+     "word": 4,
+     "text": "NAZORAT: 59%",
+     "dur": 0.3
+    },
+    {
+     "word": 12,
+     "text": "XATO!",
+     "color": "#ff5a67",
+     "dur": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd",
+     "p": 0,
+     "dur": 6,
+     "gain": 0.35
+    },
+    {
+     "type": "steps",
+     "p": 0.05,
+     "dur": 2.2,
+     "gain": 0.5
+    },
+    {
+     "type": "kick",
+     "p": 0.08,
+     "gain": 0.5
+    },
+    {
+     "type": "kick",
+     "p": 0.26,
+     "gain": 0.5
+    },
+    {
+     "type": "kick",
+     "p": 0.55,
+     "gain": 0.6
+    },
+    {
+     "type": "kick",
+     "p": 0.74,
+     "gain": 0.7
+    },
+    {
+     "type": "whoosh",
+     "p": 0.76,
+     "gain": 0.5
+    }
+   ],
+   "visual": "Taktik doska: 10 ta qizil nuqta Portu jarima maydonini o‘rab oladi. Kamera umumiy plandan jarima maydoniga yaqinlashadi. Barkola chapdan oshirib uzatadi, Kumas (ikkinchi ustunda) zarbani darvozadan yonga chiqaradi. Kalit so‘zlar: «NAZORAT: 59%», «XATO!»."
+  },
+  {
+   "id": "trap",
+   "avatar": "pointing",
+   "minute": "1-TAYM",
+   "text": "Himoya chizig‘i esa juda baland edi: Samu ortiga yugurib, ikki marta ofsaydda qoldi. Tanaffus: nol-nol.",
+   "subtitle": "Himoya chizig‘i esa juda baland edi: Samu ortiga yugurib, ikki marta ofsaydda qoldi. Tanaffus: 0:0.",
+   "setup": {
+    "lali": [
+     34,
+     5
+    ],
+    "n1": [
+     18,
+     48
+    ],
+    "n2": [
+     29,
+     47
+    ],
+    "n3": [
+     39,
+     47
+    ],
+    "n4": [
+     50,
+     48
+    ],
+    "n5": [
+     26,
+     62
+    ],
+    "n6": [
+     44,
+     62
+    ],
+    "pvei": [
+     30,
+     64
+    ],
+    "psam": [
+     37,
+     51
+    ],
+    "q1": [
+     52,
+     58
+    ],
+    "q2": [
+     16,
+     56
+    ]
+   },
+   "ballStart": "pvei",
+   "moveWindow": [
+    0.12,
+    0.5
+   ],
+   "moves": {
+    "psam": [
+     39,
+     28
+    ],
+    "n2": [
+     30,
+     44
+    ],
+    "n3": [
+     38,
+     43
+    ],
+    "q1": [
+     54,
+     46
+    ],
+    "q2": [
+     17,
+     46
+    ]
+   },
+   "ball": [
+    {
+     "type": "pass",
+     "from": "pvei",
+     "to": "psam",
+     "p": [
+      0.14,
+      0.48
+     ],
+     "curve": -2
+    }
+   ],
+   "zones": [
+    {
+     "x": 36,
+     "y": 26,
+     "rx": 22,
+     "ry": 13,
+     "label": "BO‘SH ZONA",
+     "p": [
+      0.02,
+      0.55
+     ]
+    }
+   ],
+   "labels": [
+    "pvei",
+    "psam"
+   ],
+   "trails": "#4d9bff",
+   "trailTeams": [
+    "POR"
+   ],
+   "cam": [
+    [
+     0,
+     34,
+     50,
+     1.35
+    ],
+    [
+     0.45,
+     36,
+     34,
+     1.45
+    ],
+    [
+     1,
+     36,
+     36,
+     1.3
+    ]
+   ],
+   "pops": [
+    {
+     "word": 11,
+     "text": "OFSAYD!",
+     "dur": 0.22
+    },
+    {
+     "word": 14,
+     "text": "0:0",
+     "size": 170,
+     "color": "#ffffff",
+     "dur": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "type": "steps",
+     "p": 0.12,
+     "dur": 2.2,
+     "gain": 0.55
+    },
+    {
+     "type": "kick",
+     "p": 0.14,
+     "gain": 0.5
+    },
+    {
+     "type": "whistle",
+     "word": 11,
+     "gain": 0.35
+    },
+    {
+     "type": "whistle",
+     "word": 13,
+     "gain": 0.3
+    },
+    {
+     "type": "whistle",
+     "word": 13,
+     "offset": 0.75,
+     "gain": 0.3
+    }
+   ],
+   "visual": "Liverpul himoya chizig‘i markaz chizig‘i yonida. Ortida sariq «BO‘SH ZONA». Veyga uzatadi, Samu ko‘k iz qoldirib ortiga yuguradi; hushtak — «OFSAYD!». So‘ng yirik «0:0» (birinchi taym)."
+  },
+  {
+   "id": "counter",
+   "avatar": "pointing",
+   "minute": "60'",
+   "text": "Tanaffusdan keyin Liverpul qarshi hujumga chiqdi: Barkola ikki raqibni aylanib o‘tib, Virtsga uzatadi.",
+   "setup": {
+    "lmac": [
+     30,
+     72
+    ],
+    "lbar": [
+     16,
+     64
+    ],
+    "lwir": [
+     46,
+     60
+    ],
+    "l1": [
+     54,
+     68
+    ],
+    "l2": [
+     24,
+     80
+    ],
+    "q1": [
+     21,
+     58
+    ],
+    "q2": [
+     26,
+     52
+    ],
+    "q3": [
+     40,
+     48
+    ],
+    "q4": [
+     30,
+     36
+    ],
+    "q5": [
+     46,
+     34
+    ],
+    "q6": [
+     20,
+     72
+    ],
+    "pg": [
+     34,
+     2
+    ]
+   },
+   "ballStart": "lmac",
+   "moveWindow": [
+    0.2,
+    0.78
+   ],
+   "moves": {
+    "lbar": [
+     24,
+     30
+    ],
+    "lwir": [
+     46,
+     24
+    ],
+    "l1": [
+     54,
+     38
+    ],
+    "q1": [
+     19,
+     56
+    ],
+    "q2": [
+     24,
+     44
+    ],
+    "q4": [
+     29,
+     30
+    ],
+    "q5": [
+     43,
+     27
+    ],
+    "q3": [
+     38,
+     40
+    ]
+   },
+   "ball": [
+    {
+     "type": "pass",
+     "from": "lmac",
+     "to": "lbar",
+     "p": [
+      0.04,
+      0.18
+     ]
+    },
+    {
+     "type": "dribble",
+     "from": "lbar",
+     "to": "lbar",
+     "p": [
+      0.2,
+      0.78
+     ]
+    },
+    {
+     "type": "pass",
+     "from": "lbar",
+     "to": "lwir",
+     "p": [
+      0.8,
+      0.95
+     ]
+    }
+   ],
+   "labels": [
+    "lmac",
+    "lbar",
+    "lwir"
+   ],
+   "trails": "#ff3b1f",
+   "trailTeams": [
+    "LIV"
+   ],
+   "cam": [
+    [
+     0,
+     26,
+     66,
+     1.5
+    ],
+    [
+     0.45,
+     25,
+     46,
+     1.45
+    ],
+    [
+     0.8,
+     34,
+     32,
+     1.35
+    ],
+    [
+     1,
+     38,
+     28,
+     1.4
+    ]
+   ],
+   "pops": [
+    {
+     "word": 3,
+     "text": "QARSHI HUJUM",
+     "dur": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whistle",
+     "p": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "whoosh",
+     "word": 3,
+     "gain": 0.6
+    },
+    {
+     "type": "kick",
+     "p": 0.04,
+     "gain": 0.5
+    },
+    {
+     "type": "steps",
+     "p": 0.2,
+     "dur": 3,
+     "gain": 0.6
+    },
+    {
+     "type": "crowd",
+     "p": 0.2,
+     "dur": 3.5,
+     "gain": 0.4
+    },
+    {
+     "type": "kick",
+     "p": 0.8,
+     "gain": 0.5
+    }
+   ],
+   "visual": "60-daqiqa. Mak Allister boshlaydi, Barkola olovli iz qoldirib ikki Portu o‘yinchisi orasidan o‘tadi va o‘ngdagi Virtsga beradi. Kamera hujum bilan birga yuqoriga suriladi. Kalit so‘z: «QARSHI HUJUM»."
+  },
+  {
+   "id": "wirtz",
+   "avatar": "surprised",
+   "minute": "60'",
+   "text": "Virts uzoq burchakka egri zarba beradi. Bir-nol! Hamma mezbonlarning g‘alabasini kutayotgandi...",
+   "subtitle": "Virts uzoq burchakka egri zarba beradi. 1:0! Hamma mezbonlarning g‘alabasini kutayotgandi...",
+   "moveWindow": [
+    0,
+    0.35
+   ],
+   "moves": {
+    "lwir": [
+     41,
+     19
+    ],
+    "q5": [
+     42,
+     22
+    ],
+    "pg": [
+     35,
+     3
+    ],
+    "q4": [
+     32,
+     22
+    ]
+   },
+   "ball": [
+    {
+     "type": "dribble",
+     "from": "lwir",
+     "to": "lwir",
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "type": "shot",
+     "from": "lwir",
+     "to": [
+      31,
+      -0.5
+     ],
+     "p": [
+      0.37,
+      0.52
+     ],
+     "curve": 4,
+     "lift": 1.2
+    }
+   ],
+   "goals": [
+    {
+     "p": 0.52,
+     "team": "home",
+     "sub": "1:0",
+     "color": "#ff1f3d",
+     "shake": true
+    }
+   ],
+   "labels": [
+    "lwir"
+   ],
+   "cam": [
+    [
+     0,
+     40,
+     22,
+     1.7
+    ],
+    [
+     0.5,
+     36,
+     14,
+     1.95
+    ],
+    [
+     0.7,
+     34,
+     30,
+     1.2
+    ],
+    [
+     1,
+     34,
+     40,
+     1.0
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "kick",
+     "p": 0.37,
+     "gain": 0.8
+    },
+    {
+     "type": "net",
+     "p": 0.52,
+     "gain": 0.8
+    },
+    {
+     "type": "boom",
+     "p": 0.52,
+     "gain": 0.55
+    },
+    {
+     "type": "roar",
+     "p": 0.52,
+     "dur": 3.5,
+     "gain": 0.75
+    }
+   ],
+   "visual": "Virts o‘ng tomondan ichkariga kirib, uzoq ustunga egri zarba beradi. Stadion qizil rangda «portlaydi»: «GOL! 1:0», kadr silkinadi. SFX: zarba, to‘r, portlash, olomon hayqirig‘i."
+  },
+  {
+   "id": "pepe",
+   "avatar": "surprised",
+   "minute": "80'",
+   "text": "Ammo saksoninchi daqiqada Pepening zarbasi himoyachiga tegib, darvozaga kiradi. Bir-bir!",
+   "subtitle": "Ammo saksoninchi daqiqada Pepening zarbasi himoyachiga tegib, darvozaga kiradi. 1:1!",
+   "setup": {
+    "pfof": [
+     36,
+     50
+    ],
+    "ppep": [
+     23,
+     24
+    ],
+    "q1": [
+     44,
+     22
+    ],
+    "lali": [
+     34,
+     3
+    ],
+    "lnyo": [
+     28,
+     13
+    ],
+    "n1": [
+     40,
+     13
+    ],
+    "n2": [
+     33,
+     21
+    ],
+    "n3": [
+     19,
+     19
+    ],
+    "n5": [
+     44,
+     40
+    ]
+   },
+   "ballStart": "pfof",
+   "moveWindow": [
+    0,
+    0.45
+   ],
+   "moves": {
+    "pfof": [
+     36,
+     31
+    ],
+    "ppep": [
+     25,
+     15
+    ],
+    "lnyo": [
+     28,
+     10.5
+    ],
+    "lali": [
+     33,
+     3
+    ],
+    "n2": [
+     33,
+     25
+    ],
+    "n5": [
+     40,
+     32
+    ]
+   },
+   "ball": [
+    {
+     "type": "dribble",
+     "from": "pfof",
+     "to": "pfof",
+     "p": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "type": "cross",
+     "from": "pfof",
+     "to": [
+      26,
+      14
+     ],
+     "p": [
+      0.32,
+      0.45
+     ],
+     "lift": 1.6
+    },
+    {
+     "type": "shot",
+     "from": [
+      25.5,
+      14.5
+     ],
+     "to": [
+      28.4,
+      10.3
+     ],
+     "p": [
+      0.47,
+      0.51
+     ]
+    },
+    {
+     "type": "shot",
+     "from": [
+      28.4,
+      10.3
+     ],
+     "to": [
+      36.8,
+      -0.5
+     ],
+     "p": [
+      0.51,
+      0.6
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "p": 0.6,
+     "team": "away",
+     "label": "PORTU GOLI",
+     "sub": "1:1",
+     "shake": true
+    }
+   ],
+   "labels": [
+    "pfof",
+    "ppep",
+    "lnyo"
+   ],
+   "trails": "#4d9bff",
+   "trailTeams": [
+    "POR"
+   ],
+   "cam": [
+    [
+     0,
+     34,
+     38,
+     1.3
+    ],
+    [
+     0.42,
+     30,
+     16,
+     1.9
+    ],
+    [
+     1,
+     30,
+     18,
+     1.8
+    ]
+   ],
+   "pops": [
+    {
+     "word": 6,
+     "text": "RIKOSHET!",
+     "dur": 0.22
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "steps",
+     "p": 0,
+     "dur": 1.8,
+     "gain": 0.55
+    },
+    {
+     "type": "kick",
+     "p": 0.47,
+     "gain": 0.8
+    },
+    {
+     "type": "kick",
+     "p": 0.51,
+     "gain": 0.4
+    },
+    {
+     "type": "net",
+     "p": 0.6,
+     "gain": 0.8
+    },
+    {
+     "type": "bassdrop",
+     "p": 0.6,
+     "gain": 0.5
+    }
+   ],
+   "visual": "80-daqiqa. Fofana markazdan yorib o‘tadi, uzatma jarima maydonida sakraydi; Pepe uradi, to‘p Nyoniga tegib yo‘nalishini o‘zgartiradi va burchakka kiradi. «RIKOSHET!», «PORTU GOLI 1:1»."
+  },
+  {
+   "id": "saynz",
+   "avatar": "surprised",
+   "minute": "89'",
+   "text": "G‘alaba ilinjida oldinga tashlangan Liverpul himoyani unutdi. Sakson to‘qqizinchi daqiqa: Kosta uzatadi, Saynz ikkinchi urinishda uradi. Bir-ikki!",
+   "subtitle": "G‘alaba ilinjida oldinga tashlangan Liverpul himoyani unutdi. Sakson to‘qqizinchi daqiqa: Kosta uzatadi, Saynz ikkinchi urinishda uradi. 1:2!",
+   "setup": {
+    "lali": [
+     34,
+     4
+    ],
+    "n1": [
+     20,
+     60
+    ],
+    "n2": [
+     32,
+     63
+    ],
+    "n3": [
+     44,
+     60
+    ],
+    "n4": [
+     26,
+     74
+    ],
+    "lnyo": [
+     42,
+     36
+    ],
+    "pfro": [
+     50,
+     60
+    ],
+    "pcos": [
+     60,
+     52
+    ],
+    "psai": [
+     40,
+     44
+    ],
+    "q1": [
+     24,
+     50
+    ]
+   },
+   "ballStart": "pfro",
+   "moveWindow": [
+    0.1,
+    0.62
+   ],
+   "moves": {
+    "pcos": [
+     58,
+     13
+    ],
+    "psai": [
+     38.5,
+     6
+    ],
+    "n2": [
+     34,
+     30
+    ],
+    "n3": [
+     44,
+     26
+    ],
+    "lnyo": [
+     40,
+     9
+    ],
+    "lali": [
+     36,
+     3
+    ],
+    "q1": [
+     26,
+     20
+    ]
+   },
+   "ball": [
+    {
+     "type": "pass",
+     "from": "pfro",
+     "to": [
+      60,
+      40
+     ],
+     "p": [
+      0.14,
+      0.3
+     ],
+     "curve": -2
+    },
+    {
+     "type": "dribble",
+     "from": "pcos",
+     "to": "pcos",
+     "p": [
+      0.3,
+      0.6
+     ]
+    },
+    {
+     "type": "cross",
+     "from": "pcos",
+     "to": "psai",
+     "p": [
+      0.6,
+      0.69
+     ],
+     "lift": 1.2
+    },
+    {
+     "type": "shot",
+     "from": "psai",
+     "to": [
+      36.3,
+      2.6
+     ],
+     "p": [
+      0.7,
+      0.74
+     ]
+    },
+    {
+     "type": "shot",
+     "from": [
+      36.3,
+      2.6
+     ],
+     "to": [
+      35,
+      -0.5
+     ],
+     "p": [
+      0.76,
+      0.82
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "p": 0.82,
+     "team": "away",
+     "label": "PORTU GOLI",
+     "sub": "1:2",
+     "shake": true
+    }
+   ],
+   "zones": [
+    {
+     "x": 50,
+     "y": 28,
+     "rx": 15,
+     "ry": 18,
+     "label": "BO‘SH ZONA",
+     "p": [
+      0.04,
+      0.5
+     ]
+    }
+   ],
+   "clock": {
+    "from": 85,
+    "to": 89,
+    "p": [
+     0.0,
+     0.4
+    ],
+    "count": 0.8,
+    "hot": 85
+   },
+   "slowmo": [
+    0.67,
+    0.84
+   ],
+   "labels": [
+    "pfro",
+    "pcos",
+    "psai",
+    "lali"
+   ],
+   "trails": "#4d9bff",
+   "trailTeams": [
+    "POR"
+   ],
+   "cam": [
+    [
+     0,
+     40,
+     50,
+     1.0
+    ],
+    [
+     0.3,
+     50,
+     34,
+     1.3
+    ],
+    [
+     0.6,
+     42,
+     14,
+     1.75
+    ],
+    [
+     0.86,
+     36,
+     8,
+     2.1
+    ],
+    [
+     1,
+     34,
+     26,
+     1.15
+    ]
+   ],
+   "pops": [
+    {
+     "word": 10,
+     "text": "QARSHI HUJUM",
+     "dur": 0.18,
+     "y": 560
+    }
+   ],
+   "sfx": [
+    {
+     "type": "tick",
+     "p": 0,
+     "until": 0.4,
+     "gain": 0.6
+    },
+    {
+     "type": "heartbeat",
+     "p": 0.05,
+     "until": 0.6,
+     "gain": 0.6
+    },
+    {
+     "type": "steps",
+     "p": 0.14,
+     "dur": 3,
+     "gain": 0.55
+    },
+    {
+     "type": "kick",
+     "p": 0.14,
+     "gain": 0.5
+    },
+    {
+     "type": "kick",
+     "p": 0.6,
+     "gain": 0.5
+    },
+    {
+     "type": "slowhit",
+     "p": 0.7,
+     "offset": -0.5,
+     "gain": 0.8
+    },
+    {
+     "type": "kick",
+     "p": 0.76,
+     "gain": 0.6
+    },
+    {
+     "type": "net",
+     "p": 0.82,
+     "gain": 0.8
+    },
+    {
+     "type": "bassdrop",
+     "p": 0.82,
+     "gain": 0.9
+    }
+   ],
+   "visual": "Taymer 85'→89' qizarib lipillaydi. Liverpul o‘yinchilari yuqorida, o‘ng qanotda katta «BO‘SH ZONA». Frohold Kostaga ochadi, Kosta ko‘k iz qoldirib yuguradi va yaqin ustunga uzatadi. Sekinlashtirilgan kadr: Saynz uradi — Alisson qaytaradi — ikkinchi urinishda gol. «PORTU GOLI 1:2», bass tushishi."
+  },
+  {
+   "id": "control",
+   "avatar": "laughing",
+   "minute": "YAKUN",
+   "text": "Liverpul to‘pni nazorat qildi, Portu esa o‘yinni.",
+   "setup": {},
+   "card": {
+    "kicker": "XULOSA",
+    "top": 60
+   },
+   "versus": [
+    {
+     "label": "NAZORAT",
+     "big": "59%",
+     "team": "LIVERPULDA",
+     "small": "21 zarba • 1 gol",
+     "color": "#ff3b4d"
+    },
+    {
+     "label": "NATIJA",
+     "big": "1:2",
+     "team": "PORTUDA",
+     "small": "Angliyada ilk g‘alaba",
+     "color": "#4d9bff"
+    }
+   ],
+   "versusVs": true,
+   "versusTop": 200,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0.02,
+     "gain": 0.5
+    },
+    {
+     "type": "whoosh",
+     "p": 0.16,
+     "gain": 0.5
+    },
+    {
+     "type": "kick",
+     "p": 0.3,
+     "gain": 0.3
+    }
+   ],
+   "visual": "Ikki kartochka yonma-yon: chapda qizil «NAZORAT 59% — LIVERPULDA», o‘ngda ko‘k «NATIJA 1:2 — PORTUDA», o‘rtada «VS»."
+  },
+  {
+   "id": "cta",
+   "avatar": "pointing",
+   "minute": "YAKUN",
+   "text": "Sizningcha, bu mag‘lubiyatga himoya aybdormi yoki hujumdagi xatolar? Izohda yozing!",
+   "setup": {},
+   "card": {
+    "kicker": "SIZNINGCHA?",
+    "top": 120,
+    "title": [
+     "HIMOYAMI",
+     "YOKI HUJUM?"
+    ],
+    "titleSize": 110
+   },
+   "badge": {
+    "text": "IZOHDA YOZING!",
+    "icon": "comment",
+    "p": [
+     0.05,
+     1
+    ],
+    "y": 1100,
+    "color": "#e63946"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0.02,
+     "gain": 0.5
+    },
+    {
+     "type": "tick",
+     "word": 8,
+     "dur": 1.0,
+     "gain": 0.4
+    }
+   ],
+   "visual": "Kartochka: «SIZNINGCHA? HIMOYAMI YOKI HUJUM?», pastda izoh belgisi (uch nuqta lipillaydi) bilan «IZOHDA YOZING!» tugmasi."
+  }
+ ],
+ "gap": 0.22,
+ "tail": 1.0,
+ "sfxGain": 0.6
+}

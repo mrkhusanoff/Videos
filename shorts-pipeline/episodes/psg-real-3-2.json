@@ -1,0 +1,1536 @@
+{
+ "id": "psg-real-3-2",
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "header": {
+  "tag": "TAKTIK TAHLIL",
+  "title": "PSJ – REAL MADRID",
+  "subtitle": "ChL 2021/22 • 1/8 final • 2 o‘yin",
+  "home": {
+   "code": "RMA",
+   "score": 3
+  },
+  "away": {
+   "code": "PSJ",
+   "score": 2
+  },
+  "note": "UMUMIY HISOB"
+ },
+ "note": "Gollar, daqiqalar va golchilar haqiqiy; o‘yinchilar joylashuvi sxematik.",
+ "sources": [
+  "https://www.skysports.com/football/paris-saint-germain-vs-real-madrid/report/461092",
+  "https://bleacherreport.com/articles/10027156-kylian-mbappes-94th-minute-goal-leads-psg-past-real-madrid-in-ucl-leg-1",
+  "https://www.espn.com/soccer/match/_/gameId/622990",
+  "https://fourfourtwo.com/news/karim-benzema-seals-the-show-with-hat-trick-to-send-psg-packing-1646865077000"
+ ],
+ "voice": {
+  "id": "pqHfZKP75CvOlQylNhV4",
+  "name": "Bill (ElevenLabs premade); matn ovozga kirillda yuboriladi",
+  "model": "eleven_v4",
+  "language": "uz",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3
+  },
+  "tempo": 1.22,
+  "script": "cyrillic"
+ },
+ "avatar": {
+  "dir": "assets/avatar/qorbobo",
+  "frame": "card",
+  "name": "mrkhusanoff",
+  "mouth": {
+   "talking": [
+    0.498,
+    0.505,
+    0.125
+   ],
+   "pointing": [
+    0.494,
+    0.502,
+    0.125
+   ]
+  }
+ },
+ "teams": {
+  "RMA": {
+   "fill": "#f4f4f4",
+   "ring": "#c9a227",
+   "text": "#1b2a5c"
+  },
+  "PSJ": {
+   "fill": "#16244f",
+   "stripe": "#d0213b",
+   "edge": "#ffffff",
+   "pattern": "center",
+   "ring": "#ffffff",
+   "text": "#ffffff"
+  }
+ },
+ "players": {
+  "r1": {
+   "team": "RMA",
+   "num": null
+  },
+  "r2": {
+   "team": "RMA",
+   "num": null
+  },
+  "r3": {
+   "team": "RMA",
+   "num": null
+  },
+  "r4": {
+   "team": "RMA",
+   "num": null
+  },
+  "r5": {
+   "team": "RMA",
+   "num": null
+  },
+  "r6": {
+   "team": "RMA",
+   "num": null
+  },
+  "p1": {
+   "team": "PSJ",
+   "num": null
+  },
+  "p2": {
+   "team": "PSJ",
+   "num": null
+  },
+  "p3": {
+   "team": "PSJ",
+   "num": null
+  },
+  "p4": {
+   "team": "PSJ",
+   "num": null
+  },
+  "p5": {
+   "team": "PSJ",
+   "num": null
+  },
+  "rcou": {
+   "team": "RMA",
+   "num": null,
+   "name": "Kurtua"
+  },
+  "rben": {
+   "team": "RMA",
+   "num": null,
+   "name": "Benzema"
+  },
+  "rvin": {
+   "team": "RMA",
+   "num": null,
+   "name": "Vinisius"
+  },
+  "rmod": {
+   "team": "RMA",
+   "num": null,
+   "name": "Modrich"
+  },
+  "pmba": {
+   "team": "PSJ",
+   "num": null,
+   "name": "Mbappe"
+  },
+  "pmes": {
+   "team": "PSJ",
+   "num": null,
+   "name": "Messi"
+  },
+  "pney": {
+   "team": "PSJ",
+   "num": null,
+   "name": "Neymar"
+  },
+  "pdon": {
+   "team": "PSJ",
+   "num": null,
+   "name": "Donnarumma"
+  },
+  "pmar": {
+   "team": "PSJ",
+   "num": null,
+   "name": "Markinyos"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "avatar": "surprised",
+   "text": "Chempionlar ligasi, yigirma bir, yigirma ikkinchi mavsum, sakkizdan bir final. Safarda nol-bir yutqazgan Real Madrid o‘z uyida uch-bir kambek qildi!",
+   "subtitle": "Chempionlar ligasi, 2021/22-mavsum,{5} 1/8{2} final. Safarda 0:1 yutqazgan «Real Madrid» o‘z uyida 3:1 kambek qildi!",
+   "setup": {},
+   "card": {
+    "kicker": "CHEMPIONLAR LIGASI • 2021/22",
+    "top": 40,
+    "title": "1/8 FINAL",
+    "titleSize": 84,
+    "board": {
+     "home": "REAL",
+     "away": "PSJ",
+     "homeColor": "#ffe08a",
+     "awayColor": "#7fb2ff",
+     "score": "VS",
+     "sub": "Umumiy hisob",
+     "seq": [
+      {
+       "word": 6,
+       "score": "0:1",
+       "sub": "1-o‘yin • Parij (safar)"
+      },
+      {
+       "word": 12,
+       "score": "3:1",
+       "sub": "2-o‘yin • Madrid (uy)"
+      }
+     ]
+    },
+    "crests": [
+     {
+      "fill": "#f4f4f4",
+      "stripe": "#c9a227",
+      "ring": "#c9a227",
+      "glow": "#ffe08a",
+      "name": "REAL",
+      "sub": "MADRID",
+      "subColor": "#1b2a5c"
+     },
+     {
+      "fill": "#16244f",
+      "stripe": "#d0213b",
+      "edge": "#ffffff",
+      "pattern": "center",
+      "ring": "#ffffff",
+      "glow": "#3d6bff",
+      "name": "PSJ",
+      "sub": "PARIJ"
+     }
+    ]
+   },
+   "lightning": [
+    0.015,
+    0.5
+   ],
+   "sfx": [
+    {
+     "type": "crowd",
+     "p": 0,
+     "offset": -0.3,
+     "dur": 3,
+     "gain": 0.6
+    },
+    {
+     "type": "thunder",
+     "p": 0.015,
+     "gain": 0.6
+    },
+    {
+     "type": "whoosh",
+     "p": 0.07,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "word": 6,
+     "gain": 0.5
+    },
+    {
+     "type": "heartbeat",
+     "word": 7,
+     "untilWord": 12,
+     "gain": 0.7
+    },
+    {
+     "type": "bassdrop",
+     "word": 12,
+     "gain": 0.7
+    },
+    {
+     "type": "roar",
+     "word": 13,
+     "dur": 2.5,
+     "gain": 0.5
+    }
+   ],
+   "visual": "Qorong‘i ekranda chaqmoq; «1/8 FINAL» yozuvi, LED-tablo «REAL – PSJ». «nol-bir» so‘zida tablo «0:1» bo‘lib chaqnaydi (1-o‘yin, Parij), «uch-bir»da «3:1» (2-o‘yin, Madrid). Pastda forma ranglaridan yasalgan ikki qalqon: oq-oltin «REAL», to‘q ko‘k-qizil «PSJ».",
+   "anchorWord": -1
+  },
+  {
+   "id": "leg1-pen",
+   "avatar": "talking",
+   "minute": "62'",
+   "header": {
+    "title": "PSJ – REAL MADRID",
+    "subtitle": "Parij • 15-fevral 2022 • 1-o‘yin",
+    "home": {
+     "code": "PSJ"
+    },
+    "away": {
+     "code": "RMA"
+    },
+    "note": "SAFAR O‘YINI"
+   },
+   "scoreStart": {
+    "home": 0,
+    "away": 0
+   },
+   "text": "Birinchi o‘yin, Parij. Pe-Es-Je bosim qildi, Messining penaltisini esa Kurtua qaytardi!",
+   "subtitle": "Birinchi o‘yin, Parij. «PSJ» bosim qildi, Messining penaltisini esa Kurtua qaytardi!",
+   "setup": {
+    "rcou": [
+     34,
+     1.5
+    ],
+    "pmes": [
+     34,
+     13
+    ],
+    "p1": [
+     22,
+     19.5
+    ],
+    "p2": [
+     28,
+     20
+    ],
+    "pmba": [
+     40,
+     19.5
+    ],
+    "p3": [
+     47,
+     20.5
+    ],
+    "pney": [
+     16,
+     22
+    ],
+    "r1": [
+     25,
+     18.5
+    ],
+    "r2": [
+     31,
+     19
+    ],
+    "r3": [
+     37,
+     18.5
+    ],
+    "r4": [
+     43,
+     19
+    ],
+    "r5": [
+     19,
+     20.5
+    ],
+    "r6": [
+     50,
+     22
+    ]
+   },
+   "ballStart": "pmes",
+   "moveWindow": [
+    0.7907,
+    0.8622
+   ],
+   "moves": {
+    "rcou": [
+     30.2,
+     1.6
+    ]
+   },
+   "ball": [
+    {
+     "type": "shot",
+     "from": "pmes",
+     "to": [
+      30.5,
+      0.9
+     ],
+     "p": [
+      0.7907,
+      0.8622
+     ]
+    },
+    {
+     "type": "pass",
+     "from": [
+      30.5,
+      0.9
+     ],
+     "to": [
+      20,
+      9
+     ],
+     "p": [
+      0.8622,
+      0.9422
+     ],
+     "lift": 1
+    }
+   ],
+   "labels": [
+    "pmes",
+    "rcou"
+   ],
+   "cam": [
+    [
+     0,
+     34,
+     30,
+     1.2
+    ],
+    [
+     0.45,
+     34,
+     14,
+     1.8
+    ],
+    [
+     1,
+     32,
+     10,
+     2.0
+    ]
+   ],
+   "pops": [
+    {
+     "word": 4,
+     "text": "BOSIM",
+     "dur": 0.25
+    },
+    {
+     "word": 10,
+     "text": "SEYV!",
+     "color": "#ffffff",
+     "dur": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd",
+     "p": 0,
+     "dur": 5,
+     "gain": 0.4
+    },
+    {
+     "type": "whistle",
+     "word": 6,
+     "gain": 0.35
+    },
+    {
+     "type": "kick",
+     "p": 0.7907,
+     "gain": 0.7
+    },
+    {
+     "type": "slowhit",
+     "p": 0.8622,
+     "gain": 0.6
+    },
+    {
+     "type": "roar",
+     "p": 0.8622,
+     "dur": 2,
+     "gain": 0.4
+    }
+   ],
+   "visual": "Parij, 1-o‘yin. Taktik doska: PSJ o‘yinchilari (to‘q ko‘k) Real jarima maydoni atrofida. Kamera penalti nuqtasiga yaqinlashadi: Messi uradi, Kurtua chapga sakrab qaytaradi. Kalit so‘zlar: «BOSIM», «SEYV!».",
+   "anchorWord": -1
+  },
+  {
+   "id": "leg1-goal",
+   "avatar": "surprised",
+   "minute": "90+4'",
+   "text": "Ammo to‘qson to‘rtinchi daqiqada Mbappe ikki himoyachini aylanib o‘tib, hisobni ochdi. Nol-bir! Real uchun og‘ir boshlov.",
+   "subtitle": "Ammo 90+4-daqiqada{3} Mbappe ikki himoyachini aylanib o‘tib, hisobni ochdi. 0:1! «Real» uchun og‘ir boshlov.",
+   "setup": {
+    "rcou": [
+     34,
+     2
+    ],
+    "pney": [
+     30,
+     44
+    ],
+    "pmba": [
+     12,
+     36
+    ],
+    "p1": [
+     42,
+     34
+    ],
+    "p2": [
+     52,
+     30
+    ],
+    "p3": [
+     24,
+     50
+    ],
+    "r1": [
+     16,
+     30
+    ],
+    "r2": [
+     23,
+     25
+    ],
+    "r3": [
+     30,
+     17
+    ],
+    "r4": [
+     40,
+     17
+    ],
+    "r5": [
+     47,
+     24
+    ],
+    "r6": [
+     34,
+     34
+    ]
+   },
+   "ballStart": "pney",
+   "moveWindow": [
+    0.14,
+    0.5521
+   ],
+   "moves": {
+    "pmba": [
+     25,
+     13
+    ],
+    "r1": [
+     21,
+     17
+    ],
+    "r2": [
+     26,
+     15.5
+    ],
+    "rcou": [
+     32,
+     2.6
+    ],
+    "p1": [
+     42,
+     22
+    ]
+   },
+   "ball": [
+    {
+     "type": "pass",
+     "from": "pney",
+     "to": "pmba",
+     "p": [
+      0.03,
+      0.14
+     ]
+    },
+    {
+     "type": "dribble",
+     "from": "pmba",
+     "to": "pmba",
+     "p": [
+      0.14,
+      0.5521
+     ]
+    },
+    {
+     "type": "shot",
+     "from": "pmba",
+     "to": [
+      33.5,
+      -0.5
+     ],
+     "p": [
+      0.5521,
+      0.6121
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "p": 0.6121,
+     "team": "home",
+     "label": "GOL!",
+     "color": "#2d5bff",
+     "shake": true
+    }
+   ],
+   "labels": [
+    "pney",
+    "pmba",
+    "rcou"
+   ],
+   "trails": "#4d9bff",
+   "trailTeams": [
+    "PSJ"
+   ],
+   "clock": {
+    "from": 90,
+    "to": 94,
+    "p": [
+     0,
+     0.45
+    ],
+    "count": 0.8,
+    "hot": 90
+   },
+   "cam": [
+    [
+     0,
+     24,
+     38,
+     1.3
+    ],
+    [
+     0.3521,
+     24,
+     22,
+     1.5
+    ],
+    [
+     0.5521,
+     30,
+     10,
+     1.9
+    ],
+    [
+     1,
+     34,
+     24,
+     1.2
+    ]
+   ],
+   "pops": [
+    {
+     "word": 9,
+     "text": "0:1",
+     "size": 190,
+     "color": "#ff5a67",
+     "dur": 0.3,
+     "y": 1120
+    }
+   ],
+   "sfx": [
+    {
+     "type": "tick",
+     "p": 0,
+     "until": 0.4,
+     "gain": 0.5
+    },
+    {
+     "type": "kick",
+     "p": 0.03,
+     "gain": 0.5
+    },
+    {
+     "type": "steps",
+     "p": 0.14,
+     "dur": 2.5,
+     "gain": 0.6
+    },
+    {
+     "type": "kick",
+     "p": 0.5521,
+     "gain": 0.8
+    },
+    {
+     "type": "net",
+     "p": 0.6121,
+     "gain": 0.8
+    },
+    {
+     "type": "boom",
+     "p": 0.6121,
+     "gain": 0.6
+    },
+    {
+     "type": "roar",
+     "p": 0.6121,
+     "dur": 3,
+     "gain": 0.7
+    },
+    {
+     "type": "bassdrop",
+     "word": 9,
+     "gain": 0.6
+    }
+   ],
+   "visual": "Taymer 90'→94' qizarib lipillaydi. Neymar chapdagi Mbappega beradi, Mbappe ko‘k iz qoldirib ikki himoyachi orasidan ichkariga kiradi va Kurtuaning oyoqlari orasidan uradi. «GOL! PSJ 1:0 REAL», keyin yirik qizil «0:1».",
+   "anchorWord": -1
+  },
+  {
+   "id": "leg2-mbappe",
+   "avatar": "pointing",
+   "minute": "39'",
+   "header": {
+    "title": "REAL MADRID – PSJ",
+    "subtitle": "Bernabeu • 9-mart 2022 • 2-o‘yin",
+    "home": {
+     "code": "RMA"
+    },
+    "away": {
+     "code": "PSJ"
+    },
+    "firstLeg": {
+     "home": 0,
+     "away": 1
+    },
+    "aggregateLabel": "Umumiy",
+    "note": null
+   },
+   "scoreStart": {
+    "home": 0,
+    "away": 0
+   },
+   "text": "Javob o‘yini, Bernabeu. Bu yerda ham raqib birinchi urdi: o‘ttiz to‘qqizinchi daqiqada yana Mbappe! Umumiy hisob nol-ikki.",
+   "subtitle": "Javob o‘yini, «Bernabeu». Bu yerda ham raqib birinchi urdi: 39-daqiqada{3} yana Mbappe! Umumiy hisob 0:2.",
+   "setup": {
+    "rcou": [
+     34,
+     2
+    ],
+    "pney": [
+     33,
+     54
+    ],
+    "pmba": [
+     43,
+     50
+    ],
+    "p1": [
+     22,
+     48
+    ],
+    "p2": [
+     54,
+     46
+    ],
+    "r1": [
+     18,
+     36
+    ],
+    "r2": [
+     29,
+     34
+    ],
+    "r3": [
+     39,
+     34
+    ],
+    "r4": [
+     50,
+     36
+    ],
+    "r5": [
+     27,
+     46
+    ],
+    "r6": [
+     40,
+     46
+    ],
+    "rmod": [
+     34,
+     58
+    ]
+   },
+   "ballStart": "pney",
+   "moveWindow": [
+    0.1,
+    0.616
+   ],
+   "moves": {
+    "pmba": [
+     42,
+     14
+    ],
+    "r3": [
+     39,
+     19
+    ],
+    "r4": [
+     46,
+     21
+    ],
+    "r2": [
+     31,
+     22
+    ],
+    "rcou": [
+     36,
+     3
+    ]
+   },
+   "ball": [
+    {
+     "type": "pass",
+     "from": "pney",
+     "to": [
+      42,
+      30
+     ],
+     "p": [
+      0.1,
+      0.3
+     ],
+     "curve": -2
+    },
+    {
+     "type": "dribble",
+     "from": "pmba",
+     "to": "pmba",
+     "p": [
+      0.3,
+      0.616
+     ]
+    },
+    {
+     "type": "shot",
+     "from": "pmba",
+     "to": [
+      38.5,
+      -0.5
+     ],
+     "p": [
+      0.616,
+      0.676
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "p": 0.676,
+     "team": "away",
+     "label": "PSJ GOLI",
+     "sub": "0:1",
+     "shake": true
+    }
+   ],
+   "zones": [
+    {
+     "x": 42,
+     "y": 22,
+     "rx": 12,
+     "ry": 10,
+     "label": "ORQA ZONA",
+     "p": [
+      0.05,
+      0.35
+     ]
+    }
+   ],
+   "labels": [
+    "pney",
+    "pmba",
+    "rcou"
+   ],
+   "trails": "#4d9bff",
+   "trailTeams": [
+    "PSJ"
+   ],
+   "cam": [
+    [
+     0,
+     36,
+     46,
+     1.2
+    ],
+    [
+     0.416,
+     40,
+     28,
+     1.45
+    ],
+    [
+     0.676,
+     38,
+     12,
+     1.9
+    ],
+    [
+     1,
+     34,
+     30,
+     1.15
+    ]
+   ],
+   "pops": [
+    {
+     "word": 14,
+     "text": "UMUMIY 0:2",
+     "size": 110,
+     "color": "#ff5a67",
+     "dur": 0.25,
+     "y": 1120
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd",
+     "p": 0,
+     "dur": 4,
+     "gain": 0.45
+    },
+    {
+     "type": "kick",
+     "p": 0.1,
+     "gain": 0.5
+    },
+    {
+     "type": "steps",
+     "p": 0.2,
+     "dur": 2.5,
+     "gain": 0.55
+    },
+    {
+     "type": "kick",
+     "p": 0.616,
+     "gain": 0.8
+    },
+    {
+     "type": "net",
+     "p": 0.676,
+     "gain": 0.7
+    },
+    {
+     "type": "bassdrop",
+     "p": 0.676,
+     "gain": 0.6
+    },
+    {
+     "type": "heartbeat",
+     "word": 12,
+     "dur": 1.6,
+     "gain": 0.6
+    }
+   ],
+   "visual": "Bernabeu, 2-o‘yin. Neymar himoya ortidagi bo‘sh zonaga uzatadi, Mbappe yugurib chiqib yaqin burchakka uradi. «PSJ GOLI 0:1», so‘ng yirik «UMUMIY 0:2». Sarlavha ostida umumiy hisob avtomatik yangilanadi.",
+   "anchorWord": -1
+  },
+  {
+   "id": "leg2-benz1",
+   "avatar": "surprised",
+   "minute": "61'",
+   "text": "Oltmish birinchi daqiqa: Benzema Donnarummadan to‘pni tortib oladi, Vinisius qaytaradi, Benzema uradi. Bir-bir!",
+   "subtitle": "61-daqiqa:{3} Benzema Donnarummadan to‘pni tortib oladi, Vinisius qaytaradi, Benzema uradi. 1:1!",
+   "setup": {
+    "pdon": [
+     27,
+     6
+    ],
+    "pmar": [
+     18,
+     10
+    ],
+    "p1": [
+     46,
+     10
+    ],
+    "p2": [
+     34,
+     24
+    ],
+    "p3": [
+     14,
+     26
+    ],
+    "rben": [
+     38,
+     16
+    ],
+    "rvin": [
+     22,
+     20
+    ],
+    "rmod": [
+     34,
+     36
+    ],
+    "r1": [
+     48,
+     26
+    ]
+   },
+   "ballStart": "pdon",
+   "moveWindow": [
+    0.12,
+    0.4232
+   ],
+   "moves": {
+    "rben": [
+     36,
+     9.5
+    ],
+    "rvin": [
+     18,
+     15
+    ],
+    "pdon": [
+     21,
+     4
+    ]
+   },
+   "ball": [
+    {
+     "type": "pass",
+     "from": "pdon",
+     "to": "rvin",
+     "p": [
+      0.4232,
+      0.4932
+     ]
+    },
+    {
+     "type": "pass",
+     "from": "rvin",
+     "to": [
+      36,
+      9.5
+     ],
+     "p": [
+      0.6168,
+      0.6768
+     ]
+    },
+    {
+     "type": "shot",
+     "from": [
+      36,
+      9.5
+     ],
+     "to": [
+      37,
+      -0.5
+     ],
+     "p": [
+      0.7968,
+      0.8669
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "p": 0.8669,
+     "team": "home",
+     "color": "#f5d76e",
+     "shake": true
+    }
+   ],
+   "labels": [
+    "pdon",
+    "rben",
+    "rvin"
+   ],
+   "trails": "#ffe08a",
+   "trailTeams": [
+    "RMA"
+   ],
+   "cam": [
+    [
+     0,
+     32,
+     16,
+     1.6
+    ],
+    [
+     0.5,
+     30,
+     10,
+     1.9
+    ],
+    [
+     1,
+     34,
+     22,
+     1.3
+    ]
+   ],
+   "pops": [
+    {
+     "word": 2,
+     "text": "XATO!",
+     "color": "#ff5a67",
+     "dur": 0.2,
+     "y": 560
+    },
+    {
+     "word": 10,
+     "text": "1:1",
+     "size": 190,
+     "color": "#ffffff",
+     "dur": 0.3,
+     "y": 1120
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whistle",
+     "p": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "steps",
+     "p": 0.1,
+     "dur": 2,
+     "gain": 0.6
+    },
+    {
+     "type": "slowhit",
+     "p": 0.4232,
+     "gain": 0.6
+    },
+    {
+     "type": "kick",
+     "p": 0.6168,
+     "gain": 0.5
+    },
+    {
+     "type": "kick",
+     "p": 0.7968,
+     "gain": 0.8
+    },
+    {
+     "type": "net",
+     "p": 0.8669,
+     "gain": 0.8
+    },
+    {
+     "type": "roar",
+     "p": 0.8669,
+     "dur": 3,
+     "gain": 0.8
+    },
+    {
+     "type": "boom",
+     "p": 0.8669,
+     "gain": 0.5
+    }
+   ],
+   "visual": "61-daqiqa. Donnarumma to‘pni ushlab qoladi, Benzema oltin iz qoldirib bosim qiladi va to‘pni oladi; to‘p Vinisiusga, Vinisius Benzemaga qaytaradi, Benzema bo‘sh darvozaga uradi. «XATO!», «GOL! 1:1».",
+   "anchorWord": -1
+  },
+  {
+   "id": "leg2-hattrick",
+   "avatar": "laughing",
+   "minute": "76'–78'",
+   "text": "Keyin ikki daqiqada yana ikki gol: Benzema xet-trik qildi! Uch-bir!",
+   "subtitle": "Keyin ikki daqiqada yana ikki gol: Benzema xet-trik qildi! 3:1!",
+   "setup": {
+    "pdon": [
+     34,
+     2
+    ],
+    "pmar": [
+     30,
+     14
+    ],
+    "p1": [
+     24,
+     20
+    ],
+    "p2": [
+     44,
+     21
+    ],
+    "p3": [
+     32,
+     32
+    ],
+    "p4": [
+     48,
+     34
+    ],
+    "rmod": [
+     30,
+     48
+    ],
+    "rben": [
+     40,
+     28
+    ],
+    "rvin": [
+     14,
+     28
+    ],
+    "r1": [
+     50,
+     42
+    ]
+   },
+   "ballStart": "rmod",
+   "moveWindow": [
+    0.02,
+    0.2282
+   ],
+   "moves": {
+    "rmod": [
+     24,
+     27
+    ],
+    "rben": [
+     36,
+     10
+    ],
+    "pmar": [
+     23,
+     10
+    ],
+    "p1": [
+     25,
+     22
+    ],
+    "rvin": [
+     18,
+     14
+    ]
+   },
+   "ball": [
+    {
+     "type": "dribble",
+     "from": "rmod",
+     "to": "rmod",
+     "p": [
+      0.02,
+      0.2282
+     ]
+    },
+    {
+     "type": "pass",
+     "from": "rmod",
+     "to": "rben",
+     "p": [
+      0.2282,
+      0.2882
+     ]
+    },
+    {
+     "type": "shot",
+     "from": "rben",
+     "to": [
+      30.8,
+      -0.5
+     ],
+     "p": [
+      0.2982,
+      0.3482
+     ]
+    },
+    {
+     "type": "pass",
+     "from": [
+      31,
+      7
+     ],
+     "to": [
+      34,
+      8.5
+     ],
+     "p": [
+      0.6511,
+      0.7211
+     ]
+    },
+    {
+     "type": "shot",
+     "from": [
+      34,
+      8.5
+     ],
+     "to": [
+      36,
+      -0.5
+     ],
+     "p": [
+      0.7211,
+      0.7711
+     ]
+    }
+   ],
+   "goals": [
+    {
+     "p": 0.3482,
+     "team": "home",
+     "sub": "2:1",
+     "color": "#f5d76e",
+     "shake": true
+    },
+    {
+     "p": 0.7711,
+     "team": "home",
+     "color": "#f5d76e",
+     "shake": true
+    }
+   ],
+   "clock": {
+    "from": 76,
+    "to": 78,
+    "p": [
+     0.3782,
+     0.6911
+    ],
+    "count": 0.8,
+    "hot": 99
+   },
+   "labels": [
+    "rmod",
+    "rben",
+    "pmar"
+   ],
+   "trails": "#ffe08a",
+   "trailTeams": [
+    "RMA"
+   ],
+   "cam": [
+    [
+     0,
+     30,
+     36,
+     1.3
+    ],
+    [
+     0.2482,
+     32,
+     16,
+     1.7
+    ],
+    [
+     0.4482,
+     34,
+     12,
+     1.85
+    ],
+    [
+     1,
+     34,
+     22,
+     1.3
+    ]
+   ],
+   "pops": [
+    {
+     "word": 7,
+     "text": "XET-TRIK!",
+     "dur": 0.16,
+     "y": 560
+    },
+    {
+     "word": 9,
+     "text": "3:1",
+     "size": 200,
+     "color": "#ffd23f",
+     "dur": 0.3,
+     "y": 1120
+    }
+   ],
+   "sfx": [
+    {
+     "type": "steps",
+     "p": 0.02,
+     "dur": 1.2,
+     "gain": 0.55
+    },
+    {
+     "type": "kick",
+     "p": 0.2282,
+     "gain": 0.5
+    },
+    {
+     "type": "kick",
+     "p": 0.2982,
+     "gain": 0.8
+    },
+    {
+     "type": "net",
+     "p": 0.3482,
+     "gain": 0.8
+    },
+    {
+     "type": "roar",
+     "p": 0.3482,
+     "dur": 1.5,
+     "gain": 0.7
+    },
+    {
+     "type": "tick",
+     "p": 0.3782,
+     "until": 0.6911,
+     "gain": 0.5
+    },
+    {
+     "type": "kick",
+     "p": 0.7211,
+     "gain": 0.8
+    },
+    {
+     "type": "net",
+     "p": 0.7711,
+     "gain": 0.8
+    },
+    {
+     "type": "boom",
+     "p": 0.7711,
+     "gain": 0.6
+    },
+    {
+     "type": "roar",
+     "p": 0.7711,
+     "dur": 3.5,
+     "gain": 0.8
+    },
+    {
+     "type": "bassdrop",
+     "word": 9,
+     "gain": 0.8
+    }
+   ],
+   "visual": "76-daqiqa: Modrich markazdan olib chiqib Benzemaga beradi — «GOL! 2:1». Taymer 76'→78'. Markinyosning xatosidan to‘p Benzemaga tushadi — «GOL! 3:1». Yirik «XET-TRIK!» va oltin «3:1».",
+   "anchorWord": -1
+  },
+  {
+   "id": "aggregate",
+   "avatar": "laughing",
+   "minute": "YAKUN",
+   "text": "Safarda nol-bir yutqazgan Real uyida uch-bir yutib, umumiy uch-ikki hisobida chorak finalga o‘tdi!",
+   "subtitle": "Safarda 0:1 yutqazgan «Real» uyida 3:1 yutib, umumiy 3:2 hisobida chorak finalga o‘tdi!",
+   "setup": {},
+   "card": {
+    "kicker": "CHORAK FINALGA!",
+    "top": 70,
+    "title": []
+   },
+   "summary": [
+    "1-O‘YIN: PSJ 1:0 REAL",
+    "2-O‘YIN: REAL 3:1 PSJ"
+   ],
+   "summaryTop": 170,
+   "pops": [
+    {
+     "word": 8,
+     "text": "UMUMIY 3:2",
+     "size": 120,
+     "color": "#35d07f",
+     "dur": 0.45,
+     "y": 900,
+     "rot": -0.03
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0.02,
+     "gain": 0.5
+    },
+    {
+     "type": "whoosh",
+     "p": 0.12,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "word": 8,
+     "gain": 0.6
+    },
+    {
+     "type": "roar",
+     "word": 8,
+     "dur": 3,
+     "gain": 0.6
+    }
+   ],
+   "visual": "Ikki kartochka chapdan uchib kiradi: «1-O‘YIN: PSJ 1:0 REAL», «2-O‘YIN: REAL 3:1 PSJ». «uch-ikki» so‘zida yirik yashil «UMUMIY 3:2».",
+   "anchorWord": -1
+  },
+  {
+   "id": "next",
+   "avatar": "pointing",
+   "minute": "ANONS",
+   "text": "Keyingi videoda Chelsiga qarshi o‘yinlarni ko‘rib chiqamiz. O‘tkazib yubormaslik uchun obuna bo‘ling!",
+   "subtitle": "Keyingi videoda «Chelsea»ga qarshi o‘yinlarni ko‘rib chiqamiz. O‘tkazib yubormaslik uchun obuna bo‘ling!",
+   "setup": {},
+   "card": {
+    "kicker": "CHEMPIONLAR LIGASI • CHORAK FINAL",
+    "top": 50,
+    "title": "KEYINGI VIDEO",
+    "titleSize": 80,
+    "crest": {
+     "fill": "#034694",
+     "stripe": "#ffffff",
+     "ring": "#ffffff",
+     "glow": "#3d8bff",
+     "name": "CHELSEA",
+     "sub": "LONDON",
+     "size": 1.25
+    }
+   },
+   "pops": [
+    {
+     "word": 2,
+     "text": "CHELSEA",
+     "size": 150,
+     "color": "#4d9bff",
+     "dur": 0.5,
+     "y": 1010,
+     "rot": -0.03
+    }
+   ],
+   "badge": {
+    "text": "OBUNA BO‘LING!",
+    "icon": "bell",
+    "tap": true,
+    "word": 10,
+    "p": [
+     0,
+     1
+    ],
+    "y": 1140,
+    "color": "#e63946"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0.02,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "word": 2,
+     "gain": 0.5
+    },
+    {
+     "type": "whoosh",
+     "word": 10,
+     "gain": 0.5
+    },
+    {
+     "type": "tick",
+     "word": 10,
+     "dur": 1.5,
+     "gain": 0.4
+    }
+   ],
+   "visual": "«KEYINGI VIDEO» kartochkasi: ko‘k-oq «CHELSEA» qalqoni (forma ranglaridan, logotip emas), «Chelsi» so‘zida yirik ko‘k «CHELSEA». So‘ng qo‘ng‘iroqcha tebranayotgan qizil «OBUNA BO‘LING!» tugmasi, barmoq bosish animatsiyasi.",
+   "anchorWord": -1
+  }
+ ],
+ "gap": 0.2,
+ "tail": 1.6,
+ "sfxGain": 0.6
+}

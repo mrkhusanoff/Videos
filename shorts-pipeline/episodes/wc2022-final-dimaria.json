@@ -1,0 +1,456 @@
+{
+  "id": "wc2022-final-dimaria",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "header": {
+    "tag": "TAKTIK TAHLIL",
+    "title": "JCH-2022 FINAL",
+    "subtitle": "Argentina – Fransiya",
+    "minute": "36'",
+    "home": {
+      "code": "ARG",
+      "score": 1
+    },
+    "away": {
+      "code": "FRA",
+      "score": 0
+    }
+  },
+  "note": "Pozitsiyalar taxminiy rekonstruksiya: hujum ketma-ketligi to'g'ri, koordinatalar sxematik.",
+  "teams": {
+    "ARG": {
+      "fill": "#8ec5ef",
+      "stripe": "#ffffff",
+      "text": "#0b1f3a",
+      "pattern": "stripes"
+    },
+    "FRA": {
+      "fill": "#1f3c8f",
+      "stripe": "#1f3c8f",
+      "text": "#ffffff"
+    }
+  },
+  "players": {
+    "a20": {
+      "team": "ARG",
+      "num": 20,
+      "name": "Mak Allister",
+      "pos": [
+        30,
+        66
+      ]
+    },
+    "a10": {
+      "team": "ARG",
+      "num": 10,
+      "name": "Messi",
+      "pos": [
+        38,
+        58
+      ]
+    },
+    "a9": {
+      "team": "ARG",
+      "num": 9,
+      "name": "Alvares",
+      "pos": [
+        50,
+        56
+      ]
+    },
+    "a11": {
+      "team": "ARG",
+      "num": 11,
+      "name": "Di Mariya",
+      "pos": [
+        10,
+        50
+      ]
+    },
+    "a7": {
+      "team": "ARG",
+      "num": 7,
+      "pos": [
+        42,
+        74
+      ]
+    },
+    "a24": {
+      "team": "ARG",
+      "num": 24,
+      "pos": [
+        24,
+        76
+      ]
+    },
+    "a26": {
+      "team": "ARG",
+      "num": 26,
+      "pos": [
+        60,
+        70
+      ]
+    },
+    "f1": {
+      "team": "FRA",
+      "num": 1,
+      "pos": [
+        34,
+        3
+      ]
+    },
+    "f5": {
+      "team": "FRA",
+      "num": 5,
+      "name": "Kunde",
+      "pos": [
+        16,
+        38
+      ]
+    },
+    "f18": {
+      "team": "FRA",
+      "num": 18,
+      "pos": [
+        27,
+        34
+      ]
+    },
+    "f4": {
+      "team": "FRA",
+      "num": 4,
+      "pos": [
+        40,
+        33
+      ]
+    },
+    "f22": {
+      "team": "FRA",
+      "num": 22,
+      "pos": [
+        55,
+        38
+      ]
+    },
+    "f8": {
+      "team": "FRA",
+      "num": 8,
+      "pos": [
+        38,
+        52
+      ]
+    },
+    "f14": {
+      "team": "FRA",
+      "num": 14,
+      "pos": [
+        48,
+        57
+      ]
+    },
+    "f7": {
+      "team": "FRA",
+      "num": 7,
+      "pos": [
+        31,
+        61
+      ]
+    }
+  },
+  "ballStart": "a20",
+  "scenes": [
+    {
+      "id": "hook",
+      "avatar": "surprised",
+      "text": "Jahon chempionati finali. Argentina bor-yo'g'i to'rtta uzatma bilan Fransiyani qanday yorib o'tdi? Qarang!",
+      "moves": {
+        "f7": [
+          36,
+          63
+        ],
+        "f8": [
+          37,
+          54
+        ]
+      },
+      "labels": [
+        "a10",
+        "a11"
+      ]
+    },
+    {
+      "id": "start",
+      "avatar": "talking",
+      "text": "Hammasi o'z yarmida boshlanadi. Mak Allister to'pni oladi va darhol Messiga beradi.",
+      "moves": {
+        "a20": [
+          33,
+          61
+        ],
+        "a10": [
+          38,
+          56
+        ],
+        "f7": [
+          36,
+          64
+        ]
+      },
+      "ball": [
+        {
+          "type": "pass",
+          "from": "a20",
+          "to": "a10",
+          "p": [
+            0.45,
+            0.8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "messi",
+      "avatar": "pointing",
+      "text": "Messi to'xtamaydi! Bitta teginish bilan to'pni o'ng qanotdagi Alvaresga yo'llaydi.",
+      "moves": {
+        "a9": [
+          55,
+          47
+        ],
+        "a20": [
+          36,
+          55
+        ],
+        "a10": [
+          40,
+          52
+        ],
+        "f14": [
+          47,
+          52
+        ],
+        "f8": [
+          38,
+          49
+        ]
+      },
+      "ball": [
+        {
+          "type": "pass",
+          "from": "a10",
+          "to": "a9",
+          "p": [
+            0.3,
+            0.65
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 56,
+          "y": 44,
+          "rx": 9,
+          "ry": 12,
+          "label": "O'NG QANOT",
+          "p": [
+            0.15,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "avatar": "talking",
+      "text": "Alvares to'pni Mak Allisterga qaytaradi, u esa maydon bo'ylab oldinga yuguradi.",
+      "moves": {
+        "a20": [
+          40,
+          31
+        ],
+        "a9": [
+          55,
+          28
+        ],
+        "a11": [
+          12,
+          26
+        ],
+        "a10": [
+          42,
+          46
+        ],
+        "f8": [
+          40,
+          38
+        ],
+        "f14": [
+          47,
+          40
+        ],
+        "f18": [
+          28,
+          24
+        ],
+        "f4": [
+          38,
+          22
+        ],
+        "f22": [
+          49,
+          31
+        ],
+        "f5": [
+          22,
+          24
+        ],
+        "f7": [
+          34,
+          50
+        ],
+        "a7": [
+          42,
+          62
+        ],
+        "a24": [
+          26,
+          64
+        ]
+      },
+      "ball": [
+        {
+          "type": "pass",
+          "from": "a9",
+          "to": "a20",
+          "p": [
+            0.1,
+            0.35
+          ]
+        },
+        {
+          "type": "dribble",
+          "to": "a20",
+          "p": [
+            0.35,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "avatar": "pointing",
+      "text": "Mana bu bo'sh zonaga e'tibor bering. Chap qanotda Di Mariya mutlaqo yolg'iz!",
+      "moves": {
+        "a20": [
+          41,
+          26
+        ],
+        "a11": [
+          11,
+          20
+        ],
+        "f5": [
+          24,
+          20
+        ],
+        "f18": [
+          30,
+          19
+        ],
+        "a9": [
+          54,
+          22
+        ]
+      },
+      "ball": [
+        {
+          "type": "dribble",
+          "to": "a20",
+          "p": [
+            0,
+            1
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 11,
+          "y": 18,
+          "rx": 9,
+          "ry": 9,
+          "label": "BO'SH ZONA",
+          "p": [
+            0.05,
+            1
+          ]
+        }
+      ],
+      "labels": [
+        "a11",
+        "f5",
+        "a20"
+      ]
+    },
+    {
+      "id": "goal",
+      "avatar": "surprised",
+      "text": "Uzatma... va Di Mariya birinchi teginishdayoq darvozaga yo'llaydi. Gol!",
+      "moves": {
+        "a11": [
+          12,
+          14
+        ],
+        "f5": [
+          21,
+          16
+        ],
+        "f1": [
+          30,
+          5
+        ]
+      },
+      "ball": [
+        {
+          "type": "pass",
+          "from": "a20",
+          "to": "a11",
+          "p": [
+            0.05,
+            0.35
+          ]
+        },
+        {
+          "type": "shot",
+          "from": "a11",
+          "to": [
+            33,
+            0
+          ],
+          "p": [
+            0.5,
+            0.72
+          ]
+        }
+      ],
+      "goalAt": 0.72,
+      "labels": [
+        "f5"
+      ]
+    },
+    {
+      "id": "outro",
+      "avatar": "laughing",
+      "text": "To'rt o'yinchi, to'rtta uzatma va Fransiya himoyasi butunlay ochilib qoldi. Sizningcha, eng zo'r kontrhujum qaysi? Izohlarda yozing!",
+      "summary": [
+        "4 o'yinchi",
+        "4 uzatma",
+        "1 gol"
+      ],
+      "labels": []
+    }
+  ]
+}

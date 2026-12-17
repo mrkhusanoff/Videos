@@ -1,0 +1,831 @@
+{
+ "id": "qiziqarli-kasblar",
+ "page": "web/explainer.html",
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+ },
+ "title": "DUNYODAGI ENG G‘ALATI KASBLAR",
+ "chapters": [
+  "ZAHARLI ILONLAR SOG‘UVCHISI",
+  "TUXUM SINDIRUVCHI",
+  "MIYA SUG‘URIB OLUVCHI",
+  "KOKOSLAR XAVFSIZLIGI BO‘YICHA MUTAXASSIS",
+  "QURT TERIMCHILARI",
+  "PROFESSIONAL UYQUCHI"
+ ],
+ "voice": {
+  "id": "pqHfZKP75CvOlQylNhV4",
+  "name": "Bill (ElevenLabs premade); matn ovozga kirillda yuboriladi",
+  "model": "eleven_v4",
+  "language": "uz",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3
+  },
+  "tempo": 1.18,
+  "script": "cyrillic"
+ },
+ "avatar": {
+  "image": "assets/avatar/toj/toj.png",
+  "name": "mrkhusanoff",
+  "mouth": [
+   0.222,
+   0.79,
+   0.11
+  ]
+ },
+ "gap": 0.45,
+ "tail": 1.8,
+ "sfxGain": 0.6,
+ "music": {
+  "gain": 0.11
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "chapter": -1,
+   "avatar": "laughing",
+   "art": "intro",
+   "text": "Kanalga xush kelibsiz! Bugun dunyodagi eng g‘alati kasblar bilan tanishamiz.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0.0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "word": 2,
+     "gain": 0.45
+    },
+    {
+     "type": "chime",
+     "word": 5,
+     "gain": 0.4
+    }
+   ],
+   "visual": "Konfetti va nurlar fonida yirik «KANALGA XUSH KELIBSIZ!» yozuvi; so‘ng oltita kasb ikonkasi (ilon, tuxum, miya, kokos, qurt, yostiq) bittadan chiqadi."
+  },
+  {
+   "id": "snake1",
+   "chapter": 0,
+   "avatar": "surprised",
+   "art": "snake_intro",
+   "text": "Zaharli ilonlar sog‘uvchisi. Ilon zahri odamlar va hayvonlar uchun juda xavfli bo‘lishi bilan birga undan ko‘pgina kasalliklarni davolashda foydalaniladi.",
+   "title": 3,
+   "pops": [
+    {
+     "word": 10,
+     "text": "XAVFLI!",
+     "color": "#ff4d4d"
+    },
+    {
+     "word": 16,
+     "text": "DAVO",
+     "color": "#5be37d"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "word": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "hiss",
+     "word": 4,
+     "dur": 1.4,
+     "gain": 0.35
+    }
+   ],
+   "visual": "1-kasb sarlavhasi. Yashil kobra tebranib turadi, til chiqaradi. «xavfli»da qizil ogohlantirish belgisi, «davolash»da dori kapsulasi va yashil plyus."
+  },
+  {
+   "id": "snake2",
+   "chapter": 0,
+   "avatar": "talking",
+   "art": "lab",
+   "text": "Ilonlar zahri antidotlar ishlab chiqish va o‘smalarni davolash uchun ishlatiladi.",
+   "pops": [
+    {
+     "word": 2,
+     "text": "ANTIDOT",
+     "color": "#5be37d"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bubble",
+     "p": 0.1,
+     "dur": 2.5,
+     "gain": 0.3
+    }
+   ],
+   "visual": "Laboratoriya: kolbalarda yashil suyuqlik qaynaydi, pufakchalar; shprits va «ANTIDOT» yorlig‘li shisha."
+  },
+  {
+   "id": "snake3",
+   "chapter": 0,
+   "avatar": "pointing",
+   "art": "milking",
+   "text": "Ilon sog‘uvchilari idish ustiga ingichka membranani cho‘zib, sudralib yuruvchini tishlashga majbur qiladi, ularning zaharli bezlarini bosib idishda zahar to‘playdi.",
+   "pops": [
+    {
+     "word": 10,
+     "text": "TISHLASH!",
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "hiss",
+     "word": 8,
+     "dur": 1,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "word": 10,
+     "gain": 0.5
+    },
+    {
+     "type": "drip",
+     "word": 15,
+     "dur": 2.5,
+     "gain": 0.45
+    }
+   ],
+   "visual": "Shisha idish ustida tortilgan membrana; qo‘lqopli qo‘l ilon boshini ushlaydi, ilon tishlaydi, bezlar bosilganda idishga sariq zahar tomchilari tushadi, sathi ko‘tariladi."
+  },
+  {
+   "id": "snake4",
+   "chapter": 0,
+   "avatar": "surprised",
+   "art": "zap",
+   "text": "Ilon yonoqlarini elektr toki bilan yengil \"qitiqlash\" orqali zahar olishning yana bir usuli bor.",
+   "pops": [
+    {
+     "word": 5,
+     "text": "«QITIQ»",
+     "color": "#7fd8ff"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "zap",
+     "word": 3,
+     "dur": 1.4,
+     "gain": 0.45
+    }
+   ],
+   "visual": "Ilon boshi yaqin planda, yonoqlariga ikki elektrod; ko‘k uchqunlar va chaqmoqchalar, ilon ko‘zi hayratda kattalashadi, zahar tomchisi chiqadi."
+  },
+  {
+   "id": "snake5",
+   "chapter": 0,
+   "avatar": "laughing",
+   "art": "danger_money",
+   "text": "Kasb o‘ta xavfli, ammo ilon sog‘uvchi juda yaxshi maosh oladi.",
+   "pops": [
+    {
+     "word": 2,
+     "text": "O‘TA XAVFLI",
+     "color": "#ff4d4d"
+    },
+    {
+     "word": 8,
+     "text": "$$$",
+     "color": "#5be37d"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "tick",
+     "p": 0,
+     "dur": 1.2,
+     "gain": 0.3
+    },
+    {
+     "type": "coin",
+     "word": 7,
+     "dur": 1.2,
+     "gain": 0.45
+    }
+   ],
+   "visual": "Chap tomonda xavf o‘lchagichi qizil zonaga o‘tadi; o‘ngda pul taxlamlari o‘sib boradi, tangalar sakraydi."
+  },
+  {
+   "id": "egg1",
+   "chapter": 1,
+   "avatar": "talking",
+   "art": "egg_crack",
+   "text": "Tuxum sindiruvchi. Tuxum sarig‘ini oqidan ajratish zarurati bo‘lgan juda g‘alati kasb.",
+   "title": 2,
+   "pops": [
+    {
+     "word": 3,
+     "text": "SARIQ ≠ OQ",
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "word": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "crack",
+     "word": 4,
+     "gain": 0.6
+    }
+   ],
+   "visual": "2-kasb sarlavhasi. Katta tuxum yorilib, sarig‘i bir idishga, oqi ikkinchisiga ajraladi."
+  },
+  {
+   "id": "egg2",
+   "chapter": 1,
+   "avatar": "laughing",
+   "art": "robot_vs_human",
+   "text": "Ha, ha, bir qarashda bu oddiygina ishga hali mashinasozlik sanoatining kuchi yetmaydi - faqat odam tuxumni to‘g‘ri va samarali ravishda sindirib, sarig‘ini oqdan ajratishi mumkin.",
+   "pops": [
+    {
+     "word": 9,
+     "text": "ROBOT: ✗",
+     "color": "#ff4d4d"
+    },
+    {
+     "word": 12,
+     "text": "FAQAT ODAM ✓",
+     "color": "#5be37d"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "servo",
+     "word": 5,
+     "dur": 1.2,
+     "gain": 0.35
+    },
+    {
+     "type": "crack",
+     "word": 8,
+     "gain": 0.6
+    },
+    {
+     "type": "buzz",
+     "word": 9,
+     "gain": 0.4
+    },
+    {
+     "type": "chime",
+     "word": 12,
+     "gain": 0.4
+    }
+   ],
+   "visual": "Chapda robot qo‘l tuxumni ezib yuboradi: sariq-oq aralash, qizil ✗. O‘ngda inson qo‘li tuxumni chiroyli sindiradi, sariq butun qoladi, yashil ✓."
+  },
+  {
+   "id": "brain1",
+   "chapter": 2,
+   "avatar": "surprised",
+   "art": "brain_intro",
+   "text": "Miya sug‘urib oluvchi. Ushbu noyob kasb psixiatriya bilan bog‘liq emas.",
+   "title": 3,
+   "pops": [
+    {
+     "word": 7,
+     "text": "PSIXIATRIYA ✗",
+     "color": "#ff9f1c"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "word": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "buzz",
+     "word": 7,
+     "gain": 0.35
+    }
+   ],
+   "visual": "3-kasb sarlavhasi. Pushti multfilm miya pulsatsiya qiladi; psixiatr divani va «?» belgisi chiziq bilan o‘chiriladi."
+  },
+  {
+   "id": "brain2",
+   "chapter": 2,
+   "avatar": "talking",
+   "art": "butcher",
+   "text": "Bu kasb egasi kushxonada ishlaydi va ehtiyotkorlik bilan hozirgina so‘yilgan hayvonning miyasini chiqarib oladi.",
+   "pops": [
+    {
+     "word": 6,
+     "text": "EHTIYOTKORLIK",
+     "color": "#ffd23f",
+     "size": 90
+    }
+   ],
+   "sfx": [
+    {
+     "type": "steps",
+     "p": 0.05,
+     "dur": 1.2,
+     "gain": 0.35
+    },
+    {
+     "type": "tick",
+     "word": 6,
+     "dur": 1.5,
+     "gain": 0.25
+    }
+   ],
+   "visual": "Kushxona (sxematik ikonka): oq xalat, qo‘lqop, kaska kiygan usta; sovuq stol ustida multfilm miyani ikki qo‘l bilan ehtiyotkorlik bilan ko‘taradi. Qon yoki real tasvir yo‘q."
+  },
+  {
+   "id": "brain3",
+   "chapter": 2,
+   "avatar": "pointing",
+   "art": "delivery",
+   "text": "Keyinchalik bu miyalar shikastlanmasdan maxsus restoranlarga yetkazib beriladi.",
+   "pops": [
+    {
+     "word": 6,
+     "text": "RESTORANGA",
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "engine",
+     "p": 0.05,
+     "dur": 3,
+     "gain": 0.35
+    },
+    {
+     "type": "chime",
+     "word": 7,
+     "gain": 0.4
+    }
+   ],
+   "visual": "Sovutgichli muz quti furgonga yuklanadi, furgon yo‘l bo‘ylab restoranga yetib boradi; oshpaz qopqoqli patnis (kloshe)ni ochadi."
+  },
+  {
+   "id": "coco1",
+   "chapter": 3,
+   "avatar": "talking",
+   "art": "island",
+   "text": "Kokoslar xavfsizligi bo‘yicha mutaxassis. Virgin orollari kabi turizm manzillarini xavfsiz qilish uchun biroz harakat talab qilinadi.",
+   "title": 4,
+   "pops": [
+    {
+     "word": 5,
+     "text": "VIRGIN OROLLARI",
+     "color": "#7fd8ff",
+     "size": 90
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "word": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "waves",
+     "p": 0.1,
+     "dur": 6,
+     "gain": 0.35
+    }
+   ],
+   "visual": "4-kasb sarlavhasi. Tropik orol: moviy dengiz to‘lqinlari, quyosh, palmalar shamolda chayqaladi, quyosh soyaboni va shezlong."
+  },
+  {
+   "id": "coco2",
+   "chapter": 3,
+   "avatar": "pointing",
+   "art": "pole",
+   "text": "Qanday qilib, deysizmi? Misol uchun, kokos daraxtining pishgan yong‘oqlarini vaqtida urib tushirish orqali.",
+   "pops": [
+    {
+     "word": 2,
+     "text": "?",
+     "color": "#ffd23f",
+     "size": 160
+    }
+   ],
+   "sfx": [
+    {
+     "type": "thud",
+     "word": 11,
+     "gain": 0.6
+    },
+    {
+     "type": "thud",
+     "word": 12,
+     "offset": 0.35,
+     "gain": 0.5
+    }
+   ],
+   "visual": "Mutaxassis uzun tayoq bilan palmaning tepasidagi pishgan kokoslarni urib tushiradi; kokoslar pastdagi to‘rga tushadi."
+  },
+  {
+   "id": "coco3",
+   "chapter": 3,
+   "avatar": "surprised",
+   "art": "tourist",
+   "text": "Shunda ular bexosdan palma daraxtining soyasida dam olishga qaror qilgan sayyohlarning boshiga tushib ketmaydi.",
+   "pops": [
+    {
+     "word": 10,
+     "text": "BOSHGA? YO‘Q!",
+     "color": "#5be37d"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 9,
+     "dur": 0.6,
+     "gain": 0.45
+    },
+    {
+     "type": "thud",
+     "word": 11,
+     "gain": 0.5
+    }
+   ],
+   "visual": "Palma soyasida quyosh ko‘zoynakli sayyoh shezlongda dam oladi; tepadan kokos tusha boshlaydi, ammo mutaxassis o‘z vaqtida tutib oladi — yashil ✓."
+  },
+  {
+   "id": "coco4",
+   "chapter": 3,
+   "avatar": "talking",
+   "art": "route",
+   "text": "Xavfsizlik bo‘yicha mutaxassis mehmonxonalar va xususiy mulklarni aylanib chiqib, xavf tug‘dirishi mumkin bo‘lgan barcha kokos shoxlarini «urib» chiqadi.",
+   "pops": [
+    {
+     "word": 14,
+     "text": "«URIB»",
+     "color": "#ffd23f",
+     "y": 180
+    }
+   ],
+   "sfx": [
+    {
+     "type": "steps",
+     "p": 0.05,
+     "dur": 2.5,
+     "gain": 0.3
+    },
+    {
+     "type": "thud",
+     "word": 14,
+     "gain": 0.5
+    },
+    {
+     "type": "chime",
+     "p": 0.9,
+     "gain": 0.35
+    }
+   ],
+   "visual": "Orol xaritasi: mehmonxona va villalar belgilari; nuqta-chiziqli marshrut bo‘ylab mutaxassis yuradi, har bir palmada ✓ belgisi yonadi."
+  },
+  {
+   "id": "worm1",
+   "chapter": 4,
+   "avatar": "talking",
+   "art": "night_hunt",
+   "text": "Qurt terimchilari. Ular konchilar dubulg‘asini kiyib, tirsaklariga chiroqlar va qutilar bog‘lagan holda tunda ovga chiqishadi.",
+   "title": 2,
+   "pops": [
+    {
+     "word": 14,
+     "text": "TUNDA",
+     "color": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "word": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "crickets",
+     "p": 0.1,
+     "dur": 7,
+     "gain": 0.3
+    }
+   ],
+   "visual": "5-kasb sarlavhasi. Tungi maydon, oy va yulduzlar; terimchi boshida chiroqli konchi dubulg‘asi, tirsagida chiroq va quti, nur maysani yoritib boradi."
+  },
+  {
+   "id": "worm2",
+   "chapter": 4,
+   "avatar": "pointing",
+   "art": "worms",
+   "text": "Qurtlar bilan to‘lib-toshgan nam joylarni topib olib, qutilarni burishib turgan hayvonlar bilan to‘ldiradi.",
+   "pops": [
+    {
+     "word": 4,
+     "text": "NAM JOY",
+     "color": "#7fd8ff"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "squish",
+     "p": 0.3,
+     "dur": 3,
+     "gain": 0.35
+    }
+   ],
+   "visual": "Yomg‘irdan keyingi nam maysa ustida burishib turgan multfilm qurtlar; ular birin-ketin qutiga sakraydi, qutining to‘lish o‘lchagichi o‘sadi."
+  },
+  {
+   "id": "worm3",
+   "chapter": 4,
+   "avatar": "laughing",
+   "art": "price",
+   "text": "Sifatli qurtlarning bir qutisiga 18 dollar haq to‘lanadi.",
+   "speech": "Sifatli qurtlarning bir qutisiga o‘n sakkiz dollar haq to‘lanadi.",
+   "subtitle": "Sifatli qurtlarning bir qutisiga 18{2} dollar haq to‘lanadi.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "coin",
+     "word": 4,
+     "dur": 1.2,
+     "gain": 0.5
+    }
+   ],
+   "visual": "Qurtli quti ustida yashil «$18» narx yorlig‘i, tangalar sakraydi."
+  },
+  {
+   "id": "worm4",
+   "chapter": 4,
+   "avatar": "surprised",
+   "art": "worm_danger",
+   "text": "Ish g‘alati, hatto ba’zi hollarda juda xavflidir.",
+   "speech": "Ish g‘alati, hatto ba‘zi hollarda juda xavflidir.",
+   "pops": [
+    {
+     "word": 6,
+     "text": "XAVFLI!",
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "p": 0,
+     "dur": 3,
+     "gain": 0.5
+    }
+   ],
+   "visual": "Qorong‘i fon, terimchining chirog‘i lipillaydi, sariq-qora ogohlantirish lentasi."
+  },
+  {
+   "id": "worm5",
+   "chapter": 4,
+   "avatar": "talking",
+   "art": "rivals",
+   "text": "\"Qurt kolleksionerlari\" bo‘sh idishlarni yig‘ib yuradigan boshpanasizlar singari, yana boshqa shunday guruh, ya’ni raqiblari bilan o‘zaro kurashib kelishadi.",
+   "speech": "\"Qurt kolleksionerlari\" bo‘sh idishlarni yig‘ib yuradigan boshpanasizlar singari, yana boshqa shunday guruh, ya‘ni raqiblari bilan o‘zaro kurashib kelishadi.",
+   "pops": [
+    {
+     "word": 13,
+     "text": "RAQIBLAR",
+     "color": "#ff9f1c"
+    },
+    {
+     "word": 15,
+     "text": "KURASH!",
+     "color": "#ff4d4d"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "word": 13,
+     "gain": 0.45
+    },
+    {
+     "type": "boom",
+     "word": 15,
+     "gain": 0.4
+    }
+   ],
+   "visual": "Ikki guruh chiroqli dubulg‘alar bilan bir maysa uchun bir-biriga qarama-qarshi turadi; nurlar to‘qnashadi, o‘rtada «VS» chaqnaydi."
+  },
+  {
+   "id": "sleep1",
+   "chapter": 5,
+   "avatar": "talking",
+   "art": "office",
+   "text": "Professional uyquchi. Oramizda ishda uxlaydigan va xo‘jayin tomonidan qo‘lga olinib, norozi ishsizlar armiyasiga qo‘shiladigan odamlar topiladi.",
+   "title": 2,
+   "pops": [
+    {
+     "word": 9,
+     "text": "QO‘LGA TUSHDI!",
+     "color": "#ff4d4d",
+     "size": 90,
+     "x": 880,
+     "y": 190
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "word": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "snore",
+     "p": 0.15,
+     "dur": 2.5,
+     "gain": 0.35
+    },
+    {
+     "type": "buzz",
+     "word": 9,
+     "gain": 0.4
+    }
+   ],
+   "visual": "6-kasb sarlavhasi. Ofis: xodim kompyuter oldida uxlab qolgan, «Zzz»; eshikdan jahldor xo‘jayin chiqadi, «ISHDAN BO‘SHATILDI» muhri."
+  },
+  {
+   "id": "sleep2",
+   "chapter": 5,
+   "avatar": "surprised",
+   "art": "paid_sleep",
+   "text": "Dunyoda ish joyida uxlash uchun yaxshi pul to‘lanadigan kasblar ham bor ekan.",
+   "pops": [
+    {
+     "word": 7,
+     "text": "UXLASH = $",
+     "color": "#5be37d"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "coin",
+     "word": 5,
+     "dur": 1.2,
+     "gain": 0.45
+    }
+   ],
+   "visual": "Shinam karavotda uxlayotgan odam, ustida «Zzz» va yashil pul belgilari suzib chiqadi."
+  },
+  {
+   "id": "sleep3",
+   "chapter": 5,
+   "avatar": "pointing",
+   "art": "sleep_lab",
+   "text": "Bu xodimlar ilmiy maqsadlar tartibida institusional uyqu tadqiqotlarida qatnashadi.",
+   "pops": [
+    {
+     "word": 6,
+     "text": "TADQIQOT",
+     "color": "#7fd8ff",
+     "x": 830,
+     "y": 250
+    }
+   ],
+   "sfx": [
+    {
+     "type": "beep",
+     "p": 0.05,
+     "dur": 5,
+     "gain": 0.3
+    }
+   ],
+   "visual": "Uyqu laboratoriyasi: boshida datchiklar bilan uxlayotgan ko‘ngilli, monitorda miya to‘lqinlari (EEG) va yurak urishi chizig‘i."
+  },
+  {
+   "id": "sleep4",
+   "chapter": 5,
+   "avatar": "surprised",
+   "art": "museum",
+   "text": "Nyu-Yorkdagi Yangi zamonaviy san’at muzeyida esa tong otishi bilan uyqu dorilarini ichib olib, kun bo‘yi ko‘rgazma sifatida yopinchiq ostida uxlaydigan yosh ayollar uchun to‘liq shtatli lavozimlar joriy etilgan.",
+   "speech": "Nyu-Yorkdagi Yangi zamonaviy san‘at muzeyida esa tong otishi bilan uyqu dorilarini ichib olib, kun bo‘yi ko‘rgazma sifatida yopinchiq ostida uxlaydigan yosh ayollar uchun to‘liq shtatli lavozimlar joriy etilgan.",
+   "pops": [
+    {
+     "word": 0,
+     "text": "NYU-YORK",
+     "color": "#ffd23f",
+     "x": 760,
+     "y": 560
+    },
+    {
+     "word": 22,
+     "text": "TO‘LIQ SHTAT",
+     "color": "#5be37d",
+     "x": 760,
+     "y": 560
+    }
+   ],
+   "sfx": [
+    {
+     "type": "chime",
+     "word": 7,
+     "gain": 0.35
+    },
+    {
+     "type": "snore",
+     "word": 12,
+     "dur": 2.5,
+     "gain": 0.3
+    }
+   ],
+   "visual": "Muzey zali: osmono‘par silueti derazada, quyosh chiqib-botadi; shisha vitrina ichida yopinchiq ostida uxlayotgan ayol (multfilm), atrofda tomoshabinlar siluetlari."
+  },
+  {
+   "id": "sleep5",
+   "chapter": 5,
+   "avatar": "laughing",
+   "art": "artwork",
+   "text": "Ushbu rasmda \"Bu Keyt\" deb nomlangan san’at asari taqdim etilgan.",
+   "speech": "Ushbu rasmda \"Bu Keyt\" deb nomlangan san‘at asari taqdim etilgan.",
+   "pops": [],
+   "sfx": [
+    {
+     "type": "chime",
+     "word": 3,
+     "gain": 0.4
+    }
+   ],
+   "visual": "Oltin ramkali kartina: yopinchiq ostida uxlayotgan ayol, ostida muzey yorlig‘i «BU KEYT». Ramka sekin yaqinlashadi."
+  },
+  {
+   "id": "outro",
+   "chapter": -1,
+   "avatar": "pointing",
+   "art": "subscribe",
+   "text": "Kanalni yo‘qotib qo‘ymaslik uchun kanalga obuna bo‘lishni unutmang!",
+   "pops": [],
+   "badge": {
+    "text": "OBUNA BO‘LING!",
+    "icon": "bell",
+    "tap": true,
+    "word": 4
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0.02,
+     "gain": 0.5
+    },
+    {
+     "type": "whoosh",
+     "word": 4,
+     "gain": 0.45
+    },
+    {
+     "type": "tick",
+     "word": 5,
+     "dur": 1.5,
+     "gain": 0.35
+    }
+   ],
+   "visual": "Oltita kasb ikonkasi doira bo‘ylab aylanadi; o‘rtada qo‘ng‘iroqchali qizil «OBUNA BO‘LING!» tugmasi, barmoq bosish animatsiyasi. Tepada «KANALNI YO‘QOTIB QO‘YMANG!»"
+  }
+ ]
+}

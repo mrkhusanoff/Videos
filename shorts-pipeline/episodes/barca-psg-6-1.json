@@ -1,0 +1,901 @@
+{
+  "id": "barca-psg-6-1",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "header": {
+    "tag": "TAKTIK TAHLIL",
+    "title": "BARSELONA – PSJ",
+    "subtitle": "Kamp Nou • 8-mart 2017 • ChL 1/8",
+    "home": {
+      "code": "BAR",
+      "score": 0
+    },
+    "away": {
+      "code": "PSJ",
+      "score": 0
+    },
+    "firstLeg": {
+      "home": 0,
+      "away": 4
+    },
+    "aggregateLabel": "Umumiy hisob"
+  },
+  "note": "Gollar, daqiqalar va golchilar haqiqiy; o‘yinchilar joylashuvi sxematik.",
+  "voice": {
+    "id": "pqHfZKP75CvOlQylNhV4",
+    "name": "Bill (ElevenLabs premade); matn ovozga kirillda yuboriladi",
+    "model": "eleven_v4",
+    "language": "uz",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "style": 0.3
+    },
+    "tempo": 1.22,
+    "script": "cyrillic"
+  },
+  "avatar": {
+    "dir": "assets/avatar/qorbobo",
+    "frame": "card",
+    "name": "mrkhusanoff",
+    "mouth": {
+      "talking": [
+        0.498,
+        0.505,
+        0.125
+      ],
+      "pointing": [
+        0.494,
+        0.502,
+        0.125
+      ]
+    }
+  },
+  "kits": {
+    "barca": "assets/kits/barca.jpg",
+    "psg": "assets/kits/psg.jpg"
+  },
+  "teams": {
+    "BAR": {
+      "fill": "#1f4fa8",
+      "stripe": "#a3173f",
+      "pattern": "stripes",
+      "ring": "#f2c230",
+      "text": "#ffffff"
+    },
+    "PSJ": {
+      "fill": "#16244f",
+      "stripe": "#d0213b",
+      "edge": "#ffffff",
+      "pattern": "center",
+      "ring": "#ffffff",
+      "text": "#ffffff"
+    }
+  },
+  "players": {
+    "b1": {
+      "team": "BAR",
+      "num": 1
+    },
+    "b3": {
+      "team": "BAR",
+      "num": 3
+    },
+    "b8": {
+      "team": "BAR",
+      "num": 8,
+      "name": "Iniesta"
+    },
+    "b9": {
+      "team": "BAR",
+      "num": 9,
+      "name": "Suares"
+    },
+    "b10": {
+      "team": "BAR",
+      "num": 10,
+      "name": "Messi"
+    },
+    "b11": {
+      "team": "BAR",
+      "num": 11,
+      "name": "Neymar"
+    },
+    "b14": {
+      "team": "BAR",
+      "num": 14
+    },
+    "b20": {
+      "team": "BAR",
+      "num": 20,
+      "name": "Serji Roberto"
+    },
+    "b23": {
+      "team": "BAR",
+      "num": 23
+    },
+    "bx": {
+      "team": "BAR",
+      "num": null
+    },
+    "p1": {
+      "team": "PSJ",
+      "num": 1
+    },
+    "p2": {
+      "team": "PSJ",
+      "num": 2
+    },
+    "p5": {
+      "team": "PSJ",
+      "num": 5
+    },
+    "p6": {
+      "team": "PSJ",
+      "num": 6
+    },
+    "p9": {
+      "team": "PSJ",
+      "num": 9,
+      "name": "Kavani"
+    },
+    "p12": {
+      "team": "PSJ",
+      "num": 12,
+      "name": "Meunye"
+    },
+    "p14": {
+      "team": "PSJ",
+      "num": 14
+    },
+    "p20": {
+      "team": "PSJ",
+      "num": 20,
+      "name": "Kurzava"
+    },
+    "px": {
+      "team": "PSJ",
+      "num": null
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "avatar": "talking",
+      "text": "Assalomu alaykum! Bugun eng buyuk kambeklardan birini ko‘ramiz. Ketdik!",
+      "setup": {},
+      "card": {
+        "kicker": "CHEMPIONLAR LIGASI • 2017",
+        "title": "BARSELONA – PSJ",
+        "titleSize": 76,
+        "kits": [
+          "barca",
+          "psg"
+        ],
+        "vs": "VS"
+      },
+      "visual": "Qorong‘ilashgan maydon ustida sarlavha kartochkasi: «CHEMPIONLAR LIGASI • 2017 / BARSELONA – PSJ», ikki jamoa formasidagi personajlar «VS» bilan chiqadi."
+    },
+    {
+      "id": "context",
+      "avatar": "talking",
+      "minute": "1-O‘YIN: 4:0",
+      "text": "Parijda PSJ to‘rt-nol hisobida yutgan edi. Kamp Nou’da Barselonaga mo‘jiza kerak!",
+      "subtitle": "Parijda PSJ 4:0 hisobida yutgan edi. Kamp Nou’da Barselonaga mo‘jiza kerak!",
+      "setup": {},
+      "card": {
+        "kicker": "1-O‘YIN • PARIJ",
+        "title": [
+          "PSJ 4:0",
+          "BARSELONA"
+        ],
+        "titleSize": 104,
+        "sub": [
+          "Kamp Nou’da mo‘jiza kerak!"
+        ]
+      },
+      "visual": "Kartochka: «1-O‘YIN • PARIJ — PSJ 4:0 BARSELONA». Yuqorida umumiy hisob 0:4."
+    },
+    {
+      "id": "suarez",
+      "avatar": "pointing",
+      "minute": "3'",
+      "text": "Uchinchi daqiqa! Suares bosh bilan uradi, to‘p chiziqdan o‘tadi. Bir-nol!",
+      "subtitle": "Uchinchi daqiqa! Suares bosh bilan uradi, to‘p chiziqdan o‘tadi. 1:0!",
+      "setup": {
+        "b9": [
+          30,
+          10
+        ],
+        "bx": [
+          9,
+          20
+        ],
+        "b10": [
+          40,
+          24
+        ],
+        "b11": [
+          18,
+          26
+        ],
+        "p12": [
+          34,
+          6
+        ],
+        "p5": [
+          38,
+          10
+        ],
+        "p2": [
+          25,
+          9
+        ],
+        "p1": [
+          34,
+          2
+        ],
+        "p20": [
+          21,
+          15
+        ]
+      },
+      "ballStart": "bx",
+      "moves": {
+        "b9": [
+          31,
+          5
+        ],
+        "p12": [
+          33,
+          1.5
+        ],
+        "p1": [
+          32,
+          2.5
+        ]
+      },
+      "ball": [
+        {
+          "type": "cross",
+          "from": "bx",
+          "to": "b9",
+          "p": [
+            0.12,
+            0.42
+          ],
+          "curve": -3
+        },
+        {
+          "type": "header",
+          "from": "b9",
+          "to": [
+            31.5,
+            -0.5
+          ],
+          "p": [
+            0.44,
+            0.56
+          ]
+        }
+      ],
+      "goals": [
+        {
+          "p": 0.56,
+          "team": "home",
+          "sub": "1:0"
+        }
+      ],
+      "visual": "Chap qanotdan havodan uzatma, Suares (9) yaqin ustundan bosh bilan uradi, Meunye (12) chiziqda kech qoladi. «GOL! 1:0»."
+    },
+    {
+      "id": "kurzawa",
+      "avatar": "surprised",
+      "minute": "40'",
+      "text": "Qirqinchi daqiqa. Iniesta uzatmasidan Kurzava o‘z darvozasiga kiritib yuboradi. Ikki-nol!",
+      "subtitle": "Qirqinchi daqiqa. Iniesta uzatmasidan Kurzava o‘z darvozasiga kiritib yuboradi. 2:0!",
+      "setup": {
+        "b8": [
+          9,
+          4
+        ],
+        "p20": [
+          21,
+          8
+        ],
+        "p1": [
+          33,
+          2
+        ],
+        "p2": [
+          37,
+          8
+        ],
+        "p5": [
+          41,
+          6
+        ],
+        "b9": [
+          30,
+          10
+        ],
+        "b10": [
+          24,
+          19
+        ],
+        "b11": [
+          14,
+          15
+        ]
+      },
+      "ballStart": "b8",
+      "moves": {
+        "p20": [
+          24,
+          4.5
+        ]
+      },
+      "moveWindow": [
+        0.1,
+        0.45
+      ],
+      "ball": [
+        {
+          "type": "pass",
+          "from": "b8",
+          "to": [
+            24.5,
+            4
+          ],
+          "p": [
+            0.22,
+            0.42
+          ]
+        },
+        {
+          "type": "shot",
+          "from": [
+            24.5,
+            4
+          ],
+          "to": [
+            31,
+            -0.5
+          ],
+          "p": [
+            0.44,
+            0.56
+          ]
+        }
+      ],
+      "labels": [
+        "b8",
+        "p20"
+      ],
+      "goals": [
+        {
+          "p": 0.56,
+          "team": "home",
+          "label": "AVTOGOL!",
+          "sub": "2:0"
+        }
+      ],
+      "visual": "Iniesta (8) chiziq yonidan ichkariga yo‘llaydi, Kurzava (20) sirpanib to‘pni o‘z darvozasiga kiritadi. «AVTOGOL! 2:0»."
+    },
+    {
+      "id": "messi-pen",
+      "avatar": "pointing",
+      "minute": "50'",
+      "text": "Ellikinchi daqiqa. Neymar yiqitiladi, Messi penaltini aniq uradi. Uch-nol!",
+      "subtitle": "Ellikinchi daqiqa. Neymar yiqitiladi, Messi penaltini aniq uradi. 3:0!",
+      "setup": {
+        "b10": [
+          34,
+          14
+        ],
+        "p1": [
+          34,
+          1
+        ],
+        "b11": [
+          20,
+          18.5
+        ],
+        "b9": [
+          46,
+          18.5
+        ],
+        "p12": [
+          25,
+          19.5
+        ],
+        "p5": [
+          41,
+          19.5
+        ],
+        "p2": [
+          52,
+          17
+        ]
+      },
+      "ballStart": [
+        34,
+        11
+      ],
+      "moves": {
+        "b10": [
+          34,
+          12
+        ],
+        "p1": [
+          29,
+          2
+        ]
+      },
+      "moveWindow": [
+        0.42,
+        0.6
+      ],
+      "ball": [
+        {
+          "type": "shot",
+          "from": [
+            34,
+            11
+          ],
+          "to": [
+            37.8,
+            -0.5
+          ],
+          "p": [
+            0.48,
+            0.6
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 34,
+          "y": 11,
+          "rx": 3.5,
+          "ry": 3.5,
+          "label": "PENALTI",
+          "p": [
+            0,
+            0.47
+          ],
+          "labelBelow": true
+        }
+      ],
+      "labels": [
+        "b10",
+        "b11"
+      ],
+      "goals": [
+        {
+          "p": 0.6,
+          "team": "home",
+          "sub": "3:0"
+        }
+      ],
+      "visual": "Penalti nuqtasi yoritiladi («PENALTI»), Messi (10) o‘ng burchakka uradi, darvozabon chapga sakraydi. «GOL! 3:0»."
+    },
+    {
+      "id": "cavani",
+      "avatar": "surprised",
+      "minute": "62'",
+      "text": "Ammo oltmish ikkinchi daqiqada Kavani javob golini uradi. Uch-bir! Yana uchta gol kerak.",
+      "subtitle": "Ammo oltmish ikkinchi daqiqada Kavani javob golini uradi. 3:1! Yana uchta gol kerak.",
+      "setup": {
+        "px": [
+          12,
+          19
+        ],
+        "p9": [
+          31,
+          13
+        ],
+        "p5": [
+          40,
+          21
+        ],
+        "b1": [
+          34,
+          2
+        ],
+        "b3": [
+          37,
+          9
+        ],
+        "b14": [
+          26,
+          8
+        ],
+        "b23": [
+          43,
+          13
+        ]
+      },
+      "ballStart": "px",
+      "moves": {
+        "p9": [
+          32,
+          9
+        ],
+        "b1": [
+          32,
+          3
+        ]
+      },
+      "moveWindow": [
+        0,
+        0.35
+      ],
+      "ball": [
+        {
+          "type": "pass",
+          "from": "px",
+          "to": "p9",
+          "p": [
+            0.08,
+            0.26
+          ]
+        },
+        {
+          "type": "shot",
+          "from": "p9",
+          "to": [
+            31.5,
+            -0.5
+          ],
+          "p": [
+            0.27,
+            0.36
+          ]
+        }
+      ],
+      "goals": [
+        {
+          "p": 0.36,
+          "team": "away",
+          "label": "PSJ GOLI",
+          "sub": "3:1"
+        }
+      ],
+      "badge": {
+        "text": "YANA 3 GOL KERAK!",
+        "p": [
+          0.62,
+          1
+        ],
+        "y": 1150
+      },
+      "visual": "PSJ hujumi (bu sahnada PSJ yuqoriga hujum qiladi): o‘ng tomondan uzatma, Kavani (9) yaqindan uradi. «PSJ GOLI 3:1», so‘ng qizil banner «YANA 3 GOL KERAK!»."
+    },
+    {
+      "id": "neymar-fk",
+      "avatar": "pointing",
+      "minute": "88'",
+      "text": "Sakson sakkizinchi daqiqa. Neymar jarima zarbasini burchakka joylaydi. To‘rt-bir!",
+      "subtitle": "Sakson sakkizinchi daqiqa. Neymar jarima zarbasini burchakka joylaydi. 4:1!",
+      "setup": {
+        "b11": [
+          20.5,
+          24.5
+        ],
+        "p5": [
+          23.5,
+          15.2
+        ],
+        "p2": [
+          25.4,
+          14.7
+        ],
+        "p14": [
+          27.3,
+          14.2
+        ],
+        "p6": [
+          29.2,
+          13.7
+        ],
+        "p1": [
+          33,
+          2
+        ],
+        "b9": [
+          32,
+          10
+        ],
+        "b3": [
+          38,
+          11
+        ],
+        "p12": [
+          35,
+          7
+        ]
+      },
+      "ballStart": [
+        22,
+        22.5
+      ],
+      "moves": {
+        "p1": [
+          36.5,
+          1.2
+        ]
+      },
+      "moveWindow": [
+        0.5,
+        0.68
+      ],
+      "ball": [
+        {
+          "type": "shot",
+          "from": [
+            22,
+            22.5
+          ],
+          "to": [
+            37.2,
+            -0.5
+          ],
+          "p": [
+            0.45,
+            0.64
+          ],
+          "curve": -5,
+          "lift": 2.6
+        }
+      ],
+      "labels": [
+        "b11"
+      ],
+      "goals": [
+        {
+          "p": 0.64,
+          "team": "home",
+          "sub": "4:1"
+        }
+      ],
+      "visual": "Jarima zarbasi: 4 kishilik devor, Neymar (11) to‘pni devor ustidan egri trayektoriyada yuqori burchakka yo‘llaydi. «GOL! 4:1»."
+    },
+    {
+      "id": "neymar-pen",
+      "avatar": "surprised",
+      "minute": "90+1'",
+      "text": "Qo‘shimcha vaqt! Suares yiqitiladi va Neymar penaltini uradi. Besh-bir!",
+      "subtitle": "Qo‘shimcha vaqt! Suares yiqitiladi va Neymar penaltini uradi. 5:1!",
+      "setup": {
+        "b11": [
+          34,
+          14
+        ],
+        "p1": [
+          34,
+          1
+        ],
+        "b9": [
+          46,
+          18.5
+        ],
+        "b10": [
+          21,
+          18.5
+        ],
+        "p5": [
+          41,
+          19.5
+        ],
+        "p2": [
+          26,
+          19.5
+        ]
+      },
+      "ballStart": [
+        34,
+        11
+      ],
+      "moves": {
+        "b11": [
+          34,
+          12
+        ],
+        "p1": [
+          39,
+          2
+        ]
+      },
+      "moveWindow": [
+        0.4,
+        0.58
+      ],
+      "ball": [
+        {
+          "type": "shot",
+          "from": [
+            34,
+            11
+          ],
+          "to": [
+            30.6,
+            -0.5
+          ],
+          "p": [
+            0.45,
+            0.58
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "x": 34,
+          "y": 11,
+          "rx": 3.5,
+          "ry": 3.5,
+          "label": "PENALTI",
+          "p": [
+            0,
+            0.44
+          ],
+          "labelBelow": true
+        }
+      ],
+      "labels": [
+        "b11",
+        "b9"
+      ],
+      "goals": [
+        {
+          "p": 0.58,
+          "team": "home",
+          "sub": "5:1"
+        }
+      ],
+      "visual": "Penalti nuqtasi yoritiladi, Neymar (11) chap burchakka uradi, darvozabon teskari tomonga sakraydi. «GOL! 5:1»."
+    },
+    {
+      "id": "sergi",
+      "avatar": "surprised",
+      "minute": "90+5'",
+      "text": "Oxirgi soniyalar... Neymar havodan uzatadi, Serji Roberto oyog‘ini cho‘zadi... Olti-bir! Kamp Nou portlaydi!",
+      "subtitle": "Oxirgi soniyalar... Neymar havodan uzatadi, Serji Roberto oyog‘ini cho‘zadi... 6:1! Kamp Nou portlaydi!",
+      "setup": {
+        "b11": [
+          41,
+          23
+        ],
+        "b20": [
+          30,
+          27
+        ],
+        "b9": [
+          35,
+          12
+        ],
+        "b3": [
+          40,
+          10
+        ],
+        "p1": [
+          34,
+          2
+        ],
+        "p5": [
+          37,
+          8
+        ],
+        "p2": [
+          31,
+          8.5
+        ],
+        "p12": [
+          23,
+          10
+        ],
+        "p20": [
+          45,
+          11
+        ],
+        "p14": [
+          28,
+          17
+        ]
+      },
+      "ballStart": "b11",
+      "moves": {
+        "b20": [
+          29.5,
+          7
+        ],
+        "p12": [
+          26,
+          8
+        ],
+        "p1": [
+          32,
+          3
+        ]
+      },
+      "moveWindow": [
+        0,
+        0.55
+      ],
+      "ball": [
+        {
+          "type": "cross",
+          "from": "b11",
+          "to": "b20",
+          "p": [
+            0.14,
+            0.52
+          ],
+          "curve": 2
+        },
+        {
+          "type": "shot",
+          "from": "b20",
+          "to": [
+            32.5,
+            -0.5
+          ],
+          "p": [
+            0.54,
+            0.63
+          ]
+        }
+      ],
+      "labels": [
+        "b11",
+        "b20"
+      ],
+      "goals": [
+        {
+          "p": 0.63,
+          "team": "home",
+          "sub": "6:1"
+        }
+      ],
+      "badge": {
+        "text": "UMUMIY HISOB 6:5",
+        "p": [
+          0.86,
+          1
+        ],
+        "color": "#1f8a4c"
+      },
+      "visual": "Neymar (11) o‘ngdan havodan uzatadi, Serji Roberto (20) orqadan yugurib kelib oyog‘ini cho‘zadi. «GOL! 6:1», yashil banner «UMUMIY HISOB 6:5»."
+    },
+    {
+      "id": "outro",
+      "avatar": "laughing",
+      "minute": "YAKUN",
+      "text": "Mana shuning uchun futbolni sevamiz! Obuna bo‘ling, keyingi tahlilda ko‘rishguncha!",
+      "setup": {},
+      "card": {
+        "kicker": "LA REMONTADA",
+        "title": "6:1",
+        "titleSize": 190,
+        "sub": [
+          "Umumiy hisob: 6:5",
+          "Oxirgi 7 daqiqada 3 gol"
+        ]
+      },
+      "badge": {
+        "text": "OBUNA BO‘LING!",
+        "p": [
+          0.4,
+          1
+        ],
+        "y": 1185
+      },
+      "visual": "Yakuniy kartochka: «LA REMONTADA / 6:1 / Umumiy hisob: 6:5 / Oxirgi 7 daqiqada 3 gol», qizil «OBUNA BO‘LING!» tugmasi lipillaydi."
+    }
+  ],
+  "gap": 0.18,
+  "tail": 1.0
+}

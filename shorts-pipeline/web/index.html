@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Shorts sahna</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  /* Render paytida canvas 1080x1920 aniq o'lchamda; preview'da ekranga sig'adi */
+  body.preview { display: grid; place-items: center; height: 100vh; }
+  body.preview canvas { height: 92vh; width: auto; }
+  #bar { position: fixed; top: 8px; left: 8px; font: 14px sans-serif; color: #fff; }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1080" height="1920"></canvas>
+<script src="player.js"></script>
+<script>
+  // Preview rejimi: http server orqali oching, masalan
+  //   npx serve .   ->  http://localhost:3000/web/?ep=wc2022-final-dimaria
+  const q = new URLSearchParams(location.search);
+  if (q.get('ep')) (async () => {
+    document.body.classList.add('preview');
+    const id = q.get('ep');
+    const episode = await (await fetch(`../episodes/${id}.json`)).json();
+    const timeline = await (await fetch(`../out/${id}/timeline.json`)).json();
+    await SHORTS.init({ episode, timeline });
+    const audio = new Audio(`../out/${id}/voice.wav`);
+    const bar = document.createElement('div'); bar.id = 'bar'; bar.textContent = 'Boshlash uchun bosing';
+    document.body.appendChild(bar);
+    document.body.onclick = () => { audio.paused ? audio.play() : audio.pause(); };
+    (function loop() { SHORTS.renderAt(audio.currentTime); requestAnimationFrame(loop); })();
+  })();
+</script>
+</body>
+</html>
