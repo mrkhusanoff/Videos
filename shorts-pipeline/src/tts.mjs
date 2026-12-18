@@ -18,6 +18,7 @@ export async function synthesizeScenes(episode, outDir) {
   const lead = 0.04, trail = 0.12;                                              // so'zlardan oldin/keyin qoldiriladigan sukunat
   await fs.mkdir(outDir, { recursive: true });
 
+  if (episode.voice?.provider === 'edge') return synthesizeEdge(episode, outDir, { tempo, lead, trail });
   const mode = key ? 'elevenlabs' : 'placeholder';
   console.log(key
     ? `TTS: ElevenLabs (model=${model}, voice=${voice}, til=${language}, tempo=${tempo})`
@@ -73,6 +74,54 @@ export async function synthesizeScenes(episode, outDir) {
     files.push(wav);
   }
   return { files, words, mode };
+}
+
+// Microsoft neyron ovozi (edge-tts): ElevenLabs kvotasi tugaganda o'zbekcha muqobil (uz-UZ-SardorNeural).
+// Emotsiya sahna bo'yicha beriladi: scene.prosody = {rate: "+8%", pitch: "+4Hz", volume: "+0%"} (episode.voice dagi standartlar ustidan).
+async function synthesizeEdge(episode, outDir, { tempo, lead, trail }) {
+  const v = episode.voice, voice = v.id || 'uz-UZ-SardorNeural';
+  console.log(`TTS: Microsoft neyron (edge-tts, voice=${voice}, tempo=${tempo})`);
+  const files = [], words = [];
+  for (const [n, scene] of episode.scenes.entries()) {
+    const base = path.join(outDir, `scene_${String(n).padStart(2, '0')}`), wav = `${base}.wav`;
+    const say = scene.speech || scene.text;
+    const pr = { rate: v.rate || '+0%', pitch: v.pitch || '+0Hz', volume: v.volume || '+0%', ...(scene.prosody || {}) };
+    const hash = crypto.createHash('sha1').update(JSON.stringify([say, voice, pr])).digest('hex').slice(0, 12);
+    const mp3 = `${base}_${hash}.mp3`, wj = `${base}_${hash}.json`, txt = `${base}_${hash}.txt`;
+    if (!(await exists(mp3)) || !(await exists(wj))) {
+      await fs.writeFile(txt, say);
+      await run('python3', ['-I', path.join(path.dirname(new URL(import.meta.url).pathname), 'ms_tts.py'), txt, voice, pr.rate, pr.pitch, pr.volume, mp3, wj]);
+      console.log(`  ✓ ${scene.id}`);
+    }
+    const ws = alignTokens(say, JSON.parse(await fs.readFile(wj, 'utf8')));
+    const from = Math.max(0, ws[0].start - lead), to = ws[ws.length - 1].end + trail;
+    const af = [`atrim=start=${from.toFixed(3)}:end=${to.toFixed(3)}`, 'asetpts=PTS-STARTPTS'];
+    if (tempo !== 1) af.push(`atempo=${tempo}`);
+    af.push('afade=t=in:d=0.02', `afade=t=out:st=${Math.max(0, (to - from) / tempo - 0.06).toFixed(3)}:d=0.06`);
+    await run('ffmpeg', ['-y', '-i', mp3, '-af', af.join(','), '-ac', '1', '-ar', '44100', wav]);
+    words.push(ws.map(w => ({ ...w, start: +((w.start - from) / tempo).toFixed(3), end: +((w.end - from) / tempo).toFixed(3) })));
+    files.push(wav);
+  }
+  return { files, words, mode: 'edge' };
+}
+
+// TTS so'z vaqtlarini matndagi bo'sh joy bilan ajratilgan so'zlarga moslash (tinish belgilari, «—» va h.k. saqlanadi)
+function alignTokens(text, bw) {
+  const times = new Array(text.length).fill(null);
+  let cur = 0;
+  for (const b of bw) {
+    const k = text.indexOf(b.w, cur);
+    if (k < 0) continue;
+    for (let j = k; j < k + b.w.length; j++) times[j] = [b.start, b.end];
+    cur = k + b.w.length;
+  }
+  const out = []; let prevEnd = 0;
+  for (const m of text.matchAll(/\S+/g)) {
+    const ts = times.slice(m.index, m.index + m[0].length).filter(Boolean);
+    const w = ts.length ? { w: m[0], start: Math.min(...ts.map(t => t[0])), end: Math.max(...ts.map(t => t[1])) } : { w: m[0], start: prevEnd, end: prevEnd };
+    out.push(w); prevEnd = w.end;
+  }
+  return out;
 }
 
 // ElevenLabs belgi-vaqtlari -> so'zlar [{w, start, end}]

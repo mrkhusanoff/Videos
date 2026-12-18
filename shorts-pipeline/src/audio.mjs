@@ -10,7 +10,7 @@ export async function buildTimeline(sceneWavs, episode, outDir, { gap = 0.25, ta
   const parts = [`anullsrc=r=44100:cl=mono:d=${t}`];
   for (const [n, wav] of sceneWavs.entries()) {
     const d = await durationOf(wav);
-    const pad = n === sceneWavs.length - 1 ? tail : gap;
+    const pad = n === sceneWavs.length - 1 ? tail : (episode.scenes[n].pause ?? gap);
     const sc = { id: episode.scenes[n].id, start: +t.toFixed(3), end: +(t + d + pad).toFixed(3), speechEnd: +(t + d).toFixed(3) };
     const ws = words[n];
     if (ws) {
@@ -53,7 +53,7 @@ export async function buildTimeline(sceneWavs, episode, outDir, { gap = 0.25, ta
   inputs.push('-f', 'lavfi', '-i', parts[0]); labels.push(`[${idx++}:a]`);
   for (const [n, wav] of sceneWavs.entries()) {
     inputs.push('-i', wav); labels.push(`[${idx++}:a]`);
-    const pad = n === sceneWavs.length - 1 ? tail : gap;
+    const pad = n === sceneWavs.length - 1 ? tail : (episode.scenes[n].pause ?? gap);
     inputs.push('-f', 'lavfi', '-i', `anullsrc=r=44100:cl=mono:d=${pad}`); labels.push(`[${idx++}:a]`);
   }
   filters.push(`${labels.join('')}concat=n=${labels.length}:v=0:a=1,aresample=44100[out]`);

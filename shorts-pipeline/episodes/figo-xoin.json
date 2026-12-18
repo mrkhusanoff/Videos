@@ -1,0 +1,590 @@
+{
+ "id": "figo-xoin",
+ "page": "web/story.html",
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+ },
+ "title": "XOINGA AYLANGAN AFSONA · LUISH FIGU",
+ "voice": {
+  "provider": "edge",
+  "id": "uz-UZ-SardorNeural",
+  "name": "Microsoft Sardor (neyron, o‘zbekcha)",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "tempo": 1.0
+ },
+ "avatar": {
+  "image": "assets/avatar/toj/toj.png",
+  "name": "mrkhusanoff",
+  "mouth": [
+   0.222,
+   0.79,
+   0.11
+  ]
+ },
+ "photos": {
+  "portrait": {
+   "src": "assets/photos/figo/portrait.jpg",
+   "credit": "Foto: Arie R. (DamoneMX) · CC BY-SA 3.0 · Wikimedia Commons · kesilgan",
+   "page": "https://commons.wikimedia.org/wiki/File:Luis_Figo.jpg"
+  },
+  "wc2006": {
+   "src": "assets/photos/figo/wc2006.jpg",
+   "credit": "Foto: Mahdi Zare / Mehr News · CC BY 4.0 · Wikimedia Commons · kesilgan",
+   "page": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_2006,_Iran_0-2_Portugal_(10).jpg"
+  },
+  "ballon": {
+   "src": "assets/photos/figo/ballon.jpg",
+   "credit": "Foto: Jaime de la Fuente · CC BY 2.0 · Wikimedia Commons · kesilgan",
+   "page": "https://commons.wikimedia.org/wiki/File:FigoBallond%27Or2000.jpg"
+  }
+ },
+ "gap": 0.5,
+ "tail": 2.0,
+ "sfxGain": 0.6,
+ "music": {
+  "gain": 0.1,
+  "mood": "dark"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "art": "hook",
+   "avatar": "surprised",
+   "text": "Xoinga aylangan afsona! Bir paytlar butun Kataloniya uni sevardi. Keyin esa… o‘sha muxlislar unga cho‘chqa boshini otdi!",
+   "speech": "Xoinga aylangan afsona! Bir paytlar butun Kataloniya uni sevardi. Keyin esa… o‘sha muxlislar unga cho‘chqa boshini otdi!",
+   "prosody": {
+    "rate": "-6%",
+    "pitch": "-2Hz"
+   },
+   "pops": [],
+   "sfx": [
+    {
+     "type": "boom",
+     "gain": 0.7,
+     "word": 0
+    },
+    {
+     "type": "heartbeat",
+     "untilWord": 10,
+     "gain": 0.5,
+     "word": 3
+    },
+    {
+     "type": "slowhit",
+     "gain": 0.6,
+     "word": 14
+    }
+   ],
+   "visual": "Qorong‘i fon, yurak urishi. «XOINGA AYLANGAN AFSONA» yozuvi yorilib chiqadi; Figuning surati qora-oq kartochkada, ustidan qizil yoriq tushadi.",
+   "pause": 0.9
+  },
+  {
+   "id": "legend",
+   "art": "legend",
+   "avatar": "talking",
+   "text": "Luish Figu. «Barselona»ning sardori, yetti raqamli futbolka egasi. «Kamp Nou» uning har bir harakatini olqishlar bilan kutib olardi. Kataloniyaliklar uchun u shunchaki yulduz emas, jamoaning ramzi edi!",
+   "prosody": {
+    "rate": "+0%",
+    "pitch": "+2Hz"
+   },
+   "pops": [
+    {
+     "text": "SARDOR",
+     "color": "#ffd23f",
+     "word": 3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd",
+     "untilWord": 26,
+     "gain": 0.35,
+     "word": 0
+    },
+    {
+     "type": "roar",
+     "gain": 0.45,
+     "word": 14
+    }
+   ],
+   "visual": "Ko‘k-qizil yo‘l-yo‘l 7-raqamli futbolka, qo‘lida sardor tasmasi; projektor nurlari va qarsak chalayotgan tribuna.",
+   "chip": "1-QISM · AFSONA"
+  },
+  {
+   "id": "promise",
+   "art": "promise",
+   "avatar": "pointing",
+   "text": "2000-yilning yozi. «Real Madrid» prezidentligiga nomzod Florentino Peres hammani larzaga solgan va’da beradi: «Saylovda yutsam, Luish Figu Madridda o‘ynaydi!»",
+   "speech": "Ikki ming yilning yozi. «Real Madrid» prezidentligiga nomzod Florentino Peres hammani larzaga solgan va‘da beradi: «Saylovda yutsam, Luish Figu Madridda o‘ynaydi!»",
+   "subtitle": "2000-yilning{3} yozi. «Real Madrid» prezidentligiga nomzod Florentino Peres hammani larzaga solgan va’da beradi: «Saylovda yutsam, Luish Figu Madridda o‘ynaydi!»",
+   "prosody": {
+    "rate": "+2%",
+    "pitch": "+0Hz"
+   },
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "boom",
+     "gain": 0.5,
+     "word": 13
+    }
+   ],
+   "visual": "Minbar ortida yuzsiz siluet (FLORENTINO PERES yozuvi), saylov qutisi, katta nutq pufagi: «FIGU MADRIDDA O‘YNAYDI!»",
+   "chip": "2-QISM · YASHIRIN O‘YIN"
+  },
+  {
+   "id": "contract",
+   "art": "contract",
+   "avatar": "surprised",
+   "text": "Bu shunchaki gap emas edi. Peres Figuning agenti bilan yashirin dastlabki kelishuv imzolaydi. Sharti dahshatli: Peres yutsa-yu, Figu «Real»ga o‘tmasa, taxminan 30 million yevro jarima to‘laydi!",
+   "speech": "Bu shunchaki gap emas edi. Peres Figuning agenti bilan yashirin dastlabki kelishuv imzolaydi. Sharti dahshatli: Peres yutsa-yu, Figu «Real»ga o‘tmasa, taxminan o‘ttiz million yevro jarima to‘laydi!",
+   "subtitle": "Bu shunchaki gap emas edi. Peres Figuning agenti bilan yashirin dastlabki kelishuv imzolaydi. Sharti dahshatli: Peres yutsa-yu, Figu «Real»ga o‘tmasa, taxminan 30{1} million yevro jarima to‘laydi!",
+   "prosody": {
+    "rate": "+4%",
+    "pitch": "+2Hz"
+   },
+   "pops": [],
+   "sfx": [
+    {
+     "type": "tick",
+     "dur": 2.0,
+     "gain": 0.35,
+     "word": 9
+    },
+    {
+     "type": "thud",
+     "gain": 0.5,
+     "word": 13
+    },
+    {
+     "type": "coin",
+     "gain": 0.45,
+     "word": 22
+    }
+   ],
+   "visual": "Qorong‘ida stol ustida «YASHIRIN KELISHUV» hujjati, ruchka imzo chizadi; qizil muhr: «JARIMA ≈ 30 MLN €».",
+   "chip": "2-QISM · YASHIRIN O‘YIN"
+  },
+  {
+   "id": "bet",
+   "art": "bet",
+   "avatar": "talking",
+   "text": "Figu ham, agenti ham Peresning g‘alabasiga ishonmagan. Figu omma oldida qat’iy aytgan: «Men «Barselona»da qolaman!» Muxlislar unga ishondi…",
+   "speech": "Figu ham, agenti ham Peresning g‘alabasiga ishonmagan. Figu omma oldida qat‘iy aytgan: «Men «Barselona»da qolaman!» Muxlislar unga ishondi…",
+   "prosody": {
+    "rate": "-3%",
+    "pitch": "+0Hz"
+   },
+   "pops": [],
+   "sfx": [
+    {
+     "type": "chime",
+     "gain": 0.35,
+     "word": 12
+    }
+   ],
+   "visual": "Gazeta sahifasi: «FIGU: “QOLAMAN!”»; yonida yurakchalar bilan muxlislar siluetlari.",
+   "chip": "2-QISM · YASHIRIN O‘YIN"
+  },
+  {
+   "id": "twist",
+   "art": "twist",
+   "avatar": "surprised",
+   "text": "Ammo 16-iyul kuni hammasi ostin-ustun bo‘ldi. Florentino Peres saylovda g‘alaba qozondi! Endi ortga yo‘l yo‘q edi.",
+   "speech": "Ammo o‘n oltinchi iyul kuni hammasi ostin-ustun bo‘ldi. Florentino Peres saylovda g‘alaba qozondi! Endi ortga yo‘l yo‘q edi.",
+   "subtitle": "Ammo 16-iyul{3} kuni hammasi ostin-ustun bo‘ldi. Florentino Peres saylovda g‘alaba qozondi! Endi ortga yo‘l yo‘q edi.",
+   "prosody": {
+    "rate": "+6%",
+    "pitch": "+4Hz"
+   },
+   "pops": [
+    {
+     "text": "PERES G‘OLIB!",
+     "color": "#ffd23f",
+     "size": 96,
+     "word": 10
+    }
+   ],
+   "sfx": [
+    {
+     "type": "thunder",
+     "gain": 0.55,
+     "word": 0
+    },
+    {
+     "type": "roar",
+     "gain": 0.4,
+     "word": 9
+    },
+    {
+     "type": "bassdrop",
+     "gain": 0.5,
+     "word": 11
+    }
+   ],
+   "visual": "Kalendar varag‘i «16-IYUL 2000» ga uchib ochiladi, chaqmoq; ovoz berish ustunlari o‘sadi, «PERES G‘OLIB!» muhri.",
+   "chip": "3-QISM · TRANSFER"
+  },
+  {
+   "id": "fee",
+   "art": "fee",
+   "avatar": "surprised",
+   "text": "«Real» Figuning shartnomasidagi 60 million yevrodan ortiq tovon pulini to‘liq to‘ladi. Bu o‘sha davr uchun jahon rekordi edi!",
+   "speech": "«Real» Figuning shartnomasidagi oltmish million yevrodan ortiq tovon pulini to‘liq to‘ladi. Bu o‘sha davr uchun jahon rekordi edi!",
+   "subtitle": "«Real» Figuning shartnomasidagi 60{1} million yevrodan ortiq tovon pulini to‘liq to‘ladi. Bu o‘sha davr uchun jahon rekordi edi!",
+   "prosody": {
+    "rate": "+4%",
+    "pitch": "+4Hz"
+   },
+   "pops": [
+    {
+     "text": "JAHON REKORDI",
+     "color": "#ffd23f",
+     "size": 92,
+     "word": 16
+    }
+   ],
+   "sfx": [
+    {
+     "type": "tick",
+     "dur": 1.6,
+     "gain": 0.3,
+     "word": 4
+    },
+    {
+     "type": "coin",
+     "gain": 0.5,
+     "word": 10
+    },
+    {
+     "type": "boom",
+     "gain": 0.55,
+     "word": 15
+    }
+   ],
+   "visual": "Hisoblagich 0 dan «≈ 62 MLN €» gacha sanaydi (10 mlrd peseta), pul dastalari to‘planadi; «JAHON REKORDI» lentasi.",
+   "chip": "3-QISM · TRANSFER"
+  },
+  {
+   "id": "unveil",
+   "art": "unveil",
+   "avatar": "talking",
+   "text": "2000-yil 24-iyul. Luish Figu oppoq libosda «Real Madrid» futbolchisi sifatida taqdim etildi. «Barselona»da esa bu kun xiyonat kuni bo‘lib qoldi.",
+   "speech": "Ikki ming yil, yigirma to‘rtinchi iyul. Luish Figu oppoq libosda «Real Madrid» futbolchisi sifatida taqdim etildi. «Barselona»da esa bu kun xiyonat kuni bo‘lib qoldi.",
+   "subtitle": "2000-yil{3} 24-iyul.{3} Luish Figu oppoq libosda «Real Madrid» futbolchisi sifatida taqdim etildi. «Barselona»da esa bu kun xiyonat kuni bo‘lib qoldi.",
+   "prosody": {
+    "rate": "-4%",
+    "pitch": "-2Hz"
+   },
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.5,
+     "word": 2
+    },
+    {
+     "type": "crowd",
+     "dur": 2.0,
+     "gain": 0.25,
+     "word": 10
+    },
+    {
+     "type": "slowhit",
+     "gain": 0.6,
+     "word": 16
+    }
+   ],
+   "visual": "Sana kartasi «24-IYUL 2000». Ko‘k-qizil 7-raqamli futbolka aylanib oq 10-raqamli futbolkaga aylanadi; kamera chaqnashlari.",
+   "date": {
+    "word": 1,
+    "year": "2000",
+    "day": "24",
+    "month": "IYUL"
+   },
+   "chip": "3-QISM · TRANSFER"
+  },
+  {
+   "id": "hate",
+   "art": "hate",
+   "avatar": "surprised",
+   "text": "Kataloniya portladi! Muxlislar uning ismi yozilgan futbolkalarni yoqdi. Ko‘chalarda bitta so‘z yangradi: «Xoin!»",
+   "speech": "Kataloniya portladi! Muxlislar uning ismi yozilgan futbolkalarni yoqdi. Ko‘chalarda bitta so‘z yangradi: «Xoin!»",
+   "prosody": {
+    "rate": "+8%",
+    "pitch": "+5Hz",
+    "volume": "+10%"
+   },
+   "pops": [
+    {
+     "text": "XOIN!",
+     "color": "#ff4d4d",
+     "size": 130,
+     "word": 12
+    }
+   ],
+   "sfx": [
+    {
+     "type": "boom",
+     "gain": 0.6,
+     "word": 1
+    },
+    {
+     "type": "hiss",
+     "dur": 2.0,
+     "gain": 0.4,
+     "word": 7
+    },
+    {
+     "type": "roar",
+     "gain": 0.55,
+     "word": 12
+    }
+   ],
+   "visual": "Yonayotgan futbolkalar, tutun; «XOIN», «IUDA», «PULPARAST» plakatlari ko‘tariladi.",
+   "chip": "4-QISM · NAFRAT"
+  },
+  {
+   "id": "return",
+   "art": "return",
+   "avatar": "surprised",
+   "text": "2000-yil 21-oktyabr. Figu «Real» libosida «Kamp Nou»ga ilk bor qaytdi. Yuz mingga yaqin muxlis tinimsiz hushtak chaldi, «Xoin!», «Iuda!» deb hayqirdi. Shovqin shu qadar dahshatli ediki, Figu burchak to‘plarini tepishdan ham qochdi.",
+   "speech": "Ikki ming yil, yigirma birinchi oktyabr. Figu «Real» libosida «Kamp Nou»ga ilk bor qaytdi. Yuz mingga yaqin muxlis tinimsiz hushtak chaldi, «Xoin!», «Iuda!» deb hayqirdi. Shovqin shu qadar dahshatli ediki, Figu burchak to‘plarini tepishdan ham qochdi.",
+   "subtitle": "2000-yil{3} 21-oktyabr.{3} Figu «Real» libosida «Kamp Nou»ga ilk bor qaytdi. Yuz mingga yaqin muxlis tinimsiz hushtak chaldi, «Xoin!», «Iuda!» deb hayqirdi. Shovqin shu qadar dahshatli ediki, Figu burchak to‘plarini tepishdan ham qochdi.",
+   "prosody": {
+    "rate": "+4%",
+    "pitch": "+3Hz"
+   },
+   "pops": [
+    {
+     "text": "≈ 100 000",
+     "color": "#ffd23f",
+     "x": 1560,
+     "y": 170,
+     "word": 10
+    }
+   ],
+   "sfx": [
+    {
+     "type": "crowd",
+     "untilWord": 31,
+     "gain": 0.5,
+     "word": 2
+    },
+    {
+     "type": "whistle",
+     "gain": 0.5,
+     "word": 15
+    },
+    {
+     "type": "whistle",
+     "gain": 0.4,
+     "word": 17
+    },
+    {
+     "type": "roar",
+     "gain": 0.5,
+     "word": 21
+    }
+   ],
+   "visual": "Sana kartasi «21-OKTYABR 2000». Stadion kosasi, shovqin o‘lchagich qizil zonaga chiqadi, hushtak belgilari va soxta banknotlar yog‘iladi.",
+   "date": {
+    "word": 1,
+    "year": "2000",
+    "day": "21",
+    "month": "OKTYABR"
+   },
+   "chip": "4-QISM · NAFRAT"
+  },
+  {
+   "id": "pighead",
+   "art": "pighead",
+   "avatar": "surprised",
+   "text": "Lekin nafratning cho‘qqisi hali oldinda edi. 2002-yil 23-noyabr. Figu burchak to‘pini tepish uchun yaqinlashadi… Tribunadan unga qarab chaqmoqlar, shishalar, tangalar uchadi. Va nihoyat… qovurilgan cho‘chqa boshi!",
+   "speech": "Lekin nafratning cho‘qqisi hali oldinda edi. Ikki ming ikkinchi yil, yigirma uchinchi noyabr. Figu burchak to‘pini tepish uchun yaqinlashadi… Tribunadan unga qarab chaqmoqlar, shishalar, tangalar uchadi. Va nihoyat… qovurilgan cho‘chqa boshi!",
+   "subtitle": "Lekin nafratning cho‘qqisi hali oldinda edi. 2002-yil{4} 23-noyabr.{3} Figu burchak to‘pini tepish uchun yaqinlashadi… Tribunadan unga qarab chaqmoqlar, shishalar, tangalar uchadi. Va nihoyat… qovurilgan cho‘chqa boshi!",
+   "prosody": {
+    "rate": "+2%",
+    "pitch": "+3Hz"
+   },
+   "pops": [
+    {
+     "text": "CHO‘CHQA BOSHI!",
+     "color": "#ff4d4d",
+     "size": 100,
+     "word": 25
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "untilWord": 14,
+     "gain": 0.5,
+     "word": 8
+    },
+    {
+     "type": "crowd",
+     "untilWord": 25,
+     "gain": 0.5,
+     "word": 14
+    },
+    {
+     "type": "whoosh",
+     "gain": 0.5,
+     "word": 20
+    },
+    {
+     "type": "slowhit",
+     "gain": 0.7,
+     "word": 23
+    }
+   ],
+   "visual": "Sana kartasi «23-NOYABR 2002». Burchak bayrog‘i yonida 10-raqamli oq siluet; tribunadan chaqmoq, shisha, tanga yog‘iladi, oxirida sekin harakatda cho‘chqa boshi siluet ko‘rinishida tushadi.",
+   "pause": 1.8,
+   "date": {
+    "word": 7,
+    "year": "2002",
+    "day": "23",
+    "month": "NOYABR"
+   },
+   "chip": "4-QISM · NAFRAT"
+  },
+  {
+   "id": "stop",
+   "art": "stop",
+   "avatar": "surprised",
+   "text": "Hakam o‘yinni o‘n besh daqiqadan ko‘proq to‘xtatib turishga majbur bo‘ldi. Futbol tarixi bunday manzarani kam ko‘rgan.",
+   "speech": "Hakam o‘yinni o‘n besh daqiqadan ko‘proq to‘xtatib turishga majbur bo‘ldi. Futbol tarixi bunday manzarani kam ko‘rgan.",
+   "subtitle": "Hakam o‘yinni 15{2} daqiqadan ko‘proq to‘xtatib turishga majbur bo‘ldi. Futbol tarixi bunday manzarani kam ko‘rgan.",
+   "prosody": {
+    "rate": "-4%",
+    "pitch": "-2Hz"
+   },
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whistle",
+     "gain": 0.6,
+     "word": 0
+    },
+    {
+     "type": "tick",
+     "dur": 2.4,
+     "gain": 0.35,
+     "word": 2
+    }
+   ],
+   "visual": "Hakam hushtagi va sekundomer: 0 dan 15+ daqiqagacha aylanadi; «O‘YIN TO‘XTATILDI» lentasi.",
+   "pause": 0.8,
+   "chip": "4-QISM · NAFRAT"
+  },
+  {
+   "id": "result",
+   "art": "result",
+   "avatar": "talking",
+   "text": "Madridda Figu 5 mavsum o‘ynadi. 2 marta La Liga va 1 marta Chempionlar Ligasi g‘olibi bo‘ldi. 2000-yil oxirida esa «Oltin to‘p»ni qo‘lga kiritdi!",
+   "speech": "Madridda Figu besh mavsum o‘ynadi. Ikki marta La Liga va bir marta Chempionlar Ligasi g‘olibi bo‘ldi. Ikki ming yil oxirida esa «Oltin to‘p»ni qo‘lga kiritdi!",
+   "subtitle": "Madridda Figu 5{1} mavsum o‘ynadi. 2{1} marta La Liga va 1{1} marta Chempionlar Ligasi g‘olibi bo‘ldi. 2000-yil{3} oxirida esa «Oltin to‘p»ni qo‘lga kiritdi!",
+   "prosody": {
+    "rate": "+2%",
+    "pitch": "+2Hz"
+   },
+   "pops": [],
+   "sfx": [
+    {
+     "type": "chime",
+     "gain": 0.4,
+     "word": 7
+    },
+    {
+     "type": "chime",
+     "gain": 0.4,
+     "word": 12
+    },
+    {
+     "type": "boom",
+     "gain": 0.5,
+     "word": 19
+    }
+   ],
+   "visual": "Kubok javoni: 5 MAVSUM, 2× LA LIGA, 1× CHEMPIONLAR LIGASI; oxirida «Oltin to‘p» bilan Figuning 2000-yilgi surati.",
+   "chip": "5-QISM · NATIJA"
+  },
+  {
+   "id": "verdict",
+   "art": "verdict",
+   "avatar": "talking",
+   "text": "Ammo Kataloniyada u umrbod bitta nom bilan qoldi: xoin. Afsona bo‘lib kelgan… xoin bo‘lib ketgan.",
+   "speech": "Ammo Kataloniyada u umrbod bitta nom bilan qoldi: xoin. Afsona bo‘lib kelgan… xoin bo‘lib ketgan.",
+   "prosody": {
+    "rate": "-10%",
+    "pitch": "-4Hz"
+   },
+   "pops": [],
+   "sfx": [
+    {
+     "type": "slowhit",
+     "gain": 0.6,
+     "word": 8
+    },
+    {
+     "type": "heartbeat",
+     "dur": 3.0,
+     "gain": 0.45,
+     "word": 9
+    }
+   ],
+   "visual": "Ekran ikkiga bo‘linadi: chapda «AFSONA» (ko‘k-qizil) so‘nadi, o‘ngda qizil «XOIN» muhri; o‘rtada Figuning qora-oq surati.",
+   "pause": 1.2,
+   "chip": "5-QISM · NATIJA"
+  },
+  {
+   "id": "outro",
+   "art": "outro",
+   "avatar": "pointing",
+   "text": "Sizningcha-chi? Figu xoinmi yoki o‘z kelajagini tanlagan professionalmi? Fikringizni izohlarda yozing va kanalga obuna bo‘ling!",
+   "prosody": {
+    "rate": "+2%",
+    "pitch": "+3Hz"
+   },
+   "pops": [],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "p": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 2
+    },
+    {
+     "type": "pop",
+     "gain": 0.4,
+     "word": 7
+    },
+    {
+     "type": "chime",
+     "gain": 0.45,
+     "word": 13
+    }
+   ],
+   "visual": "Ikki ustunli ovoz berish: «XOIN» va «PROFESSIONAL», ustunlar tebranadi; «OBUNA BO‘LING» tugmasi va qo‘ng‘iroqcha.",
+   "badge": {
+    "text": "OBUNA BO‘LING",
+    "icon": "bell",
+    "tap": true,
+    "word": 13
+   }
+  }
+ ]
+}

@@ -206,6 +206,24 @@ const SYNTH = {
 };
 
 // Fon musiqasi: kod bilan sintez qilingan yengil lo-fi akkordlar + bas + yumshoq zarb (mualliflik huquqi muammosiz)
+// mood: "dark" — dramatik hikoya uchun: sekin minor akkordlar (Am F Dm E), past drone va og'ir zarb, hi-hat yo'q
+function darkBed(n) {
+  const out = new Float32Array(n), bar = 60 / 70 * 4;
+  const prog = [[45, 57, 60, 64], [41, 57, 60, 65], [38, 57, 62, 65], [40, 56, 59, 64]];
+  const mf = m => 440 * Math.pow(2, (m - 69) / 12);
+  for (let b = 0; b * bar < n / SR; b++) {
+    const t0 = b * bar, o0 = Math.round(t0 * SR), m = Math.min(sec(bar + 1.2), n - o0);
+    prog[b % 4].forEach((note, j) => {
+      const f = mf(note), amp = j === 0 ? 0.11 : 0.04;
+      for (let i = 0; i < m; i++) { const t = i / SR, e = Math.min(1, t / 1.2) * Math.min(1, (bar + 1.2 - t) / 1.2);
+        out[o0 + i] += (Math.sin(2 * Math.PI * f * t) + 0.25 * Math.sin(2 * Math.PI * f * 2.003 * t) + (j ? 0.15 * Math.sin(2 * Math.PI * f * 0.997 * t) : 0)) * amp * e; }
+    });
+    add(out, thump(70, 38, 0.6, 0.15), t0, 0.5);
+    add(out, thump(70, 38, 0.6, 0.15), t0 + bar * 0.625, 0.3);
+  }
+  return out;
+}
+
 function musicBed(n, seed = 7) {
   const out = new Float32Array(n), bpm = 96, beat = 60 / bpm, bar = beat * 4;
   const prog = [[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 65]];   // Am7 Fmaj7 Cmaj7 G7
@@ -244,7 +262,7 @@ export async function mixSfx({ episode, timeline, voice, outDir }) {
   const win = sec(0.03); let env = 0;
   const out = new Int16Array(v.length);
   const fxGain = episode.sfxGain ?? 0.55;
-  const bed = episode.music ? musicBed(v.length) : null, bedGain = episode.music?.gain ?? 0.1;
+  const bed = episode.music ? (episode.music.mood === 'dark' ? darkBed(v.length) : musicBed(v.length)) : null, bedGain = episode.music?.gain ?? 0.1;
   if (bed) for (let i = 0; i < v.length; i++) { const t = i / SR, f = Math.min(1, t / 1.5, (v.length / SR - t) / 2.5); fx[i] += bed[i] * bedGain / fxGain * Math.max(0, f); }
   for (let i = 0; i < v.length; i++) {
     const a = Math.abs(v[i]);

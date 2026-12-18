@@ -103,3 +103,23 @@ Epizodda `"page": "web/explainer.html"` va `"format": {"width": 1920, "height": 
 - `music: {gain}` — kod bilan sintez qilingan yengil fon musiqasi (diktor gapirganda pasayadi); yangi SFX: `chime`, `hiss`, `bubble`, `pop`, `drip`, `zap`, `coin`, `crack`, `servo`, `buzz`, `engine`, `waves`, `thud`, `crickets`, `squish`, `snore`, `beep`
 
 Build: `node src/build.mjs episodes/qiziqarli-kasblar.json` (tizimdagi Chromium uchun `CHROME_PATH=...`)
+
+## 16:9: «Tabiiy anatomik rekordchilar Top-10» (1920x1080)
+
+Sahifa: `web/records.html` + `web/records.js` (explainer asosida; 10 ta rekord, yuzsiz siluetlar va sxemalar, real shaxs rasmlari yo‘q).
+- `chapters[]`: `{name, short, record, country}` — sarlavha kartasi va yuqoridagi belgi
+- Subtitrda `251{4}` ishlaydi: ekranda «251», ovozda `speech` dagi «ikki yuz ellik bir»
+- Sanab boruvchi o‘lchov hisoblagichlari (`counter`), o‘lchov chiziqlari (`dimLine`)
+
+Build: `node src/build.mjs episodes/anatomik-rekordchilar.json`
+
+## 16:9: «Xoinga aylangan afsona» (Luish Figu transferi, 1920x1080)
+
+Sahifa: `web/story.html` + `web/story.js` (records asosida; sana kartasi, surat kartochkalari, futbolka, olomon, stadion).
+- `scenes[].date: {word, year, day, month}` — sana kartasi shu so‘z aytilguncha turadi; `scenes[].chip` — yuqoridagi qism belgisi; `scenes[].pause` — sahnadan keyingi pauza (soniya)
+- `photos` — `assets/photos/figo/photos.json`: Wikimedia Commons dagi erkin litsenziyali suratlar, muallif va litsenziya kadrda yoziladi
+- `voice.provider: "edge"` — Microsoft neyron ovozi (`uz-UZ-SardorNeural`, `src/ms_tts.py`, `pip install edge-tts`); `scenes[].prosody: {rate, pitch, volume}` bilan emotsiya. Proksi orqali: `EDGE_TTS_CAFILE=...`
+- `music.mood: "dark"` — dramatik minor fon musiqasi
+- Epizod generator bilan yoziladi: `python3 episodes/_gen_figo.py` (sfx/pops so‘z indekslarini o‘zi hisoblaydi)
+
+Build: `node src/build.mjs episodes/figo-xoin.json`
